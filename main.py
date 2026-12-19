@@ -96,7 +96,7 @@ def inicio():
     <p>Instancia de apelación · Carga y latencia federal</p>
   </a>
   <a class="card blue-t" href="/operativo/nacional">
-    <div class="icon">🗺️</div><h2>Nacional PJN</h2>
+    <div class="icon">🗺️</div><h2>Juzgados del país</h2>
     <div class="card-stats">
       <div class="stat"><div class="stat-val" id="kpi-nacional-total">—</div><div class="stat-lbl">Juzgados</div></div>
       <div class="stat"><div class="stat-val" id="kpi-nacional-alto" style="color:#fca5a5">—</div><div class="stat-lbl">Alto riesgo</div></div>
@@ -611,12 +611,12 @@ def manual():
         <!-- Costo -->
         <div class="bloque" id="costo">
           <h3>💰 Costo por Causa</h3>
-          <p>Estimación del costo fiscal por causa tramitada en cada juzgado. Se calcula dividiendo el presupuesto anual estimado por juzgado sobre su volumen total de causas.</p>
+          <p>Ejercicio ilustrativo, <strong>no un dato de gasto</strong>: reparte un mismo presupuesto supuesto entre las causas registradas de cada juzgado. Como el presupuesto es igual para todos, solo refleja la cantidad de causas.</p>
           <div class="formula">Costo/Causa = Presupuesto anual estimado / (Pendientes + Resueltas)</div>
           <ul>
-            <li><strong>Presupuesto base:</strong> $500.000.000 ARS/año por juzgado (PJN 2024: ~$1.1 billones ARS / ~1.400 juzgados).</li>
+            <li><strong>Presupuesto base:</strong> $500.000.000 ARS/año por juzgado (orden de magnitud a partir del PJN 2024). Se aplica también a los juzgados provinciales, que tienen presupuestos propios y distintos.</li>
             <li>Juzgados con alta carga procesal tienen costo por causa menor.</li>
-            <li>Juzgados con pocas causas muestran costo/causa elevado — posible ineficiencia de escala.</li>
+            <li>Juzgados con pocas causas muestran costo/causa elevado. No indica ineficiencia: puede deberse a que hay pocas causas registradas.</li>
           </ul>
           <div class="bench">📌 Rango actual: $78.000 – $500.000.000 ARS/causa · Mediana: $7.7M ARS/causa</div>
         </div>
@@ -901,12 +901,12 @@ def manual_en():
         <!-- Cost -->
         <div class="bloque" id="costo">
           <h3>💰 Cost per Case</h3>
-          <p>Estimate of the fiscal cost per case handled in each court. It divides the estimated annual budget per court by its total case volume.</p>
+          <p>Illustrative exercise, <strong>not spending data</strong>: it divides one assumed budget among each court's recorded cases. Since the budget is the same for all, it only reflects the number of cases.</p>
           <div class="formula">Cost/Case = Estimated annual budget / (Pending + Resolved)</div>
           <ul>
-            <li><strong>Base budget:</strong> ARS 500,000,000/year per court (PJN 2024: ~ARS 1.1 trillion / ~1,400 courts).</li>
+            <li><strong>Base budget:</strong> ARS 500,000,000/year per court (order of magnitude from PJN 2024). It is also applied to provincial courts, which have their own, different budgets.</li>
             <li>Courts with a high caseload have a lower cost per case.</li>
-            <li>Courts with few cases show a high cost per case — possible scale inefficiency.</li>
+            <li>Courts with few cases show a high cost per case. This does not indicate inefficiency: few cases may simply be on record.</li>
           </ul>
           <div class="bench">📌 Current range: ARS 78,000 – 500,000,000/case · Median: ARS 7.7M/case</div>
         </div>
