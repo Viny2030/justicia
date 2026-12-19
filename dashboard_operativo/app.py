@@ -833,6 +833,10 @@ def pagina_nacional():
   Estadísticas completas por órgano: mora, clearance rate, disposition time, costo,
   comparación WJP / CEPEJ / CEJAS e Índice de Riesgo Algorítmico.
   Datos: <em>scraper_juzgados_nacional.py</em> sobre estadisticas.pjn.gov.ar
+  y el Programa de Oralidad Civil.<br>
+  <strong>Casi todos son juzgados civiles provinciales.</strong> El padrón oficial de jueces
+  solo abarca la justicia federal y nacional: por eso el titular y el estado del cargo
+  figuran "Sin dato".
 </div>
 
 <!-- KPIs ─────────────────────────────────────── -->
@@ -1119,7 +1123,7 @@ async function cargarNacional() {
       y: pts.map(r=>r.disposition_time),
       text: pts.map(r=>r.juzgado),
       customdata: pts.map(r=>[
-        r.magistrado||'Sin designación',
+        r.magistrado||'Sin dato',
         r.fuero||'—',
         r.pct_mora!=null?r.pct_mora+'%':'—',
         r.ira_score||0
@@ -1285,7 +1289,7 @@ function filtrarTabla(resetPage=true) {
       <td style="padding:6px 10px;color:#e2e8f0;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
           title="${r.juzgado||''}">${r.juzgado||'—'}</td>
       <td style="padding:6px 10px;color:#64748b;font-size:.75rem">${r.fuero||'—'}</td>
-      <td style="padding:6px 10px;color:#93c5fd;font-size:.78rem">${r.magistrado||'<span style="color:#475569">Sin designación</span>'}${r.antiguedad_anos?'<br><span style="color:#64748b;font-size:.72rem">'+r.antiguedad_anos+' años</span>':''}</td>
+      <td style="padding:6px 10px;color:#93c5fd;font-size:.78rem">${r.magistrado||'<span style="color:#475569">Sin dato</span>'}${r.antiguedad_anos?'<br><span style="color:#64748b;font-size:.72rem">'+r.antiguedad_anos+' años</span>':''}</td>
       <td style="padding:6px 10px;text-align:right;color:#e2e8f0">${fmt(r.pendientes_cierre)}</td>
       <td style="padding:6px 10px;text-align:right;color:#e2e8f0">${fmt(r.dictadas_def)}</td>
       <td style="padding:6px 10px;text-align:right;color:${color_dt(r.disposition_time)}">${fmt_dt(r.disposition_time)}</td>
@@ -1295,7 +1299,7 @@ function filtrarTabla(resetPage=true) {
       <td style="padding:6px 10px;text-align:right;font-size:.75rem">${r.vs_wjp_civil!=null&&r.vs_wjp_civil!==0?r.vs_wjp_civil:'<span style="color:#64748b">—</span>'}</td>
       <td style="padding:6px 10px;text-align:right;font-size:.75rem">${fmt_cepej(r.vs_cepej_cr)}</td>
       <td style="padding:6px 10px;text-align:right;font-size:.75rem">${fmt_cepej(r.vs_cepej_dt)}</td>
-      <td style="padding:6px 10px;text-align:center">${r.vacante?'<span style="color:#e63946">Vacante</span>':r.en_licencia?'<span style="color:#f59e0b">Licencia</span>':'<span style="color:#22c55e">Activo</span>'}</td>
+      <td style="padding:6px 10px;text-align:center">${r.vacante==null?'<span style="color:#475569">Sin dato</span>':r.vacante?'<span style="color:#e63946">Vacante</span>':r.en_licencia?'<span style="color:#f59e0b">Licencia</span>':'<span style="color:#22c55e">Activo</span>'}</td>
     </tr>`).join('');
 }
 
@@ -1351,10 +1355,12 @@ function abrirDetalle(r) {
 
     <!-- Magistrado -->
     <div class="pd-sec">👤 Magistrado</div>
-    ${row('Nombre', r.magistrado||'<span style="color:#475569">Sin designación</span>')}
+    ${row('Nombre', r.magistrado||'<span style="color:#475569">Sin dato</span>')}
     ${row('Antigüedad', r.antiguedad_anos!=null?r.antiguedad_anos+' años':null)}
     ${row('Fecha de jura', r.fecha_jura||null, '#94a3b8')}
-    ${row('Estado', r.vacante
+    ${row('Estado', r.vacante==null
+        ? '<span style="color:#475569">Sin dato</span>'
+        : r.vacante
         ? '<span style="color:#e63946">⚠ Vacante</span>'
         : r.en_licencia
           ? '<span style="color:#f59e0b">Licencia</span>'
