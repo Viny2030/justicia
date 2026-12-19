@@ -86,8 +86,8 @@ def _prompt_juzgado(d: dict) -> str:
 - Disposition Time: {d.get('disposition_time', '—')} días
 - % Mora (+2 años): {d.get('pct_mora', '—')}%
 - Pendientes al cierre: {d.get('pendientes_cierre', '—')}
-- Estado del cargo: {"Vacante" if d.get('vacante') else ("Licencia" if d.get('en_licencia') else "Activo")}
-- Magistrado: {d.get('magistrado', 'sin designación')}
+- Estado del cargo: {"sin dato" if d.get('vacante') is None else "Vacante" if d.get('vacante') else ("Licencia" if d.get('en_licencia') else "Activo")}
+- Magistrado: {d.get('magistrado') or 'sin dato (no significa que falte designarlo)'}
 
 Explicá qué indica este perfil sobre la eficiencia operativa del juzgado y qué habría que mirar primero."""
 

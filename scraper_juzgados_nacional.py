@@ -6,7 +6,7 @@ Obtiene estadísticas de TODOS los juzgados del PJN (Poder Judicial de la Nació
 Fuentes:
   1. estadisticas.pjn.gov.ar — CSVs de sentencias/movimiento/trámite por jurisdicción
   2. datos_jus/oralidad         — causas civiles individuales (Clearance Rate, Disposition Time)
-  3. magistrados.json           — nombre del juez titular + antigüedad
+  3. magistrados.json           — nombre del juez titular + antigüedad (solo federal y nacional)
   4. vacantes.json              — vacancia / concurso activo
 
 Salida:  juzgados_nacional.json   — 1 fila por juzgado con todas las métricas
@@ -318,47 +318,20 @@ def procesar_oralidad():
 
 # ── PASO 5: CRUZAR con magistrados.json / vacantes.json ──────────────────────
 
-# Mapeo de nombres de provincia oral → provincia en magistrados.json
-_PROV_MAP = {
-    "buenos aires":        "buenos aires",
-    "ciudad de buenos aires": "ciudad autónoma de bs.as.",
-    "caba":                "ciudad autónoma de bs.as.",
-    "córdoba":             "córdoba",
-    "cordoba":             "córdoba",
-    "santa fe":            "santa fe",
-    "chaco":               "chaco",
-    "entre ríos":         "entre ríos",
-    "entre rios":          "entre ríos",
-    "corrientes":          "corrientes",
-    "tucumán":             "tucumán",
-    "tucuman":             "tucumán",
-    "chubut":              "chubut",
-    "san juan":            "san juan",
-    "mendoza":             "mendoza",
-    "salta":               "salta",
-    "jujuy":               "jujuy",
-    "misiones":            "misiones",
-    "formosa":             "formosa",
-    "neuquén":             "neuquén",
-    "neuquen":             "neuquén",
-    "río negro":           "río negro",
-    "rio negro":           "río negro",
-    "santa cruz":          "santa cruz",
-    "la pampa":            "la pampa",
-    "san luis":            "san luis",
-    "la rioja":            "la rioja",
-    "catamarca":           "catamarca",
-    "santiago del estero": "santiago del estero",
-    "tierra del fuego":    "tierra del fuego",
-}
+# magistrados.json y vacantes.json son SOLO de la justicia federal y nacional.
+# Las causas de oralidad son de juzgados provinciales ("Buenos Aires | Juzgado 1"),
+# cuyos jueces no están en ese padrón. Antes se los buscaba por provincia y número,
+# y después por número solo: se publicaban jueces federales como titulares de
+# juzgados provinciales ajenos, con su índice de riesgo al lado (2026-12).
+# Por eso solo vale el nombre completo del órgano, y si no está, queda sin dato.
+
+SIN_JUEZ = {"magistrado": "", "fecha_jura": "", "antiguedad_anos": None,
+            "en_licencia": None, "vacante": None}
+
 
 def cargar_magistrados():
-    """
-    Devuelve dict con tres índices:
-      - organo_nombre.lower()         → match exacto
-      - (prov_norm, numero_str)       → FIX D: match por provincia+número (oral data)
-      - '__num_X'                    → fallback genérico por número
-    """
+    """organo_nombre.lower() → titular. Los nombres que comparten varios cargos
+    ("Sala I" existe en muchas cámaras) se descartan: no dicen de quién se habla."""
     path = ROOT / "magistrados.json"
     if not path.exists():
         log.warning("  magistrados.json no encontrado")
@@ -366,13 +339,11 @@ def cargar_magistrados():
     with open(path, encoding="utf-8") as f:
         d = json.load(f)
     data = d if isinstance(d, list) else list(d.values())[0]
-    result       = {}
-    prov_num_idx = {}   # (prov_norm, num) → entry — FIX D
+    result, veces = {}, Counter()
 
     for r in data:
-        org    = _nfc(_fix_enc(r.get("organo_nombre",""))).strip()
+        org    = _nfc(_fix_enc(r.get("organo_nombre",""))).strip().lower()
         nombre = _nfc(_fix_enc(r.get("nombre_completo",""))).strip()
-        prov   = _nfc(_fix_enc(r.get("provincia",""))).strip().lower()
         if not org:
             continue
         jura  = r.get("fecha_jura","")
@@ -381,34 +352,24 @@ def cargar_magistrados():
             antig = (HOY - date.fromisoformat(jura[:10])).days // 365
         except:
             pass
-        entry = {
+        veces[org] += 1
+        result[org] = {
             "magistrado":      nombre,
             "fecha_jura":      jura,
             "antiguedad_anos": antig,
             "en_licencia":     r.get("en_licencia", False),
             "vacante":         r.get("vacante", False),
         }
-        # Index 1: exacto por organo_nombre
-        result[org.lower()] = entry
-        # Index 2: (provincia_normalizada, número) — para oral keys "Prov | Juzgado N"
-        prov_norm = _PROV_MAP.get(prov, prov)
-        nums = re.findall(r'\b(\d+)\b', org)
-        if nums and prov_norm:
-            key_pn = (prov_norm, nums[-1])
-            if key_pn not in prov_num_idx:   # primer magistrado con ese par gana
-                prov_num_idx[key_pn] = entry
-        # Index 3: solo número como fallback último recurso
-        if nums:
-            num_key = f"__num_{nums[-1]}"
-            if num_key not in result:
-                result[num_key] = entry
 
-    # Guardar el índice provincia+número como atributo del dict
-    result["__prov_num_idx__"] = prov_num_idx  # type: ignore
-
-    log.info(f"  Magistrados cargados: {len([k for k in result if not k.startswith('__')])} organismos "
-             f"| {len(prov_num_idx)} pares (prov,num)")
+    result = {org: e for org, e in result.items() if veces[org] == 1}
+    log.info(f"  Magistrados cargados: {len(result)} órganos de un solo cargo "
+             f"({len(veces) - len(result)} descartados por nombre repetido)")
     return result
+
+
+def buscar_magistrado(organismo, mags):
+    """Titular del órgano solo si el nombre completo coincide; si no, SIN_JUEZ."""
+    return mags.get(_nfc(organismo).strip().lower(), SIN_JUEZ)
 
 def cargar_vacantes():
     path = ROOT / "vacantes.json"
@@ -618,28 +579,11 @@ def main():
             "vs_cepej_dt":     (lambda dt: "—" if not dt else ("OK" if dt <= CEPEJ_DT_BENCH else "ALTO"))(pjn_data.get('disposition_time') or oral_data.get('disposition_time') or 0),
         }
 
-        # FIX D: buscar magistrado — exacto → (prov+num) → solo num
-        mag = mags.get(key) or mags.get(organismo.lower(), {})
-        if not mag:
-            # FIX D: intentar match por (provincia, número) — cubre oral keys "Prov | Juzgado N"
-            prov_num_idx = mags.get("__prov_num_idx__", {})
-            if "|" in organismo:
-                prov_part = _nfc(organismo.split("|")[0]).strip().lower()
-                prov_norm = _PROV_MAP.get(prov_part, prov_part)
-                nums = re.findall(r'\b(\d+)\b', organismo)
-                if nums and prov_norm:
-                    mag = prov_num_idx.get((prov_norm, nums[-1]), {})
-        if not mag:
-            nums = re.findall(r'\b(\d+)\b', organismo)
-            if nums:
-                mag = mags.get(f"__num_{nums[-1]}", {})
+        mag = buscar_magistrado(organismo, mags)
 
         r.update({
-            "magistrado":       mag.get("magistrado",""),
-            "fecha_jura":       mag.get("fecha_jura",""),
-            "antiguedad_anos":  mag.get("antiguedad_anos"),
-            "en_licencia":      mag.get("en_licencia", False),
-            "vacante":          vacs.get(key, {}).get("vacante", mag.get("vacante", False)),
+            **mag,
+            "vacante":          vacs.get(key, {}).get("vacante", mag["vacante"]),
             "concurso_activo":  vacs.get(key, {}).get("concurso_activo", False),
             "concurso_numero":  vacs.get(key, {}).get("concurso_numero",""),
         })
