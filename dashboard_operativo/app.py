@@ -202,7 +202,8 @@ def api_kpis(instancia: str = Query("todas"), fuente: str = Query("juzgados_naci
         # Costo estimado por juzgado (presupuesto PJN / total juzgados)
         kpi_costo_juzgado = calcular_kpi_eficiencia(45_000_000_000, max(total, 1))
 
-        # Costo real por causa: mediana de juzgados con datos reales (excluye cap $500M)
+        # Costo por causa: mediana de $500M supuestos / causas de cada juzgado. No es un
+        # gasto real (excluye los de una sola causa, que dan los $500M enteros)
         CAP_DEFAULT = 500_000_000
         costos_reales = []
         try:
@@ -244,7 +245,8 @@ def api_kpis(instancia: str = Query("todas"), fuente: str = Query("juzgados_naci
             # mediana real por causa (None si no hay datos de costo).
             "costo_por_juzgado": round(kpi_costo_juzgado, 0) if total else None,
             "costo_por_causa": round(mediana_costo, 0) if mediana_costo else None,
-            # costos reales calculados desde datos oralidad
+            # mismos $500M supuestos por juzgado; la clave n_juzgados_con_costo_real se
+            # conserva por compatibilidad de la API
             "costo_mediana_causa": round(mediana_costo, 0) if mediana_costo else None,
             "costo_promedio_causa": round(promedio_costo, 0) if promedio_costo else None,
             "n_juzgados_con_costo_real": len(costos_reales),
@@ -687,9 +689,9 @@ async function recargar(){{
     <div class="kpi rojo"><label>Juzgados con mora (&gt;1 año DT)</label>
       <div class="val">${{fmt(kpis.causas_criticas)}}</div>
       <div class="sub">${{kpis.pct_criticas}}% de juzgados relevados</div></div>
-    <div class="kpi gold"><label>Costo mediano por causa</label>
+    <div class="kpi gold"><label>Costo mediano por causa (supuesto)</label>
       <div class="val" style="font-size:1.2rem">${{kpis.costo_por_causa ? '$'+fmt(kpis.costo_por_causa) : '—'}}</div>
-      <div class="sub">ARS · mediana de ${{fmt(kpis.n_juzgados_con_costo_real)}} juzgados con datos${{kpis.costo_por_juzgado ? ' · por juzgado: $'+fmt(kpis.costo_por_juzgado) : ''}}</div></div>
+      <div class="sub">ARS · supone $500 M anuales por juzgado · ${{fmt(kpis.n_juzgados_con_costo_real)}} juzgados${{kpis.costo_por_juzgado ? ' · por juzgado: $'+fmt(kpis.costo_por_juzgado) : ''}}</div></div>
   `;
 
   window.IA_DATOS = kpis;
@@ -825,11 +827,11 @@ def api_nacional(fuero: str = Query(""), semaforo: str = Query("")):
 
 @router.get("/nacional", response_class=HTMLResponse)
 def pagina_nacional():
-    """Dashboard completo por juzgado — todos los nacionales PJN."""
+    """Dashboard completo por juzgado: casi todos civiles provinciales, más algunos federales."""
 
     html_body = r"""
 <div class="scope">
-  🗺️ <strong>Juzgados Nacionales (PJN)</strong> —
+  🗺️ <strong>Juzgados relevados en el país</strong> —
   Estadísticas completas por órgano: mora, clearance rate, disposition time, costo,
   comparación WJP / CEPEJ / CEJAS e Índice de Riesgo Algorítmico.
   Datos: <em>scraper_juzgados_nacional.py</em> sobre estadisticas.pjn.gov.ar
@@ -856,9 +858,9 @@ def pagina_nacional():
     <div class="val" id="nac-mora">—</div>
   </div>
   <div class="kpi gold">
-    <label>Costo operativo total</label>
+    <label>Costo operativo total (supuesto)</label>
     <div class="val" id="nac-costo" style="font-size:1.1rem">—</div>
-    <div class="sub">ARS/año estimado</div>
+    <div class="sub">$500 M por juzgado y año, iguales para todos. No es un dato presupuestario</div>
   </div>
 </div>
 
@@ -945,7 +947,7 @@ def pagina_nacional():
     <th style="padding:8px 10px;text-align:right">Disp.Time</th>
     <th style="padding:8px 10px;text-align:right">Clear.Rate</th>
     <th style="padding:8px 10px;text-align:right">% Mora</th>
-    <th style="padding:8px 10px;text-align:right">Costo/causa</th>
+    <th style="padding:8px 10px;text-align:right" title="Supone $500 M anuales iguales por juzgado: refleja la cantidad de causas, no el gasto real">Costo/causa (supuesto)</th>
     <th style="padding:8px 10px;text-align:right">vs WJP</th>
     <th style="padding:8px 10px;text-align:right">vs CEPEJ CR</th>
     <th style="padding:8px 10px;text-align:right">vs CEPEJ DT</th>
@@ -1236,7 +1238,7 @@ function exportarCSV() {
                 'vacante','en_licencia','jurisdiccion','anio'];
   const headers = ['Juzgado','Fuero','Magistrado','Antigüedad (años)','IRA Semáforo','IRA Score',
                    'Pendientes cierre','Sent./año','Disp.Time (días)','Clearance Rate (%)',
-                   '% Mora','Causas mora +2años','Costo/causa (ARS)','vs CEPEJ CR','vs CEPEJ DT',
+                   '% Mora','Causas mora +2años','Costo/causa (ARS, supone $500M por juzgado)','vs CEPEJ CR','vs CEPEJ DT',
                    'Vacante','En Licencia','Jurisdicción','Año'];
   const esc = v => {
     if(v==null) return '';
@@ -1389,7 +1391,7 @@ function abrirDetalle(r) {
     ${row('% Mora',
           r.pct_mora!=null ? r.pct_mora+'%' : null,
           cm(r.pct_mora||0))}
-    ${row('Costo / causa (est.)',
+    ${row('Costo / causa (supone $500 M por juzgado)',
           r.costo_por_causa ? '$ '+fmtN(r.costo_por_causa) : null, '#94a3b8')}
 
     <!-- Benchmarks -->
@@ -1416,7 +1418,7 @@ cargarNacional();
 """
 
     parts = [
-        _head("Juzgados Nacionales — Monitor Judicial"),
+        _head("Juzgados relevados en el país — Monitor Judicial"),
         nav_html("nacional"),
         "<div class='contenido'>",
         DISCLAIMER,
