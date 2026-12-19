@@ -551,7 +551,6 @@ def main():
 
         pend_cierre  = pjn_data.get("pendientes_cierre") or oral_pendientes
         dict_def     = pjn_data.get("dictadas_def") or pjn_data.get("dictadas_definitivas") or oral_resueltas
-        total_causas_denom = max(pend_cierre + dict_def, oral_total, 1)
 
         r = {
             "juzgado":           organismo,
@@ -571,8 +570,6 @@ def main():
             "mora_2anios":       oral_data.get("mora_2anios") or 0,
             "pct_mora":          oral_data.get("pct_mora") or 0,
             "objeto_principal":  oral_data.get("objeto_principal",""),
-            "costo_anual_estimado": 500_000_000,       # ~$500M ARS/año por juzgado (PJN 2024)
-            "costo_por_causa": round(500_000_000 / total_causas_denom, 0),
             "vs_wjp_civil":    round((pjn_data.get("clearance_rate") or oral_data.get("clearance_rate") or 0) / 100, 3),
             "gap_wjp_civil":   round((pjn_data.get("clearance_rate") or oral_data.get("clearance_rate") or 0) / 100 - WJP_CIVIL_BENCH, 3),
             "vs_cepej_cr":     f"{'OK' if (pjn_data.get('clearance_rate') or oral_data.get('clearance_rate') or 0) >= CEPEJ_CR_BENCH else 'BAJO'}",
