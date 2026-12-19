@@ -101,7 +101,7 @@ def inicio():
       <div class="stat"><div class="stat-val" id="kpi-nacional-total">—</div><div class="stat-lbl">Juzgados</div></div>
       <div class="stat"><div class="stat-val" id="kpi-nacional-alto" style="color:#fca5a5">—</div><div class="stat-lbl">Alto riesgo</div></div>
     </div>
-    <p>Todos los juzgados · IRA · CEPEJ · WJP · Costo</p>
+    <p>Todos los juzgados · IRA · CEPEJ · WJP</p>
   </a>
   <a class="card" href="/operativo">
     <div class="icon">📋</div><h2>Juzgados</h2>
@@ -431,7 +431,6 @@ def manual():
       <a href="#wjp">↳ WJP</a>
       <a href="#cepej">↳ CEPEJ</a>
       <a href="#vacancia">↳ Vacancia</a>
-      <a href="#costo">↳ Costo por Causa</a>
       <div class="sep"></div>
       <a href="#fuentes">Fuentes de datos</a>
       <a href="#grafos">Red de vacantes</a>
@@ -608,19 +607,6 @@ def manual():
           <div class="bench">📌 Tasa actual PJN: 32.9% (540/1.643 cargos vacantes) · Fuente: CSJN 2024</div>
         </div>
 
-        <!-- Costo -->
-        <div class="bloque" id="costo">
-          <h3>💰 Costo por Causa</h3>
-          <p>Ejercicio ilustrativo, <strong>no un dato de gasto</strong>: reparte un mismo presupuesto supuesto entre las causas registradas de cada juzgado. Como el presupuesto es igual para todos, solo refleja la cantidad de causas.</p>
-          <div class="formula">Costo/Causa = Presupuesto anual estimado / (Pendientes + Resueltas)</div>
-          <ul>
-            <li><strong>Presupuesto base:</strong> $500.000.000 ARS/año por juzgado (orden de magnitud a partir del PJN 2024). Se aplica también a los juzgados provinciales, que tienen presupuestos propios y distintos.</li>
-            <li>Juzgados con alta carga procesal tienen costo por causa menor.</li>
-            <li>Juzgados con pocas causas muestran costo/causa elevado. No indica ineficiencia: puede deberse a que hay pocas causas registradas.</li>
-          </ul>
-          <div class="bench">📌 Rango actual: $78.000 – $500.000.000 ARS/causa · Mediana: $7.7M ARS/causa</div>
-        </div>
-
       </div><!-- /indicadores -->
 
       <!-- Fuentes -->
@@ -677,7 +663,6 @@ def manual():
           <ul>
             <li>Los datos de oralidad cubren <strong>causas civiles individuales</strong> de juzgados que adhirieron al programa de oralidad — no representan la totalidad del sistema.</li>
             <li>El <strong>clearance rate</strong> promedio de 16.5% es bajo en parte porque muchos juzgados tienen causas históricas no resueltas que pesan en el denominador.</li>
-            <li>El <strong>costo por causa</strong> es una estimación basada en presupuesto promedio; no refleja diferencias de tamaño, jurisdicción ni dotación de personal.</li>
             <li>Los <strong>indicadores internacionales</strong> (WJP, CEPEJ) fueron diseñados para sistemas judiciales completos — su aplicación a juzgados individuales es una adaptación metodológica del autor.</li>
             <li>El sistema no tiene acceso a <strong>expedientes individuales</strong> ni a datos de gestión interna de cada juzgado.</li>
           </ul>
@@ -721,7 +706,6 @@ def manual_en():
       <a href="#wjp">↳ WJP</a>
       <a href="#cepej">↳ CEPEJ</a>
       <a href="#vacancia">↳ Vacancy</a>
-      <a href="#costo">↳ Cost per Case</a>
       <div class="sep"></div>
       <a href="#fuentes">Data sources</a>
       <a href="#grafos">Vacancies network</a>
@@ -898,19 +882,6 @@ def manual_en():
           <div class="bench">📌 Current PJN rate: 32.9% (540/1,643 vacant positions) · Source: CSJN 2024</div>
         </div>
 
-        <!-- Cost -->
-        <div class="bloque" id="costo">
-          <h3>💰 Cost per Case</h3>
-          <p>Illustrative exercise, <strong>not spending data</strong>: it divides one assumed budget among each court's recorded cases. Since the budget is the same for all, it only reflects the number of cases.</p>
-          <div class="formula">Cost/Case = Estimated annual budget / (Pending + Resolved)</div>
-          <ul>
-            <li><strong>Base budget:</strong> ARS 500,000,000/year per court (order of magnitude from PJN 2024). It is also applied to provincial courts, which have their own, different budgets.</li>
-            <li>Courts with a high caseload have a lower cost per case.</li>
-            <li>Courts with few cases show a high cost per case. This does not indicate inefficiency: few cases may simply be on record.</li>
-          </ul>
-          <div class="bench">📌 Current range: ARS 78,000 – 500,000,000/case · Median: ARS 7.7M/case</div>
-        </div>
-
       </div><!-- /indicators -->
 
       <!-- Sources -->
@@ -967,7 +938,6 @@ def manual_en():
           <ul>
             <li>The orality data covers <strong>individual civil cases</strong> from courts that joined the orality program — it does not represent the whole system.</li>
             <li>The average <strong>clearance rate</strong> of 16.5% is low partly because many courts carry unresolved historical cases that weigh on the denominator.</li>
-            <li><strong>Cost per case</strong> is an estimate based on an average budget; it does not reflect differences in size, jurisdiction or staffing.</li>
             <li>The <strong>international indicators</strong> (WJP, CEPEJ) were designed for whole judicial systems — applying them to individual courts is a methodological adaptation by the author.</li>
             <li>The system has no access to <strong>individual case files</strong> or to each court's internal management data.</li>
           </ul>
