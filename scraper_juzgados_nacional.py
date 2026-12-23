@@ -418,8 +418,11 @@ def cargar_jueces_provinciales():
 
 
 def buscar_juez_provincial(organismo, guia):
-    """Solo coincidencia exacta de provincia, ciudad y número (sin mirar tildes)."""
-    return guia.get(normalizar(organismo))
+    """Solo coincidencia exacta de provincia, ciudad y número (sin mirar tildes).
+    En Córdoba el número es el de la nominación, escrito dentro del nombre."""
+    clave = normalizar(organismo)
+    cba = re.match(r"(cordoba \| [^|]+ \| )juzgado .*?(\d+)a(?: nom|-sec|$)", clave)
+    return guia.get(f"{cba.group(1)}nom {cba.group(2)}" if cba else clave)
 
 
 def cargar_vacantes():
