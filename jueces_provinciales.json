@@ -19,6 +19,11 @@
    "fuente": "Guía Judicial del Poder Judicial de Entre Ríos",
    "url": "https://www.jusentrerios.gov.ar/guia-judicial/",
    "consultado": "2026-12-23"
+  },
+  "cordoba": {
+   "fuente": "Nómina de magistrados del Poder Judicial de Córdoba (datos al 16/06/2026)",
+   "url": "https://www.justiciacordoba.gob.ar/Estatico/justiciaCordoba/files/Contenido/OficinasJudiciales/magistradosFuncionarios/N%C3%B3mina%20de%20magistrados%20y%20funcionarios%20judiciales.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "juzgados": {
@@ -860,6 +865,186 @@
   },
   "chaco | villa angela | juzgado villa angela - 2": {
    "magistrado": "MALINA PABLO IVAN",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 1": {
+   "magistrado": "Miguel Angel MARTINEZ CONTI",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 10": {
+   "magistrado": "Silvana Alejandra CASTAGNO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 11": {
+   "magistrado": "Eduardo Benito BRUERA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 12": {
+   "magistrado": "Yéssica Nadina LINCON",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 15": {
+   "magistrado": "Laura Mariela GONZALEZ de ROBLEDO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 16": {
+   "magistrado": "María Eugenia MURILLO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 17": {
+   "magistrado": "Josefina FERREYRA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 18": {
+   "magistrado": "Eduardo Christian ALTAMIRANO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 19": {
+   "magistrado": "Marcelo Adrián VILLARRAGUT",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 2": {
+   "magistrado": "Juan Carlos BERTAZZI",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 20": {
+   "magistrado": "Jorge Alfredo AREVALO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 22": {
+   "magistrado": "Patricia Verónica ASRIN",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 23": {
+   "magistrado": "Manuel Esteban RODRIGUEZ JUAREZ",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 24": {
+   "magistrado": "María Alejandra Noemí SANCHEZ ALFARO OCAMPO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 27": {
+   "magistrado": "María Soledad INAUDI de FONTANA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 28": {
+   "magistrado": "Angela María VINTI",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 30": {
+   "magistrado": "Ilse ELLERMAN",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 31": {
+   "magistrado": "Aquiles Julio VILLALBA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 32": {
+   "magistrado": "Carlos Isidro BUSTOS",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 34": {
+   "magistrado": "Valeria Alejandra CARRASCO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 35": {
+   "magistrado": "Mariano Andrés DIAZ VILLASUSO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 36": {
+   "magistrado": "Román Andrés ABELLANEDA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 37": {
+   "magistrado": "María Virginia CACERES de IRIGOYEN",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 38": {
+   "magistrado": "Nadia WALTHER",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 4": {
+   "magistrado": "Gisela María CAFURE",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 40": {
+   "magistrado": "Alberto Julio MAYDA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 41": {
+   "magistrado": "Roberto Lautaro CORNET",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 42": {
+   "magistrado": "Juan Manuel SUELDO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 43": {
+   "magistrado": "Mariana Andrea LIKSENBERG",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 44": {
+   "magistrado": "Lucía LAFERRIERE",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 45": {
+   "magistrado": "Héctor Daniel SUAREZ",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 46": {
+   "magistrado": "Raúl Enrique SANCHEZ DEL BIANCO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 48": {
+   "magistrado": "Raquel VILLAGRA de VIDAL",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 49": {
+   "magistrado": "Maria Virginia ARATO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 5": {
+   "magistrado": "Ricardo Guillermo MONFARRELL",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 50": {
+   "magistrado": "Juan Manuel CAFFERATA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 51": {
+   "magistrado": "Gustavo Andrés MASSANO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 6": {
+   "magistrado": "Clara María CORDEIRO",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 8": {
+   "magistrado": "Nicolás MAINA",
+   "en_licencia": false
+  },
+  "cordoba | cordoba | nom 9": {
+   "magistrado": "Alejandro Sebastián ORTIZ ZAVALLA MELONI",
+   "en_licencia": false
+  },
+  "cordoba | rio cuarto | nom 2": {
+   "magistrado": "María Laura LUQUE VIDELA",
+   "en_licencia": false
+  },
+  "cordoba | rio cuarto | nom 3": {
+   "magistrado": "Selene Carolina Ivana LOPEZ",
+   "en_licencia": false
+  },
+  "cordoba | rio cuarto | nom 4": {
+   "magistrado": "Magdalena PUEYRREDON",
+   "en_licencia": false
+  },
+  "cordoba | rio cuarto | nom 6": {
+   "magistrado": "Mariana MARTINEZ de ALONSO",
+   "en_licencia": false
+  },
+  "cordoba | rio cuarto | nom 7": {
+   "magistrado": "Santiago BUITRAGO",
    "en_licencia": false
   },
   "entre rios | colon | juzgado 1": {
