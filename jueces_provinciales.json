@@ -1,0 +1,735 @@
+{
+ "fuente": "Guía Judicial de la Suprema Corte de Buenos Aires",
+ "url": "https://scba.gov.ar/guia/organismos.asp",
+ "consultado": "2026-12-23",
+ "juzgados": {
+  "buenos aires | avellaneda | juzgado 1": {
+   "magistrado": "Pablo Ernesto Bocaccia",
+   "en_licencia": false
+  },
+  "buenos aires | avellaneda | juzgado 2": {
+   "magistrado": "Maria Elisa Reghenzani",
+   "en_licencia": false
+  },
+  "buenos aires | avellaneda | juzgado 3": {
+   "magistrado": "Pablo Andrés Krawiec Krawczuk",
+   "en_licencia": false
+  },
+  "buenos aires | avellaneda | juzgado 7": {
+   "magistrado": "Martín Alfredo Botassi",
+   "en_licencia": false
+  },
+  "buenos aires | avellaneda | juzgado 8": {
+   "magistrado": "Pablo Alberto Cascardo",
+   "en_licencia": false
+  },
+  "buenos aires | azul | juzgado 1": {
+   "magistrado": "José Federico Peña",
+   "en_licencia": false
+  },
+  "buenos aires | azul | juzgado 2": {
+   "magistrado": "Rodrigo Ezequiel Bionda",
+   "en_licencia": false
+  },
+  "buenos aires | azul | juzgado 3": {
+   "magistrado": "Mariana Álvarez",
+   "en_licencia": false
+  },
+  "buenos aires | azul | juzgado 4": {
+   "magistrado": "Juan Guillermo Lazarte",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 1": {
+   "magistrado": "Juan Carlos Tufari",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 2": {
+   "magistrado": "María Selva Fortunato",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 3": {
+   "magistrado": "Néstor Javier Carlos",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 4": {
+   "magistrado": "Orlando Mattii",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 5": {
+   "magistrado": "Pablo Federico Bostal",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 6": {
+   "magistrado": "Cristian Antonio Marrón",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 7": {
+   "magistrado": "María Fernanda Arzuaga",
+   "en_licencia": false
+  },
+  "buenos aires | bahia blanca | juzgado 8": {
+   "magistrado": "Darío Jorge Graziabile",
+   "en_licencia": false
+  },
+  "buenos aires | campana | juzgado 1": {
+   "magistrado": "- Vacante Subroga la Dra. Gavotti Alicia",
+   "en_licencia": false
+  },
+  "buenos aires | campana | juzgado 3": {
+   "magistrado": "Oscar Juan Aráoz",
+   "en_licencia": false
+  },
+  "buenos aires | dolores | juzgado 1": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | dolores | juzgado 2": {
+   "magistrado": "Daniela Galdós",
+   "en_licencia": false
+  },
+  "buenos aires | dolores | juzgado 3": {
+   "magistrado": "- Vacante Subroga el Dr. Fabio Isaac Arriagada",
+   "en_licencia": false
+  },
+  "buenos aires | dolores | juzgado 4": {
+   "magistrado": "Marcos Fernando Val",
+   "en_licencia": false
+  },
+  "buenos aires | junin | juzgado 1": {
+   "magistrado": "Fernando Horacio Castro Mitarotonda",
+   "en_licencia": false
+  },
+  "buenos aires | junin | juzgado 2": {
+   "magistrado": "Daniela Karina Ragazzini",
+   "en_licencia": false
+  },
+  "buenos aires | junin | juzgado 3": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | junin | juzgado 4": {
+   "magistrado": "María Fabiana Patiño",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 1": {
+   "magistrado": "María Cecilia Valeros",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 10": {
+   "magistrado": "Silvina Cairo",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 11": {
+   "magistrado": "Paula Buffarini",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 12": {
+   "magistrado": "Maria Daniela Ferenc",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 13": {
+   "magistrado": "Mario Raúl Camerini",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 14": {
+   "magistrado": "Nicolás Jorge Negri",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 16": {
+   "magistrado": "Enrique Alberto Gorostegui",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 17": {
+   "magistrado": "Sandra Nilda Grahl",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 18": {
+   "magistrado": "María Verónica Leglise",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 19": {
+   "magistrado": "María Cecilia Tanco",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 2": {
+   "magistrado": "Vicente Santos Atela",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 20": {
+   "magistrado": "Luciana Tedesco Del Rivero",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 21": {
+   "magistrado": "Héctor Luján Iacomini",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 22": {
+   "magistrado": "Alfredo Aníbal Villata",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 23": {
+   "magistrado": "Guillermina Belén di Luca",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 25": {
+   "magistrado": "Carlos José Catoggio",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 27": {
+   "magistrado": "Alejandra Salvioli",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 4": {
+   "magistrado": "Gladys Mabel Cardoni",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 5": {
+   "magistrado": "Fabiana Maricel Coradi",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 6": {
+   "magistrado": "Juan José De Oliveira",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 7": {
+   "magistrado": "Federico Martínez",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 8": {
+   "magistrado": "Leonardo Javier Villegas",
+   "en_licencia": false
+  },
+  "buenos aires | la plata | juzgado 9": {
+   "magistrado": "Hugo Damián Taranto",
+   "en_licencia": false
+  },
+  "buenos aires | lanus | juzgado 4": {
+   "magistrado": "Guillermo Alejandro Oyhanart",
+   "en_licencia": false
+  },
+  "buenos aires | lanus | juzgado 5": {
+   "magistrado": "Raquel Negri",
+   "en_licencia": false
+  },
+  "buenos aires | lanus | juzgado 6": {
+   "magistrado": "Félix Fabián Vega",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 1": {
+   "magistrado": "Carlos Mario Casas",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 10": {
+   "magistrado": "Pablo Esteban Tejada",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 11": {
+   "magistrado": "María Zulema Vila",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 12": {
+   "magistrado": "José Ignacio Martinez",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 13": {
+   "magistrado": "Leonardo Alejandro Todarelli",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 14": {
+   "magistrado": "Mariano Cattáneo",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 15": {
+   "magistrado": "Pablo Javier Calandroni",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 16": {
+   "magistrado": "Leonardo Del Bene",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 2": {
+   "magistrado": "Roberto Carlos Miño Sotero Arnold",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 3": {
+   "magistrado": "Nicolás Oscar Raggio",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 4": {
+   "magistrado": "Roberto Jorge Forzati",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 5": {
+   "magistrado": "Pablo Felipe Blanco",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 6": {
+   "magistrado": "Leonardo Ricardo Puey",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 7": {
+   "magistrado": "- Vacante",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 8": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | lomas de zamora | juzgado 9": {
+   "magistrado": "Pablo Alberto Pizzo",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 1": {
+   "magistrado": "Heber Daniel Amalfi",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 10": {
+   "magistrado": "Mariana Lucìa Tonto de Bessone",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 11": {
+   "magistrado": "Patricia Noemí Juárez",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 12": {
+   "magistrado": "Bernardo Marcos Diez",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 13": {
+   "magistrado": "Maximiliano Colángelo",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 14": {
+   "magistrado": "Patricio Gustavo Groppo",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 15": {
+   "magistrado": "Héctor Fabián Casas",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 16": {
+   "magistrado": "Alejandro Ulises Almenta",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 2": {
+   "magistrado": "Nancy Micaela Bessone",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 3": {
+   "magistrado": "Luis Diego Benvenuto Vignola",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 4": {
+   "magistrado": "Martin Zambecchi",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 5": {
+   "magistrado": "Guillermo Francisco Drees",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 6": {
+   "magistrado": "Gabriela Judit De Sábato",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 7": {
+   "magistrado": "Daniela Valeria Basso",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 8": {
+   "magistrado": "Hernán Félix Krzyszycha",
+   "en_licencia": false
+  },
+  "buenos aires | mar del plata | juzgado 9": {
+   "magistrado": "Guillermo Abel Pocatino",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 1": {
+   "magistrado": "Nicolas Ángel Porfido",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 10": {
+   "magistrado": "Cintia Carolina Soto",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 2": {
+   "magistrado": "Carlos Lorenzo Illanes",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 3": {
+   "magistrado": "Pablo Alejandro Baldassini",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 4": {
+   "magistrado": "Marcelo Fabian Valle",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 5": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 6": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 7": {
+   "magistrado": "Leandro Enriquez",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 8": {
+   "magistrado": "Bárbara Beatriz Fernández Del Tejo",
+   "en_licencia": false
+  },
+  "buenos aires | mercedes | juzgado 9": {
+   "magistrado": "Elisa Fabiana Marcelli",
+   "en_licencia": false
+  },
+  "buenos aires | moreno-general rodriguez | juzgado 1": {
+   "magistrado": "Mirtha Inés Francese",
+   "en_licencia": false
+  },
+  "buenos aires | moreno-general rodriguez | juzgado 2": {
+   "magistrado": "Gabriel Horacio Acosta",
+   "en_licencia": false
+  },
+  "buenos aires | moreno-general rodriguez | juzgado 3": {
+   "magistrado": "Leandro Nahuel Joandet",
+   "en_licencia": false
+  },
+  "buenos aires | moreno-general rodriguez | juzgado 4": {
+   "magistrado": "Diego Ignacio Sarcona",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 1": {
+   "magistrado": "Javier Alberto Occhiuzzi",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 10": {
+   "magistrado": "Graciela Laura Barbieri",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 11": {
+   "magistrado": "Gabriela Fernanda Gil",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 12": {
+   "magistrado": "Mónica Liliana Preisz",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 2": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 3": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 4": {
+   "magistrado": "Jorge Eugenio del Valle Cella",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 5": {
+   "magistrado": "Débora Elena Lelkes",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 6": {
+   "magistrado": "Pablo Daniel Rezzónico",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 7": {
+   "magistrado": "Ramiro Juliàn Tabossi Chaves",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 8": {
+   "magistrado": "Christian Mariano Magnoni",
+   "en_licencia": false
+  },
+  "buenos aires | moron | juzgado 9": {
+   "magistrado": "María Victoria Aloe",
+   "en_licencia": false
+  },
+  "buenos aires | necochea | juzgado 1": {
+   "magistrado": "Jorge Balbi",
+   "en_licencia": false
+  },
+  "buenos aires | necochea | juzgado 2": {
+   "magistrado": "German Sanchez Jauregui",
+   "en_licencia": false
+  },
+  "buenos aires | olavarria | juzgado 1": {
+   "magistrado": "Ana Mabel Eseverri",
+   "en_licencia": false
+  },
+  "buenos aires | olavarria | juzgado 2": {
+   "magistrado": "María Hilda Galdós",
+   "en_licencia": false
+  },
+  "buenos aires | pergamino | juzgado 1": {
+   "magistrado": "Ramiro Ricardo Guerrico",
+   "en_licencia": false
+  },
+  "buenos aires | pergamino | juzgado 2": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | pergamino | juzgado 3": {
+   "magistrado": "Renato Eduardo Santore",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 1": {
+   "magistrado": "Fernando Ernesto Rodríguez",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 10": {
+   "magistrado": "Vivian Cintia Díaz",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 11": {
+   "magistrado": "Eduardo Enrici",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 2": {
+   "magistrado": "Hernán Señaris",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 3": {
+   "magistrado": "Diana Ivone Español",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 4": {
+   "magistrado": "José Gustavo Fuchs",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 5": {
+   "magistrado": "- Vacante",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 6": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 7": {
+   "magistrado": "Fernando Sarries",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 8": {
+   "magistrado": "Claudia Noemí Celerier",
+   "en_licencia": false
+  },
+  "buenos aires | quilmes | juzgado 9": {
+   "magistrado": "María del Carmen Campodónico",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 1": {
+   "magistrado": "Soledad de Vedia",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 10": {
+   "magistrado": "Valeria Antos",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 11": {
+   "magistrado": "Marta Mónica Capalbo",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 12": {
+   "magistrado": "- Vacante Subroga el Dr. Mariano Luis Vieyra",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 13": {
+   "magistrado": "Guillermo Daniel Ottaviano",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 14": {
+   "magistrado": "Pablo Lautaro García Pazos",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 15": {
+   "magistrado": "Mariano Luis Vieyra",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 16": {
+   "magistrado": "María Teresa Petrone",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 2": {
+   "magistrado": "Mariano García Franqueira",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 3": {
+   "magistrado": "María Alejandra Peña",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 4": {
+   "magistrado": "Miguel Luis Álvarez",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 5": {
+   "magistrado": "Alicia Angela Ortolani",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 6": {
+   "magistrado": "Mariano Aristóbulo Bonanni",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 7": {
+   "magistrado": "Maria Cecilia Padrones",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 8": {
+   "magistrado": "María Laura Iglesias",
+   "en_licencia": false
+  },
+  "buenos aires | san isidro | juzgado 9": {
+   "magistrado": "Gabriela Antonia Paladín",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 1": {
+   "magistrado": "Laura Elizabeth Mato",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 10": {
+   "magistrado": "Edith Irene Rota",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 2": {
+   "magistrado": "Agustín Marano",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 3": {
+   "magistrado": "Alejandra Silvia Ronsini",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 4": {
+   "magistrado": "Norberto Luis Valentini",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 5": {
+   "magistrado": "Mariano Gastón Sohaner",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 6": {
+   "magistrado": "Ignacio Alberto Trotta",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 7": {
+   "magistrado": "Rubén Daniel Iglesias",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 8": {
+   "magistrado": "Nora Graciela Módolo",
+   "en_licencia": false
+  },
+  "buenos aires | san justo | juzgado 9": {
+   "magistrado": "Rodrigo Carlos Suárez Della Porta",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 1": {
+   "magistrado": "- vacante",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 10": {
+   "magistrado": "Elina Mercedes Fernández",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 11": {
+   "magistrado": "- Vacante Subroga el Dr. Marcelo Escola",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 12": {
+   "magistrado": "Verónica Viviana Vidal",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 2": {
+   "magistrado": "- Vacante Subroga el Dr. Federico Gregorio Eribe",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 3": {
+   "magistrado": "Silvio José Mazzarello",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 4": {
+   "magistrado": "Federico Gregorio Gabriel Eribe",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 5": {
+   "magistrado": "Gladys Mabel Zaldúa",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 6": {
+   "magistrado": "Marcelo Pablo Escola",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 7": {
+   "magistrado": "Claudio Hugo Fede",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 8": {
+   "magistrado": "- Vacante Subroga la Dra. Elina Mercedes Fernandez",
+   "en_licencia": false
+  },
+  "buenos aires | san martin | juzgado 9": {
+   "magistrado": "Paulo Alberto Maresca",
+   "en_licencia": false
+  },
+  "buenos aires | san nicolas | juzgado 1": {
+   "magistrado": "Hernán Víctor Prat",
+   "en_licencia": false
+  },
+  "buenos aires | san nicolas | juzgado 2": {
+   "magistrado": "Jose Ricardo Eseverri",
+   "en_licencia": false
+  },
+  "buenos aires | san nicolas | juzgado 3": {
+   "magistrado": "Esteban Luis Magni",
+   "en_licencia": false
+  },
+  "buenos aires | san nicolas | juzgado 4": {
+   "magistrado": "María Eugenia Sormani",
+   "en_licencia": false
+  },
+  "buenos aires | san nicolas | juzgado 5": {
+   "magistrado": "José Ignacio Ondarcuhu",
+   "en_licencia": false
+  },
+  "buenos aires | san nicolas | juzgado 6": {
+   "magistrado": "Fernando Alberto Enghelmayer",
+   "en_licencia": false
+  },
+  "buenos aires | tandil | juzgado 1": {
+   "magistrado": "José Martín Zárate",
+   "en_licencia": true
+  },
+  "buenos aires | tandil | juzgado 2": {
+   "magistrado": "Francisco Augusto Blanc",
+   "en_licencia": false
+  },
+  "buenos aires | tandil | juzgado 3": {
+   "magistrado": "Sebastián Manuel Sarde",
+   "en_licencia": false
+  },
+  "buenos aires | trenque lauquen | juzgado 1": {
+   "magistrado": "- Vacante Subroga el Dr. Mendez Carlos",
+   "en_licencia": false
+  },
+  "buenos aires | trenque lauquen | juzgado 2": {
+   "magistrado": "Sebastian Alejandro Martiarena",
+   "en_licencia": false
+  },
+  "buenos aires | tres arroyos | juzgado 1": {
+   "magistrado": "Fernando Marcelo Elizalde",
+   "en_licencia": false
+  },
+  "buenos aires | tres arroyos | juzgado 2": {
+   "magistrado": "- Vacante subrogancia rotativa",
+   "en_licencia": false
+  },
+  "buenos aires | zarate | juzgado 2": {
+   "magistrado": "Mariano Carlos Otero",
+   "en_licencia": false
+  },
+  "buenos aires | zarate | juzgado 4": {
+   "magistrado": "Leandro Marcos Cappello",
+   "en_licencia": false
+  }
+ }
+}

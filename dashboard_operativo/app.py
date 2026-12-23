@@ -794,9 +794,10 @@ def pagina_nacional():
   comparación WJP / CEPEJ / CEJAS e Índice de Riesgo Algorítmico.
   Datos: <em>scraper_juzgados_nacional.py</em> sobre estadisticas.pjn.gov.ar
   y el Programa de Oralidad Civil.<br>
-  <strong>Casi todos son juzgados civiles provinciales.</strong> El padrón oficial de jueces
-  solo abarca la justicia federal y nacional: por eso en ellos el titular y el estado del cargo
-  figuran "Sin dato". Los juzgados federales muestran el titular del padrón vigente.
+  <strong>Casi todos son juzgados civiles provinciales.</strong> En los de la provincia de Buenos Aires
+  el titular sale de la Guía Judicial de su Suprema Corte; en los federales, del padrón nacional.
+  Es el titular actual, no necesariamente el del período de las estadísticas. En las demás
+  provincias figura "Sin dato".
 </div>
 
 <!-- KPIs ─────────────────────────────────────── -->
@@ -1279,7 +1280,7 @@ function abrirDetalle(r) {
   const provincial = r.total_causas_oral > 0;
   const sinDato = motivo => '<span style="color:#94a3b8">Sin dato: '+motivo+'</span>';
   const sinJuez = sinDato(provincial
-    ? 'juzgado provincial, no figura en el padrón federal y nacional'
+    ? 'juzgado provincial sin titular en las fuentes cargadas'
     : 'la fila no identifica un juzgado en particular');
   const sinMora = sinDato(provincial
     ? 'las causas no tienen fecha de ingreso'
@@ -1320,7 +1321,7 @@ function abrirDetalle(r) {
     <!-- Magistrado -->
     <div class="pd-sec">👤 Magistrado</div>
     ${row('Nombre', r.magistrado||sinJuez)}
-    ${r.magistrado&&!provincial ? row('Fuente del titular', 'Padrón vigente de magistrados (datos.jus.gob.ar)', '#94a3b8') : ''}
+    ${r.magistrado&&r.magistrado_fuente ? row('Fuente del titular', r.magistrado_fuente, '#94a3b8') : ''}
     ${row('Antigüedad', r.antiguedad_anos!=null?r.antiguedad_anos+' años':null)}
     ${row('Fecha de jura', r.fecha_jura||null, '#94a3b8')}
     ${row('Estado', r.vacante==null

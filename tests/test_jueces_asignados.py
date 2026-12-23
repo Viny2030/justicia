@@ -45,12 +45,15 @@ def test_sin_juez_no_es_vacante_ni_activo():
     assert s.SIN_JUEZ["vacante"] is None and s.SIN_JUEZ["en_licencia"] is None
 
 
-def test_archivo_publicado_sin_jueces_en_juzgados_provinciales():
-    """Sobre el juzgados_nacional.json que sirve el sitio."""
+def test_archivo_publicado_sin_jueces_ajenos():
+    """Sobre el juzgados_nacional.json que sirve el sitio: cada titular sale del
+    padrón federal o, con la misma ciudad y número, de una guía provincial."""
     with open(os.path.join(RAIZ, "juzgados_nacional.json"), encoding="utf-8") as f:
         filas = json.load(f)
     with open(os.path.join(RAIZ, "magistrados.json"), encoding="utf-8") as f:
         organos = {m["organo_nombre"].strip().lower() for m in json.load(f)}
+    guia = s.cargar_jueces_provinciales()
     ajenos = [r["juzgado"] for r in filas if r.get("magistrado")
+              and (s.buscar_juez_provincial(r["juzgado"], guia) or {}).get("magistrado") != r["magistrado"]
               and s.ORGANOS_PJN.get(r["juzgado"].lower(), r["juzgado"].strip().lower()) not in organos]
     assert ajenos == []

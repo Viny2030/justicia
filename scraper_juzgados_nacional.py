@@ -28,6 +28,8 @@ from urllib.parse import urljoin, urlparse
 
 import pandas as pd
 
+from scraper_jueces_pba import normalizar
+
 # ── CONFIG ────────────────────────────────────────────────────────────────────
 ROOT       = Path(__file__).parent
 OUT_JSON   = ROOT / "juzgados_nacional.json"
@@ -402,6 +404,22 @@ def buscar_magistrado(organismo, mags):
     clave = _nfc(organismo).strip().lower()
     return mags.get(ORGANOS_PJN.get(clave, clave), SIN_JUEZ)
 
+def cargar_jueces_provinciales():
+    """Guías judiciales provinciales (hoy solo Buenos Aires, scraper_jueces_pba.py)."""
+    path = ROOT / "jueces_provinciales.json"
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        d = json.load(f)
+    fuente = f"{d['fuente']}, consultada el {date.fromisoformat(d['consultado']):%d/%m/%Y}"
+    return {k: {**v, "magistrado_fuente": fuente} for k, v in d["juzgados"].items()}
+
+
+def buscar_juez_provincial(organismo, guia):
+    """Solo coincidencia exacta de provincia, ciudad y número (sin mirar tildes)."""
+    return guia.get(normalizar(organismo))
+
+
 def cargar_vacantes():
     path = ROOT / "vacantes.json"
     if not path.exists():
@@ -570,6 +588,7 @@ def main():
     log.info("\n=== PASO 5: Cruce con magistrados y vacantes ===")
     mags = cargar_magistrados()
     vacs = cargar_vacantes()
+    guia_provincial = cargar_jueces_provinciales()
 
     # ── 5. Unificar ──
     log.info("\n=== PASO 6: Unificación y cálculo IRA ===")
@@ -619,6 +638,9 @@ def main():
         }
 
         mag = buscar_magistrado(organismo, mags)
+        mag = {**mag, "magistrado_fuente": ""} if mag is SIN_JUEZ else {
+            **mag, "magistrado_fuente": "Padrón vigente de magistrados (datos.jus.gob.ar)"}
+        mag.update(buscar_juez_provincial(organismo, guia_provincial) or {})
 
         r.update({
             **mag,

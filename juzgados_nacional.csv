@@ -1,310 +1,310 @@
-﻿juzgado,jurisdiccion,fuero,anio,pendientes_inicio,pendientes_cierre,agregadas,dictadas_def,dictadas_inter,ingresos,resueltos,clearance_rate,disposition_time,total_causas_oral,mora_2anios,pct_mora,objeto_principal,vs_wjp_civil,gap_wjp_civil,vs_cepej_cr,vs_cepej_dt,magistrado,fecha_jura,antiguedad_anos,en_licencia,vacante,concurso_activo,concurso_numero,sin_datos_estadisticos,muestra_insuficiente,ira_score,ira_semaforo
-Buenos Aires | Avellaneda | Juzgado 1,,Civil,,0,429,0,53,0,0,53,11.0,815.0,482,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.11,-0.31,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Avellaneda | Juzgado 2,,Civil,,0,615,0,19,0,0,19,3.0,560.0,634,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.03,-0.39,BAJO,ALTO,,,,,,False,,False,False,54.3,🟡
-Buenos Aires | Azul | Juzgado 1,,Civil,,0,112,0,43,0,0,43,27.7,452.0,155,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.277,-0.143,BAJO,ALTO,,,,,,False,,False,False,49.7,🟡
-Buenos Aires | Azul | Juzgado 2,,Civil,,0,157,0,92,0,0,92,36.9,555.0,249,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.369,-0.051,BAJO,ALTO,,,,,,False,,False,False,54.1,🟡
-Buenos Aires | Azul | Juzgado 3,,Civil,,0,123,0,35,0,0,35,22.2,383.0,158,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.222,-0.198,BAJO,ALTO,,,,,,False,,False,False,46.7,🟡
-Buenos Aires | Bahia Blanca | Juzgado 1,,Civil,,0,21,0,12,0,0,12,36.4,344.0,33,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.364,-0.056,BAJO,ALTO,,,,,,False,,False,False,45.0,🟡
-Buenos Aires | Bahia Blanca | Juzgado 2,,Civil,,0,200,0,64,0,0,64,24.2,506.0,264,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.242,-0.178,BAJO,ALTO,,,,,,False,,False,False,52.0,🟡
-Buenos Aires | Bahia Blanca | Juzgado 3,,Civil,,0,102,0,9,0,0,9,8.1,434.0,111,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.081,-0.339,BAJO,ALTO,,,,,,False,,False,False,48.9,🟡
-Buenos Aires | Bahia Blanca | Juzgado 4,,Civil,,0,139,0,42,0,0,42,23.2,291.0,181,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.232,-0.188,BAJO,ALTO,,,,,,False,,False,False,42.7,🟡
-Buenos Aires | Bahia Blanca | Juzgado 6,,Civil,,0,159,0,31,0,0,31,16.3,601.0,190,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.163,-0.257,BAJO,ALTO,,,,,,False,,False,False,56.1,🟡
-Buenos Aires | Campana | Juzgado 3,,Civil,,0,127,0,194,0,0,194,60.4,1141.0,321,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.604,0.184,BAJO,ALTO,,,,,,False,,False,False,54.8,🟡
-Buenos Aires | Dolores | Juzgado 1,,Civil,,0,111,0,106,0,0,106,48.8,641.0,217,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.488,0.068,BAJO,ALTO,,,,,,False,,False,False,57.9,🟡
-Buenos Aires | Dolores | Juzgado 2,,Civil,,0,329,0,263,0,0,263,44.4,771.0,592,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.444,0.024,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Dolores | Juzgado 3,,Civil,,0,130,0,47,0,0,47,26.6,621.0,177,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.266,-0.154,BAJO,ALTO,,,,,,False,,False,False,57.0,🟡
-Buenos Aires | Dolores | Juzgado 4,,Civil,,0,138,0,143,0,0,143,50.9,1011.0,281,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.509,0.089,BAJO,ALTO,,,,,,False,,False,False,59.5,🟡
-Buenos Aires | Junin | Juzgado 1,,Civil,,0,445,0,183,0,0,183,29.1,710.0,628,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.291,-0.129,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Junin | Juzgado 2,,Civil,,0,315,0,162,0,0,162,34.0,478.0,477,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.34,-0.08,BAJO,ALTO,,,,,,False,,False,False,50.8,🟡
-Buenos Aires | Junin | Juzgado 3,,Civil,,0,258,0,90,0,0,90,25.9,444.0,348,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.259,-0.161,BAJO,ALTO,,,,,,False,,False,False,49.3,🟡
-Buenos Aires | Junin | Juzgado 4,,Civil,,0,283,0,125,0,0,125,30.6,582.0,408,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.306,-0.114,BAJO,ALTO,,,,,,False,,False,False,55.3,🟡
-Buenos Aires | La Plata | Juzgado 1,,Civil,,0,158,0,108,0,0,108,40.6,756.0,266,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.406,-0.014,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 10,,Civil,,0,136,0,57,0,0,57,29.5,719.0,193,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.295,-0.125,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 11,,Civil,,0,1,0,70,0,0,70,98.6,727.0,71,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.986,0.566,BAJO,ALTO,,,,,,False,,False,False,20.7,🟢
-Buenos Aires | La Plata | Juzgado 12,,Civil,,0,213,0,107,0,0,107,33.4,914.0,320,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.334,-0.086,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 14,,Civil,,0,261,0,155,0,0,155,37.3,585.0,416,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.373,-0.047,BAJO,ALTO,,,,,,False,,False,False,55.4,🟡
-Buenos Aires | La Plata | Juzgado 17,,Civil,,0,245,0,169,0,0,169,40.8,1256.0,414,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.408,-0.012,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 18,,Civil,,0,269,0,138,0,0,138,33.9,871.0,407,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.339,-0.081,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 19,,Civil,,0,113,0,248,0,0,248,68.7,953.0,361,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.687,0.267,BAJO,ALTO,,,,,,False,,False,False,50.6,🟡
-Buenos Aires | La Plata | Juzgado 2,,Civil,,0,261,0,148,0,0,148,36.2,959.0,409,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.362,-0.058,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 20,,Civil,,0,223,0,30,0,0,30,11.9,489.0,253,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.119,-0.301,BAJO,ALTO,,,,,,False,,False,False,51.3,🟡
-Buenos Aires | La Plata | Juzgado 4,,Civil,,0,208,0,71,0,0,71,25.4,1050.0,279,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.254,-0.166,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 5,,Civil,,0,115,0,75,0,0,75,39.5,875.0,190,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.395,-0.025,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | La Plata | Juzgado 6,,Civil,,0,97,0,79,0,0,79,44.9,916.0,176,0.0,0.0, ,0.449,0.029,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Lanus | Juzgado 2,,Civil,,0,460,0,171,0,0,171,27.1,876.0,631,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.271,-0.149,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Lomas De Zamora | Juzgado 1,,Civil,,0,3,0,7,0,0,7,70.0,354.0,10,0.0,0.0,DESALOJO (EXCEPTO POR FALTA DE PAGO),0.7,0.28,BAJO,ALTO,,,,,,False,,False,False,35.4,🟡
-Buenos Aires | Lomas De Zamora | Juzgado 11,,Civil,,0,637,0,55,0,0,55,7.9,1961.0,692,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.079,-0.341,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Lomas De Zamora | Juzgado 7,,Civil,,0,1,0,32,0,0,32,97.0,716.0,33,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.97,0.55,BAJO,ALTO,,,,,,False,,False,False,21.5,🟢
-Buenos Aires | Mar Del Plata | Juzgado 1,,Civil,,0,209,0,44,0,0,44,17.4,775.0,253,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.174,-0.246,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mar Del Plata | Juzgado 10,,Civil,,0,241,0,237,0,0,237,49.6,1017.0,478,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.496,0.076,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mar Del Plata | Juzgado 11,,Civil,,0,137,0,48,0,0,48,25.9,404.0,185,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.259,-0.161,BAJO,ALTO,,,,,,False,,False,False,47.6,🟡
-Buenos Aires | Mar Del Plata | Juzgado 13,,Civil,,0,119,0,94,0,0,94,44.1,672.0,213,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.441,0.021,BAJO,ALTO,,,,,,False,,False,False,59.2,🟡
-Buenos Aires | Mar Del Plata | Juzgado 14,,Civil,,0,268,0,43,0,0,43,13.8,1213.0,311,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.138,-0.282,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mar Del Plata | Juzgado 15,,Civil,,0,379,0,191,0,0,191,33.5,399.0,570,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.335,-0.085,BAJO,ALTO,,,,,,False,,False,False,47.3,🟡
-Buenos Aires | Mar Del Plata | Juzgado 16,,Civil,,0,395,0,122,0,0,122,23.6,409.0,517,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.236,-0.184,BAJO,ALTO,,,,,,False,,False,False,47.8,🟡
-Buenos Aires | Mar Del Plata | Juzgado 2,,Civil,,0,145,0,117,0,0,117,44.7,866.0,262,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.447,0.027,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mar Del Plata | Juzgado 3,,Civil,,0,307,0,211,0,0,211,40.7,784.0,518,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.407,-0.013,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mar Del Plata | Juzgado 6,,Civil,,0,225,0,58,0,0,58,20.5,364.0,283,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.205,-0.215,BAJO,ALTO,,,,,,False,,False,False,45.8,🟡
-Buenos Aires | Mar Del Plata | Juzgado 7,,Civil,,0,141,0,112,0,0,112,44.3,835.0,253,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.443,0.023,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mar Del Plata | Juzgado 8,,Civil,,0,208,0,42,0,0,42,16.8,598.0,250,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.168,-0.252,BAJO,ALTO,,,,,,False,,False,False,56.0,🟡
-Buenos Aires | Mar Del Plata | Juzgado 9,,Civil,,0,279,0,117,0,0,117,29.5,950.0,396,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.295,-0.125,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mercedes | Juzgado 1,,Civil,,0,120,0,20,0,0,20,14.3,799.0,140,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.143,-0.277,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Mercedes | Juzgado 10,,Civil,,0,186,0,25,0,0,25,11.8,662.0,211,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.118,-0.302,BAJO,ALTO,,,,,,False,,False,False,58.8,🟡
-Buenos Aires | Mercedes | Juzgado 4,,Civil,,0,134,0,53,0,0,53,28.3,673.0,187,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.283,-0.137,BAJO,ALTO,,,,,,False,,False,False,59.3,🟡
-Buenos Aires | Mercedes | Juzgado 6,,Civil,,0,156,0,134,0,0,134,46.2,1063.0,290,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.462,0.042,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Moreno-General Rodriguez | Juzgado 1,,Civil,,0,286,0,84,0,0,84,22.7,675.0,370,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.227,-0.193,BAJO,ALTO,,,,,,False,,False,False,59.3,🟡
-Buenos Aires | Moreno-General Rodriguez | Juzgado 2,,Civil,,0,400,0,134,0,0,134,25.1,772.0,534,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.251,-0.169,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Moreno-General Rodriguez | Juzgado 3,,Civil,,0,362,0,175,0,0,175,32.6,666.0,537,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.326,-0.094,BAJO,ALTO,,,,,,False,,False,False,59.0,🟡
-Buenos Aires | Moreno-General Rodriguez | Juzgado 4,,Civil,,0,52,0,0,0,0,0,0.0,0.0,52,0.0,0.0,DESALOJO (EXCEPTO POR FALTA DE PAGO),0.0,-0.42,BAJO,—,,,,,,False,,False,False,15.0,🟢
-Buenos Aires | Moron | Juzgado 1,,Civil,,0,210,0,17,0,0,17,7.5,538.0,227,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.075,-0.345,BAJO,ALTO,,,,,,False,,False,False,53.4,🟡
-Buenos Aires | Moron | Juzgado 11,,Civil,,0,474,0,314,0,0,314,39.8,1055.0,788,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.398,-0.022,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Moron | Juzgado 12,,Civil,,0,615,0,216,0,0,216,26.0,816.0,831,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.26,-0.16,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Moron | Juzgado 3,,Civil,,0,233,0,71,0,0,71,23.4,676.0,304,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.234,-0.186,BAJO,ALTO,,,,,,False,,False,False,59.4,🟡
-Buenos Aires | Moron | Juzgado 4,,Civil,,0,184,0,59,0,0,59,24.3,371.0,243,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.243,-0.177,BAJO,ALTO,,,,,,False,,False,False,46.1,🟡
-Buenos Aires | Moron | Juzgado 5,,Civil,,0,347,0,35,0,0,35,9.2,642.0,382,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.092,-0.328,BAJO,ALTO,,,,,,False,,False,False,57.9,🟡
-Buenos Aires | Moron | Juzgado 6,,Civil,,0,290,0,14,0,0,14,4.6,869.0,304,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.046,-0.374,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Moron | Juzgado 7,,Civil,,0,489,0,279,0,0,279,36.3,883.0,768,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.363,-0.057,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Moron | Juzgado 8,,Civil,,0,308,0,109,0,0,109,26.1,712.0,417,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.261,-0.159,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Moron | Juzgado 9,,Civil,,0,99,0,285,0,0,285,74.2,999.0,384,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.742,0.322,BAJO,ALTO,,,,,,False,,False,False,47.9,🟡
-Buenos Aires | Necochea | Juzgado 1,,Civil,,0,143,0,82,0,0,82,36.4,609.0,225,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.364,-0.056,BAJO,ALTO,,,,,,False,,False,False,56.5,🟡
-Buenos Aires | Olavarria | Juzgado 1,,Civil,,0,191,0,187,0,0,187,49.5,639.0,378,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.495,0.075,BAJO,ALTO,,,,,,False,,False,False,57.8,🟡
-Buenos Aires | Olavarria | Juzgado 2,,Civil,,0,189,0,228,0,0,228,54.7,540.0,417,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.547,0.127,BAJO,ALTO,,,,,,False,,False,False,51.1,🟡
-Buenos Aires | Pergamino | Juzgado 1,,Civil,,0,180,0,60,0,0,60,25.0,342.0,240,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.25,-0.17,BAJO,ALTO,,,,,,False,,False,False,44.9,🟡
-Buenos Aires | Pergamino | Juzgado 2,,Civil,,0,9,0,0,0,0,0,0.0,0.0,9,0.0,0.0,DAÑOS Y PERJ. AUTOM. S/LESIONES (EXC. ESTADO),0.0,-0.42,BAJO,—,,,,,,False,,False,True,0.0,⚪
-Buenos Aires | Pergamino | Juzgado 3,,Civil,,0,170,0,119,0,0,119,41.2,462.0,289,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.412,-0.008,BAJO,ALTO,,,,,,False,,False,False,50.1,🟡
-Buenos Aires | Quilmes | Juzgado 10,,Civil,,0,179,0,102,0,0,102,36.3,949.0,281,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.363,-0.057,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Quilmes | Juzgado 3,,Civil,,0,487,0,64,0,0,64,11.6,554.0,551,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.116,-0.304,BAJO,ALTO,,,,,,False,,False,False,54.1,🟡
-Buenos Aires | Quilmes | Juzgado 8,,Civil,,0,677,0,81,0,0,81,10.7,679.0,758,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.107,-0.313,BAJO,ALTO,,,,,,False,,False,False,59.5,🟡
-Buenos Aires | Quilmes | Juzgado 9,,Civil,,0,638,0,167,0,0,167,20.7,818.0,805,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.207,-0.213,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Isidro | Juzgado 11,,Civil,,0,299,0,86,0,0,86,22.3,418.0,385,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.223,-0.197,BAJO,ALTO,,,,,,False,,False,False,48.2,🟡
-Buenos Aires | San Isidro | Juzgado 12,,Civil,,0,355,0,295,0,0,295,45.4,723.0,650,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.454,0.034,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Isidro | Juzgado 14,,Civil,,0,7,0,0,0,0,0,0.0,0.0,7,0.0,0.0,DAÑOS Y PERJ.RESP.PROFESIONAL (EXCLUIDO ESTADO),0.0,-0.42,BAJO,—,,,,,,False,,False,True,0.0,⚪
-Buenos Aires | San Isidro | Juzgado 15,,Civil,,0,392,0,200,0,0,200,33.8,511.0,592,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.338,-0.082,BAJO,ALTO,,,,,,False,,False,False,52.2,🟡
-Buenos Aires | San Isidro | Juzgado 16,,Civil,,0,447,0,267,0,0,267,37.4,386.0,714,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.374,-0.046,BAJO,ALTO,,,,,,False,,False,False,46.8,🟡
-Buenos Aires | San Isidro | Juzgado 2,,Civil,,0,287,0,119,0,0,119,29.3,434.0,406,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.293,-0.127,BAJO,ALTO,,,,,,False,,False,False,48.9,🟡
-Buenos Aires | San Isidro | Juzgado 3,,Civil,,0,309,0,83,0,0,83,21.2,394.0,392,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.212,-0.208,BAJO,ALTO,,,,,,False,,False,False,47.1,🟡
-Buenos Aires | San Isidro | Juzgado 4,,Civil,,0,65,0,0,0,0,0,0.0,0.0,65,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.0,-0.42,BAJO,—,,,,,,False,,False,False,15.0,🟢
-Buenos Aires | San Isidro | Juzgado 5,,Civil,,0,291,0,56,0,0,56,16.1,746.0,347,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.161,-0.259,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Isidro | Juzgado 6,,Civil,,0,35,0,0,0,0,0,0.0,0.0,35,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.0,-0.42,BAJO,—,,,,,,False,,False,False,15.0,🟢
-Buenos Aires | San Isidro | Juzgado 7,,Civil,,0,413,0,59,0,0,59,12.5,678.0,472,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.125,-0.295,BAJO,ALTO,,,,,,False,,False,False,59.5,🟡
-Buenos Aires | San Isidro | Juzgado 9,,Civil,,0,305,0,26,0,0,26,7.9,784.0,331,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.079,-0.341,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Justo | Juzgado 1,,Civil,,0,129,0,29,0,0,29,18.4,1233.0,158,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.184,-0.236,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Justo | Juzgado 10,,Civil,,0,1,0,14,0,0,14,93.3,362.0,15,0.0,0.0,DESALOJO (EXCEPTO POR FALTA DE PAGO),0.933,0.513,BAJO,ALTO,,,,,,False,,False,False,9.1,🟢
-Buenos Aires | San Justo | Juzgado 2,,Civil,,0,262,0,158,0,0,158,37.6,1155.0,420,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.376,-0.044,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Justo | Juzgado 3,,Civil,,0,379,0,150,0,0,150,28.4,1189.0,529,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.284,-0.136,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Justo | Juzgado 4,,Civil,,0,269,0,108,0,0,108,28.6,642.0,377,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.286,-0.134,BAJO,ALTO,,,,,,False,,False,False,57.9,🟡
-Buenos Aires | San Justo | Juzgado 5,,Civil,,0,306,0,193,0,0,193,38.7,1047.0,499,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.387,-0.033,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Justo | Juzgado 6,,Civil,,0,121,0,29,0,0,29,19.3,655.0,150,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.193,-0.227,BAJO,ALTO,,,,,,False,,False,False,58.5,🟡
-Buenos Aires | San Justo | Juzgado 7,,Civil,,0,176,0,16,0,0,16,8.3,516.0,192,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.083,-0.337,BAJO,ALTO,,,,,,False,,False,False,52.4,🟡
-Buenos Aires | San Justo | Juzgado 8,,Civil,,0,309,0,85,0,0,85,21.6,966.0,394,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.216,-0.204,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Justo | Juzgado 9,,Civil,,0,227,0,82,0,0,82,26.5,464.0,309,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.265,-0.155,BAJO,ALTO,,,,,,False,,False,False,50.2,🟡
-Buenos Aires | San Martin | Juzgado 1,,Civil,,0,389,0,82,0,0,82,17.4,829.0,471,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.174,-0.246,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Martin | Juzgado 10,,Civil,,0,330,0,124,0,0,124,27.3,661.0,454,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.273,-0.147,BAJO,ALTO,,,,,,False,,False,False,58.7,🟡
-Buenos Aires | San Martin | Juzgado 11,,Civil,,0,325,0,97,0,0,97,23.0,671.0,422,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.23,-0.19,BAJO,ALTO,,,,,,False,,False,False,59.2,🟡
-Buenos Aires | San Martin | Juzgado 12,,Civil,,0,361,0,75,0,0,75,17.2,850.0,436,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.172,-0.248,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Martin | Juzgado 2,,Civil,,0,367,0,58,0,0,58,13.6,579.0,425,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.136,-0.284,BAJO,ALTO,,,,,,False,,False,False,55.2,🟡
-Buenos Aires | San Martin | Juzgado 3,,Civil,,0,226,0,43,0,0,43,16.0,541.0,269,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.16,-0.26,BAJO,ALTO,,,,,,False,,False,False,53.5,🟡
-Buenos Aires | San Martin | Juzgado 4,,Civil,,0,357,0,44,0,0,44,11.0,634.0,401,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.11,-0.31,BAJO,ALTO,,,,,,False,,False,False,57.6,🟡
-Buenos Aires | San Martin | Juzgado 8,,Civil,,0,381,0,40,0,0,40,9.5,712.0,421,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.095,-0.325,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | San Martin | Juzgado 9,,Civil,,0,266,0,354,0,0,354,57.1,735.0,620,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.571,0.151,BAJO,ALTO,,,,,,False,,False,False,56.5,🟡
-Buenos Aires | San Nicolas | Juzgado 1,,Civil,,0,9,0,53,0,0,53,85.5,477.0,62,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.855,0.435,BAJO,ALTO,,,,,,False,,False,False,33.0,🟡
-Buenos Aires | San Nicolas | Juzgado 3,,Civil,,0,0,0,44,0,0,44,100.0,631.0,44,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),1.0,0.58,OK,ALTO,,,,,,False,,False,False,17.4,🟢
-Buenos Aires | San Nicolas | Juzgado 4,,Civil,,0,5,0,6,0,0,6,54.5,412.0,11,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.545,0.125,BAJO,ALTO,,,,,,False,,False,False,45.7,🟡
-Buenos Aires | San Nicolas | Juzgado 6,,Civil,,0,5,0,31,0,0,31,86.1,642.0,36,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.861,0.441,BAJO,ALTO,,,,,,False,,False,False,39.9,🟡
-Buenos Aires | Tandil | Juzgado 1,,Civil,,0,76,0,33,0,0,33,30.3,779.0,109,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.303,-0.117,BAJO,ALTO,,,,,,False,,False,False,60.0,🔴
-Buenos Aires | Tandil | Juzgado 2,,Civil,,0,140,0,23,0,0,23,14.1,380.0,163,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.141,-0.279,BAJO,ALTO,,,,,,False,,False,False,46.5,🟡
-Buenos Aires | Trenque Lauquen | Juzgado 1,,Civil,,0,277,0,60,0,0,60,17.8,439.0,337,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.178,-0.242,BAJO,ALTO,,,,,,False,,False,False,49.1,🟡
-Buenos Aires | Trenque Lauquen | Juzgado 2,,Civil,,0,338,0,171,0,0,171,33.6,607.0,509,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.336,-0.084,BAJO,ALTO,,,,,,False,,False,False,56.4,🟡
-Buenos Aires | Tres Arroyos | Juzgado 1,,Civil,,0,22,0,10,0,0,10,31.2,630.0,32,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.312,-0.108,BAJO,ALTO,,,,,,False,,False,False,57.4,🟡
-Chaco | Charata | Juzgado Charata - 1,,Civil,,0,59,0,2,0,0,2,3.3,553.0,61,0.0,0.0,DAÑOS Y PERJUICIOS,0.033,-0.387,BAJO,ALTO,,,,,,False,,False,False,54.0,🟡
-Chaco | Charata | Juzgado Charata - 2,,Civil,,0,58,0,1,0,0,1,1.7,555.0,59,0.0,0.0,DAÑOS Y PERJUICIOS,0.017,-0.403,BAJO,ALTO,,,,,,False,,False,False,54.1,🟡
-Chaco | Gral. San Martín | Juzgado Gral. San Martín - 1,,Civil,,0,50,0,0,0,0,0,0.0,556.0,50,0.0,0.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,29.2,🟢
-Chaco | Juan José Castelli | Juzgado Juan José Castelli - 1,,Civil,,0,37,0,0,0,0,0,0.0,560.0,37,0.0,0.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,29.3,🟢
-Chaco | Pcia. Roque Sáenz Peña | Juzgado Pcia. Roque Sáenz Peña - 1,,Civil,,0,114,0,0,0,0,0,0.0,557.0,114,0.0,0.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,29.2,🟢
-Chaco | Pcia. Roque Sáenz Peña | Juzgado Pcia. Roque Sáenz Peña - 2,,Civil,,0,125,0,2,0,0,2,1.6,550.0,127,0.0,0.0,DAÑOS Y PERJUICIOS,0.016,-0.404,BAJO,ALTO,,,,,,False,,False,False,53.9,🟡
-Chaco | Resistencia | Juzgado Resistencia - 1,,Civil,,0,3,0,0,0,0,0,0.0,542.0,3,0.0,0.0,NULIDAD,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Chaco | Resistencia | Juzgado Resistencia - 14,,Civil,,0,1,0,0,0,0,0,0.0,660.0,1,0.0,0.0,ESCRITURACIÓN,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Chaco | Resistencia | Juzgado Resistencia - 15,,Civil,,0,3,0,0,0,0,0,0.0,631.0,3,0.0,0.0,ESCRITURACIÓN,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Chaco | Resistencia | Juzgado Resistencia - 16,,Civil,,0,104,0,1,0,0,1,1.0,565.0,105,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.01,-0.41,BAJO,ALTO,,,,,,False,,False,False,54.6,🟡
-Chaco | Resistencia | Juzgado Resistencia - 17,,Civil,,0,100,0,2,0,0,2,2.0,550.0,102,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.02,-0.4,BAJO,ALTO,,,,,,False,,False,False,53.9,🟡
-Chaco | Resistencia | Juzgado Resistencia - 19,,Civil,,0,107,0,1,0,0,1,0.9,559.0,108,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.009,-0.411,BAJO,ALTO,,,,,,False,,False,False,54.3,🟡
-Chaco | Resistencia | Juzgado Resistencia - 2,,Civil,,0,96,0,1,0,0,1,1.0,562.0,97,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.01,-0.41,BAJO,ALTO,,,,,,False,,False,False,54.4,🟡
-Chaco | Resistencia | Juzgado Resistencia - 20,,Civil,,0,114,0,0,0,0,0,0.0,560.0,114,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,29.3,🟢
-Chaco | Resistencia | Juzgado Resistencia - 21,,Civil,,0,111,0,1,0,0,1,0.9,565.0,112,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.009,-0.411,BAJO,ALTO,,,,,,False,,False,False,54.6,🟡
-Chaco | Resistencia | Juzgado Resistencia - 22,,Civil,,0,109,0,0,0,0,0,0.0,567.0,109,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,29.7,🟢
-Chaco | Resistencia | Juzgado Resistencia - 3,,Civil,,0,110,0,3,0,0,3,2.7,546.0,113,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.027,-0.393,BAJO,ALTO,,,,,,False,,False,False,53.7,🟡
-Chaco | Resistencia | Juzgado Resistencia - 4,,Civil,,0,109,0,3,0,0,3,2.7,549.0,112,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.027,-0.393,BAJO,ALTO,,,,,,False,,False,False,53.9,🟡
-Chaco | Resistencia | Juzgado Resistencia - 5,,Civil,,0,98,0,4,0,0,4,3.9,534.0,102,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.039,-0.381,BAJO,ALTO,,,,,,False,,False,False,53.2,🟡
-Chaco | Resistencia | Juzgado Resistencia - 6,,Civil,,0,106,0,0,0,0,0,0.0,561.0,106,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,29.4,🟢
-Chaco | Resistencia | Juzgado Resistencia - 7,,Civil,,0,102,0,4,0,0,4,3.8,543.0,106,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.038,-0.382,BAJO,ALTO,,,,,,False,,False,False,53.6,🟡
-Chaco | Resistencia | Juzgado Resistencia - 9,,Civil,,0,115,0,0,0,0,0,0.0,561.0,115,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,29.4,🟢
-Chaco | Villa Ángela | Juzgado Villa Ángela - 1,,Civil,,0,52,0,3,0,0,3,5.5,536.0,55,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.055,-0.365,BAJO,ALTO,,,,,,False,,False,False,53.3,🟡
-Chaco | Villa Ángela | Juzgado Villa Ángela - 2,,Civil,,0,39,0,3,0,0,3,7.1,536.0,42,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.071,-0.349,BAJO,ALTO,,,,,,False,,False,False,53.3,🟡
-Chubut | Comodoro Rivadavia | Juzgado 1,,Civil,,0,7,0,0,0,0,0,0.0,1218.0,7,7.0,100.0,Daños y perjuicios,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Chubut | Comodoro Rivadavia | Juzgado 2,,Civil,,0,21,0,5,0,0,5,19.2,966.0,26,18.0,69.2,Daños y perjuicios,0.192,-0.228,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Chubut | Esquel | Juzgado 1,,Civil,,0,24,0,1,0,0,1,4.0,878.0,25,21.0,84.0,Daños y perjuicios,0.04,-0.38,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Chubut | Lago Puelo | Juzgado 1,,Civil,,0,8,0,0,0,0,0,0.0,914.0,8,8.0,100.0,Daños y perjuicios,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Chubut | Puerto Madryn | Juzgado 1,,Civil,,0,12,0,1,0,0,1,7.7,1063.0,13,8.0,61.5,Daños y perjuicios,0.077,-0.343,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Chubut | Trelew | Juzgado 1,,Civil,,0,8,0,1,0,0,1,11.1,700.0,9,6.0,66.7,Daños y perjuicios,0.111,-0.309,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Chubut | Trelew | Juzgado 2,,Civil,,0,5,0,3,0,0,3,37.5,663.0,8,4.0,50.0,Daños y perjuicios,0.375,-0.045,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com  5A Nom-Sec,,Civil,,0,40,0,14,0,0,14,25.9,703.0,54,13.0,24.1,ORDINARIO - TRAM ORAL,0.259,-0.161,BAJO,ALTO,,,,,,False,,False,False,88.9,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com  6A Nom-Sec,,Civil,,0,45,0,19,0,0,19,29.7,821.0,64,23.0,35.9,ORDINARIO - TRAM ORAL,0.297,-0.123,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com  9A Nom-Sec,,Civil,,0,27,0,4,0,0,4,12.9,642.0,31,6.0,19.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.129,-0.291,BAJO,ALTO,,,,,,False,,False,False,81.2,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 12A Nom-Sec,,Civil,,0,24,0,1,0,0,1,4.0,527.0,25,2.0,8.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.04,-0.38,BAJO,ALTO,,,,,,False,,False,False,62.5,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 15A Nom-Sec,,Civil,,0,39,0,19,0,0,19,32.8,845.0,58,28.0,48.3,ORDINARIO - TRAM ORAL,0.328,-0.092,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 16A Nom-Sec,,Civil,,0,1,0,0,0,0,0,0.0,436.0,1,0.0,0.0,ABREVIADO - DAÑOS Y PERJUICIOS - OTRAS FORMAS DE RESPONSABILIDAD EXTRACONTRACTUAL - TRAM ORAL,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 17A Nom-Sec,,Civil,,0,32,0,9,0,0,9,22.0,710.0,41,19.0,46.3,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.22,-0.2,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 27A Nom-Sec,,Civil,,0,30,0,4,0,0,4,11.8,944.0,34,17.0,50.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.118,-0.302,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 31A Nom-Sec,,Civil,,0,26,0,7,0,0,7,21.2,696.0,33,13.0,39.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.212,-0.208,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 32A Nom-Sec,,Civil,,0,22,0,8,0,0,8,26.7,612.0,30,7.0,23.3,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.267,-0.153,BAJO,ALTO,,,,,,False,,False,False,84.6,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 34A Nom-Sec,,Civil,,0,28,0,7,0,0,7,20.0,667.0,35,8.0,22.9,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.2,-0.22,BAJO,ALTO,,,,,,False,,False,False,86.5,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 35A Nom-Sec,,Civil,,0,26,0,5,0,0,5,16.1,543.0,31,5.0,16.1,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.161,-0.259,BAJO,ALTO,,,,,,False,,False,False,72.9,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 36A Nom-Sec,,Civil,,0,28,0,5,0,0,5,15.2,784.0,33,15.0,45.5,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.152,-0.268,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 48A Nom-Sec,,Civil,,0,26,0,3,0,0,3,10.3,582.0,29,3.0,10.3,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.103,-0.317,BAJO,ALTO,,,,,,False,,False,False,67.7,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 49A Nom-Sec,,Civil,,0,24,0,15,0,0,15,38.5,567.0,39,6.0,15.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.385,-0.035,BAJO,ALTO,,,,,,False,,False,False,73.1,🔴
-Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 51A Nom-Sec,,Civil,,0,56,0,3,0,0,3,5.1,1078.0,59,40.0,67.8,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.051,-0.369,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.2A,,Civil,,0,14,0,4,0,0,4,22.2,669.0,18,7.0,38.9,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.222,-0.198,BAJO,ALTO,,,,,,False,,False,False,89.1,🔴
-Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.3A-Sec.5 - Rio Cuarto,,Civil,,0,1,0,0,0,0,0,0.0,439.0,1,0.0,0.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.4A-Sec.7 - Rio Cuarto,,Civil,,0,1,0,0,0,0,0,0.0,1091.0,1,1.0,100.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.6A,,Civil,,0,17,0,16,0,0,16,48.5,707.0,33,14.0,42.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.485,0.065,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.7A,,Civil,,0,32,0,17,0,0,17,34.7,667.0,49,14.0,28.6,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.347,-0.073,BAJO,ALTO,,,,,,False,,False,False,89.0,🔴
-Entre Ríos | Chajarí | Juzgado 1,,Civil,,0,15,0,22,0,0,22,59.5,618.0,37,8.0,21.6,ORDINARIO DAÑOS Y PERJUICIOS,0.595,0.175,BAJO,ALTO,,,,,,False,,False,False,78.0,🔴
-Entre Ríos | Chajarí | Juzgado 2,,Civil,,0,19,0,12,0,0,12,38.7,946.0,31,14.0,45.2,ORDINARIO DAÑOS Y PERJUICIOS,0.387,-0.033,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Colón | Juzgado 1,,Civil,,0,29,0,6,0,0,6,17.1,1294.0,35,29.0,82.9,USUCAPION,0.171,-0.249,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Colón | Juzgado 2,,Civil,,0,17,0,9,0,0,9,34.6,1237.0,26,15.0,57.7,USUCAPION,0.346,-0.074,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Concordia | Juzgado 1,,Civil,,0,12,0,25,0,0,25,67.6,681.0,37,11.0,29.7,ORDINARIO DAÑOS Y PERJUICIOS,0.676,0.256,BAJO,ALTO,,,,,,False,,False,False,80.8,🔴
-Entre Ríos | Concordia | Juzgado 2,,Civil,,0,21,0,18,0,0,18,46.2,964.0,39,21.0,53.8,ORDINARIO,0.462,0.042,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Concordia | Juzgado 3,,Civil,,0,23,0,9,0,0,9,28.1,898.0,32,19.0,59.4,ORDINARIO,0.281,-0.139,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Concordia | Juzgado 4,,Civil,,0,21,0,16,0,0,16,43.2,825.0,37,18.0,48.6,ORDINARIO,0.432,0.012,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Concordia | Juzgado 6,,Civil,,0,21,0,24,0,0,24,53.3,804.0,45,20.0,44.4,ORDINARIO (CIVIL),0.533,0.113,BAJO,ALTO,,,,,,False,,False,False,88.3,🔴
-Entre Ríos | Diamante | Juzgado 1,,Civil,,0,28,0,21,0,0,21,42.9,1158.0,49,27.0,55.1,ORDINARIO,0.429,0.009,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Federación | Juzgado 1,,Civil,,0,7,0,2,0,0,2,22.2,1142.0,9,7.0,77.8,ORDINARIO,0.222,-0.198,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Entre Ríos | Federal | Juzgado 1,,Civil,,0,11,0,18,0,0,18,62.1,747.0,29,8.0,27.6,DESALOJO,0.621,0.201,BAJO,ALTO,,,,,,False,,False,False,84.0,🔴
-Entre Ríos | Feliciano | Juzgado 1,,Civil,,0,6,0,1,0,0,1,14.3,2058.0,7,6.0,85.7,USUCAPION,0.143,-0.277,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Entre Ríos | Gualeguay | Juzgado 1,,Civil,,0,15,0,13,0,0,13,46.4,789.0,28,12.0,42.9,ORDINARIO DAÑOS Y PERJUICIOS,0.464,0.044,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Gualeguay | Juzgado 2,,Civil,,0,21,0,13,0,0,13,38.2,1039.0,34,21.0,61.8,ORDINARIO DAÑOS Y PERJUICIOS,0.382,-0.038,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Gualeguaychú | Juzgado 1,,Civil,,0,16,0,17,0,0,17,51.5,981.0,33,15.0,45.5,USUCAPION,0.515,0.095,BAJO,ALTO,,,,,,False,,False,False,89.2,🔴
-Entre Ríos | Gualeguaychú | Juzgado 2,,Civil,,0,18,0,13,0,0,13,41.9,967.0,31,17.0,54.8,ORDINARIO DAÑOS Y PERJUICIOS,0.419,-0.001,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Gualeguaychú | Juzgado 3,,Civil,,0,26,0,17,0,0,17,39.5,882.0,43,21.0,48.8,ORDINARIO DAÑOS Y PERJUICIOS,0.395,-0.025,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Islas Del Ibicuy | Juzgado 1,,Civil,,0,2,0,2,0,0,2,50.0,847.0,4,2.0,50.0,DESALOJO,0.5,0.08,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Entre Ríos | La Paz | Juzgado 1,,Civil,,0,5,0,10,0,0,10,66.7,925.0,15,5.0,33.3,ORDINARIO DAÑOS Y PERJUICIOS,0.667,0.247,BAJO,ALTO,,,,,,False,,False,False,81.7,🔴
-Entre Ríos | La Paz | Juzgado 2,,Civil,,0,19,0,6,0,0,6,24.0,1398.0,25,18.0,72.0,USUCAPION,0.24,-0.18,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Nogoyá | Juzgado 1,,Civil,,0,10,0,11,0,0,11,52.4,990.0,21,8.0,38.1,ORDINARIO DAÑ‘OS Y PERJUICIOS,0.524,0.104,BAJO,ALTO,,,,,,False,,False,False,88.8,🔴
-Entre Ríos | Nogoyá | Juzgado 2,,Civil,,0,16,0,8,0,0,8,33.3,955.0,24,15.0,62.5,ORDINARIO DAÑOS Y PERJUICIOS,0.333,-0.087,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Paraná | Juzgado 1,,Civil,,0,20,0,23,0,0,23,53.5,700.0,43,19.0,44.2,ORDINARIO,0.535,0.115,BAJO,ALTO,,,,,,False,,False,False,88.2,🔴
-Entre Ríos | Paraná | Juzgado 2,,Civil,,0,21,0,27,0,0,27,56.2,665.0,48,13.0,27.1,ORDINARIO ACCIDENTES DE TRANSITO,0.562,0.142,BAJO,ALTO,,,,,,False,,False,False,85.8,🔴
-Entre Ríos | Paraná | Juzgado 3,,Civil,,0,25,0,16,0,0,16,39.0,1117.0,41,21.0,51.2,ORDINARIO ACCIDENTES DE TRANSITO,0.39,-0.03,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Paraná | Juzgado 4,,Civil,,0,10,0,9,0,0,9,47.4,775.0,19,9.0,47.4,ORDINARIO,0.474,0.054,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Paraná | Juzgado 5,,Civil,,0,30,0,21,0,0,21,41.2,1083.0,51,29.0,56.9,ORDINARIO ACCIDENTES DE TRANSITO,0.412,-0.008,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Paraná | Juzgado 6,,Civil,,0,27,0,19,0,0,19,41.3,866.0,46,19.0,41.3,ORDINARIO ACCIDENTES DE TRANSITO,0.413,-0.007,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Paraná | Juzgado 7,,Civil,,0,12,0,32,0,0,32,72.7,846.0,44,8.0,18.2,ORDINARIO ACCIDENTES DE TRANSITO,0.727,0.307,BAJO,ALTO,,,,,,False,,False,False,70.5,🔴
-Entre Ríos | Paraná | Juzgado 8,,Civil,,0,15,0,26,0,0,26,63.4,749.0,41,14.0,34.1,ORDINARIO ACCIDENTES DE TRANSITO,0.634,0.214,BAJO,ALTO,,,,,,False,,False,False,83.3,🔴
-Entre Ríos | San Salvador | Juzgado 1,,Civil,,0,20,0,1,0,0,1,4.8,1143.0,21,19.0,90.5,USUCAPION,0.048,-0.372,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Tala | Juzgado 1,,Civil,,0,20,0,18,0,0,18,47.4,743.0,38,18.0,47.4,USUCAPION,0.474,0.054,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Uruguay | Juzgado 1,,Civil,,0,44,0,13,0,0,13,22.8,1102.0,57,41.0,71.9,ORDINARIO DAÑOS Y PERJUICIOS,0.228,-0.192,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Uruguay | Juzgado 2,,Civil,,0,40,0,14,0,0,14,25.9,1138.0,54,39.0,72.2,ORDINARIO DAÑOS Y PERJUICIOS,0.259,-0.161,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Victoria | Juzgado 1,,Civil,,0,9,0,13,0,0,13,59.1,1172.0,22,9.0,40.9,USUCAPION,0.591,0.171,BAJO,ALTO,,,,,,False,,False,False,85.5,🔴
-Entre Ríos | Villaguay | Juzgado 1,,Civil,,0,20,0,10,0,0,10,33.3,1033.0,30,19.0,63.3,USUCAPION,0.333,-0.087,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Entre Ríos | Villaguay | Juzgado 2,,Civil,,0,12,0,12,0,0,12,50.0,1083.0,24,9.0,37.5,USUCAPION,0.5,0.08,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Juzgados Federales,Federal de Comodoro Rivadavia,Federal,,0,969,9,1001,205,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,,,,,,False,,False,False,15.0,🟢
-Juzgados Federales | Caleta Olivia,Federal de Comodoro Rivadavia,Federal,,0,782,0,782,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"YAÑEZ, Marta Isabel",2011-01-24,15.0,False,False,False,,False,False,15.0,🟢
-Juzgados Federales | Comodoro Rivadavia,Federal de Comodoro Rivadavia,Federal,,0,540,0,540,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"PARCIO DE SELEME, Eva Liliana",2001-12-12,25.0,False,False,False,,False,False,15.0,🟢
-Juzgados Federales | Esquel,Federal de Comodoro Rivadavia,Federal,,0,302,0,302,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"OTRANTO, Guido Sebastián",2011-09-09,15.0,False,False,False,,False,False,15.0,🟢
-Juzgados Federales | Rawson N° 1,Federal de Comodoro Rivadavia,Federal,,0,744,16,749,309,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"SASTRE, Hugo Ricardo",2008-04-01,18.0,False,False,False,,False,False,15.0,🟢
-Juzgados Federales | Rawson N° 2,Federal de Comodoro Rivadavia,Federal,,0,2535,0,2535,1091,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"LLERAL, Guillermo Gustavo",2016-10-04,10.0,False,False,False,,False,False,15.0,🟢
-Juzgados Federales | Río Gallegos,Federal de Comodoro Rivadavia,Federal,,1,426,0,426,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"VÁZQUEZ, Claudio Marcelo",2020-11-24,6.0,False,False,False,,False,False,15.0,🟢
-Juzgados Federales | Río Grande,Federal de Comodoro Rivadavia,Federal,,0,141,0,141,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"BORRUTO, Mariel Ester",2019-05-09,7.0,False,False,False,,False,False,15.0,🟢
-Juzgados Federales | Ushuaia,Federal de Comodoro Rivadavia,Federal,,1,49,0,49,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"CALVETE, Federico Heriberto",2001-12-05,25.0,False,False,False,,False,False,15.0,🟢
-San Juan | Juzgado Administrativo - Contencioso,,Civil,,0,19,0,1,0,0,1,5.0,1137.0,20,16.0,80.0,ORDINARIO,0.05,-0.37,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Civil - 11°,,Civil,,0,70,0,3,0,0,3,4.1,807.0,73,39.0,53.4,ORDINARIO,0.041,-0.379,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Civil - 1°,,Civil,,0,40,0,1,0,0,1,2.4,530.0,41,0.0,0.0,ORDINARIO,0.024,-0.396,BAJO,ALTO,,,,,,False,,False,False,53.0,🟡
-San Juan | Juzgado Civil - 3°,,Civil,,0,83,0,5,0,0,5,5.7,770.0,88,43.0,48.9,ORDINARIO,0.057,-0.363,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Civil - 4°,,Civil,,0,99,0,3,0,0,3,2.9,816.0,102,43.0,42.2,ORDINARIO,0.029,-0.391,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Civil - 5°,,Civil,,0,41,0,1,0,0,1,2.4,1244.0,42,31.0,73.8,DAÑOS Y PERJUICIOS,0.024,-0.396,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Civil - 7°,,Civil,,0,142,0,0,0,0,0,0.0,1339.0,142,33.0,23.2,ORDINARIO,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,62.8,🔴
-San Juan | Juzgado Civil - 8°,,Civil,,0,44,0,0,0,0,0,0.0,798.0,44,13.0,29.5,ORDINARIO,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,65.0,🔴
-San Juan | Juzgado Civil - 9°,,Civil,,0,128,0,5,0,0,5,3.8,781.0,133,42.0,31.6,ORDINARIO,0.038,-0.382,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Especial - Comercial Especial,,Comercial,,0,8,0,2,0,0,2,20.0,1050.0,10,7.0,70.0,REVISIÓN (ART. 37 LEY 24522),0.2,-0.22,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Laboral - 1°,,Laboral,,0,157,0,0,0,0,0,0.0,537.0,157,3.0,1.9,ORDINARIO,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,30.6,🟡
-San Juan | Juzgado Laboral - 2°,,Laboral,,0,163,0,16,0,0,16,8.9,544.0,179,12.0,6.7,ORDINARIO,0.089,-0.331,BAJO,ALTO,,,,,,False,,False,False,61.7,🔴
-San Juan | Juzgado Laboral - 3°,,Laboral,,0,204,0,59,0,0,59,22.4,622.0,263,63.0,24.0,ORDINARIO,0.224,-0.196,BAJO,ALTO,,,,,,False,,False,False,85.8,🔴
-San Juan | Juzgado Laboral - 4°,,Laboral,,0,166,0,2,0,0,2,1.2,625.0,168,37.0,22.0,ORDINARIO,0.012,-0.408,BAJO,ALTO,,,,,,False,,False,False,83.6,🔴
-San Juan | Juzgado Laboral - 5°,,Laboral,,0,152,0,18,0,0,18,10.6,883.0,170,113.0,66.5,ORDINARIO,0.106,-0.314,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-San Juan | Juzgado Laboral - 6°,,Laboral,,0,142,0,12,0,0,12,7.8,492.0,154,0.0,0.0,ORDINARIO,0.078,-0.342,BAJO,ALTO,,,,,,False,,False,False,51.4,🟡
-Santa Fe | Rosario | Circuito | Juzgado 1,,Civil,,0,542,0,98,0,0,98,15.3,681.0,640,183.0,28.6,DAÑOS Y PERJUICIOS,0.153,-0.267,BAJO,ALTO,,,,,,False,,False,False,89.6,🔴
-Santa Fe | Rosario | Circuito | Juzgado 2,,Civil,,0,633,0,124,0,0,124,16.4,736.0,757,348.0,46.0,DAÑOS Y PERJUICIOS,0.164,-0.256,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Circuito | Juzgado 3,,Civil,,0,666,0,149,0,0,149,18.3,725.0,815,342.0,42.0,DAÑOS Y PERJUICIOS,0.183,-0.237,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Circuito | Juzgado 4,,Civil,,0,614,0,86,0,0,86,12.3,768.0,700,343.0,49.0,DAÑOS Y PERJUICIOS,0.123,-0.297,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Circuito | Juzgado 5,,Civil,,0,712,0,76,0,0,76,9.6,779.0,788,388.0,49.2,DAÑOS Y PERJUICIOS,0.096,-0.324,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 1,,Civil,,0,136,0,13,0,0,13,8.7,1154.0,149,98.0,65.8,DAÑOS Y PERJUICIOS,0.087,-0.333,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 10,,Civil,,0,86,0,2,0,0,2,2.3,942.0,88,84.0,95.5,DEMANDA DE DERECHO DE CONSUMO,0.023,-0.397,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 12,,Civil,,0,98,0,20,0,0,20,16.9,947.0,118,63.0,53.4,DAÑOS Y PERJUICIOS,0.169,-0.251,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 13,,Civil,,0,125,0,28,0,0,28,18.3,1025.0,153,84.0,54.9,DAÑOS Y PERJUICIOS,0.183,-0.237,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 14,,Civil,,0,120,0,18,0,0,18,13.0,1177.0,138,91.0,65.9,DAÑOS Y PERJUICIOS,0.13,-0.29,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 15,,Civil,,0,149,0,21,0,0,21,12.4,1001.0,170,96.0,56.5,DAÑOS Y PERJUICIOS,0.124,-0.296,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 16,,Civil,,0,154,0,20,0,0,20,11.5,1066.0,174,100.0,57.5,DAÑOS Y PERJUICIOS,0.115,-0.305,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 17,,Civil,,0,101,0,6,0,0,6,5.6,849.0,107,62.0,57.9,COBRO DE PESOS,0.056,-0.364,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 18,,Civil,,0,103,0,33,0,0,33,24.3,851.0,136,58.0,42.6,DAÑOS Y PERJUICIOS,0.243,-0.177,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 2,,Civil,,0,154,0,39,0,0,39,20.2,966.0,193,100.0,51.8,DAÑOS Y PERJUICIOS,0.202,-0.218,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 3,,Civil,,0,129,0,15,0,0,15,10.4,1050.0,144,86.0,59.7,DAÑOS Y PERJUICIOS,0.104,-0.316,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 5,,Civil,,0,125,0,25,0,0,25,16.7,923.0,150,90.0,60.0,DAÑOS Y PERJUICIOS,0.167,-0.253,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 6,,Civil,,0,181,0,30,0,0,30,14.2,1270.0,211,138.0,65.4,DAÑOS Y PERJUICIOS,0.142,-0.278,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 7,,Civil,,0,84,0,32,0,0,32,27.6,981.0,116,58.0,50.0,DAÑOS Y PERJUICIOS,0.276,-0.144,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 8,,Civil,,0,118,0,9,0,0,9,7.1,1023.0,127,85.0,66.9,DAÑOS Y PERJUICIOS,0.071,-0.349,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Distrito | Juzgado 9,,Civil,,0,87,0,34,0,0,34,28.1,954.0,121,48.0,39.7,DAÑOS Y PERJUICIOS,0.281,-0.139,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Extracontractual | Juzgado 1,,Civil,,0,1424,0,16,0,0,16,1.1,833.0,1440,551.0,38.3,DAÑOS Y PERJUICIOS,0.011,-0.409,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Extracontractual | Juzgado 2,,Civil,,0,1275,0,13,0,0,13,1.0,802.0,1288,489.0,38.0,DAÑOS Y PERJUICIOS,0.01,-0.41,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Rosario | Extracontractual | Juzgado 6,,Civil,,0,801,0,115,0,0,115,12.6,747.0,916,123.0,13.4,DAÑOS Y PERJUICIOS,0.126,-0.294,BAJO,ALTO,,,,,,False,,False,False,76.1,🔴
-Santa Fe | Santa Fe | Circuito | Juzgado 1,,Civil,,0,106,0,6,0,0,6,5.4,949.0,112,97.0,86.6,JUICIOS SUMARIOS,0.054,-0.366,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Circuito | Juzgado 2,,Civil,,0,255,0,5,0,0,5,1.9,844.0,260,147.0,56.5,JUICIOS SUMARIOS,0.019,-0.401,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Circuito | Juzgado 3,,Civil,,0,267,0,19,0,0,19,6.6,828.0,286,186.0,65.0,JUICIOS SUMARIOS,0.066,-0.354,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 1,,Civil,,0,88,0,7,0,0,7,7.4,1044.0,95,62.0,65.3,JUICIOS ORDINARIOS,0.074,-0.346,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 10,,Civil,,0,59,0,5,0,0,5,7.8,1162.0,64,42.0,65.6,JUICIOS ORDINARIOS,0.078,-0.342,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 11,,Civil,,0,83,0,4,0,0,4,4.6,1187.0,87,74.0,85.1,DEMANDA ORDINARIA,0.046,-0.374,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 2,,Civil,,0,100,0,0,0,0,0,0.0,1069.0,100,70.0,70.0,DEMANDA ORDINARIA,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,65.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 3,,Civil,,0,65,0,15,0,0,15,18.8,1147.0,80,43.0,53.8,JUICIOS ORDINARIOS,0.188,-0.232,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 5,,Civil,,0,40,0,3,0,0,3,7.0,1166.0,43,36.0,83.7,JUICIOS ORDINARIOS,0.07,-0.35,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 7,,Civil,,0,94,0,9,0,0,9,8.7,1085.0,103,68.0,66.0,JUICIOS ORDINARIOS,0.087,-0.333,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 8,,Civil,,0,119,0,10,0,0,10,7.8,1070.0,129,78.0,60.5,DEMANDA ORDINARIA,0.078,-0.342,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Distrito | Juzgado 9,,Civil,,0,79,0,7,0,0,7,8.1,973.0,86,54.0,62.8,JUICIOS ORDINARIOS,0.081,-0.339,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santa Fe | Santa Fe | Extracontractual | Juzgado 1,,Civil,,0,107,0,0,0,0,0,0.0,556.0,107,1.0,0.9,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,30.3,🟡
-Santa Fe | Santa Fe | Extracontractual | Juzgado 4,,Civil,,0,68,0,0,0,0,0,0.0,719.0,68,7.0,10.3,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,47.4,🟡
-Santiago Del Estero | Añatuya | Juzgado Ac1,,Civil,,0,54,0,0,0,0,0,0.0,1482.0,54,52.0,96.3,PRESCRIPCION,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,65.0,🔴
-Santiago Del Estero | Banda | Juzgado Bc1,,Civil,,0,276,0,8,0,0,8,2.8,916.0,284,171.0,60.2,DAÑOS Y PERJUICIOS - BENEFICIO DE LITIGAR SIN GASTOS,0.028,-0.392,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Banda | Juzgado Bc2,,Civil,,0,225,0,6,0,0,6,2.6,924.0,231,131.0,56.7,DAÑOS Y PERJUICIOS - BENEFICIO DE LITIGAR SIN GASTOS,0.026,-0.394,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado C1,,Civil,,0,298,0,5,0,0,5,1.7,837.0,303,143.0,47.2,DAÑOS Y PERJUICIOS,0.017,-0.403,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado C2,,Civil,,0,272,0,18,0,0,18,6.2,921.0,290,143.0,49.3,DAÑOS Y PERJUICIOS,0.062,-0.358,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado C3,,Civil,,0,248,0,20,0,0,20,7.5,971.0,268,172.0,64.2,DAÑOS Y PERJUICIOS,0.075,-0.345,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado C4,,Civil,,0,359,0,18,0,0,18,4.8,1100.0,377,247.0,65.5,DAÑOS Y PERJUICIOS,0.048,-0.372,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado C5,,Civil,,0,412,0,13,0,0,13,3.1,1043.0,425,286.0,67.3,DAÑOS Y PERJUICIOS,0.031,-0.389,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado C6,,Civil,,0,321,0,19,0,0,19,5.6,1320.0,340,232.0,68.2,DAÑOS Y PERJUICIOS,0.056,-0.364,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado P1,,Civil,,0,58,0,3,0,0,3,4.9,1034.0,61,35.0,57.4,PRESCRIPCION,0.049,-0.371,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado P2,,Civil,,0,80,0,3,0,0,3,3.6,1168.0,83,69.0,83.1,PRESCRIPCION,0.036,-0.384,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado P3,,Civil,,0,29,0,2,0,0,2,6.5,1434.0,31,23.0,74.2,PRESCRIPCION,0.065,-0.355,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Capital | Juzgado P4,,Civil,,0,45,0,5,0,0,5,10.0,951.0,50,32.0,64.0,PRESCRIPCION,0.1,-0.32,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Santiago Del Estero | Frias | Juzgado Fc1,,Civil,,0,2,0,0,0,0,0,0.0,1075.0,2,2.0,100.0,PRESCRIPCION ADQUISITIVA VEINTEAÑAL,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Santiago Del Estero | Monte Quemado | Juzgado Mc1,,Civil,,0,10,0,0,0,0,0,0.0,1453.0,10,10.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,False,65.0,🔴
-Tierra Del Fuego | Norte | Juzgado Djn1,,Civil,,0,29,0,7,0,0,7,19.4,509.0,36,0.0,0.0,COBRO DE PESOS,0.194,-0.226,BAJO,ALTO,,,,,,False,,False,False,52.1,🟡
-Tierra Del Fuego | Norte | Juzgado Djn2,,Civil,,0,20,0,7,0,0,7,25.9,692.0,27,8.0,29.6,DAÑOS Y PERJUICIOS,0.259,-0.161,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tierra Del Fuego | Sur | Juzgado Djs1,,Civil,,0,7,0,8,0,0,8,53.3,373.0,15,0.0,0.0,COBRO DE PESOS,0.533,0.113,BAJO,ALTO,,,,,,False,,False,False,44.6,🟡
-Tierra Del Fuego | Sur | Juzgado Djs2,,Civil,,0,9,0,6,0,0,6,40.0,929.0,15,7.0,46.7,DAÑOS Y PERJUICIOS,0.4,-0.02,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 1,,Civil,,0,63,0,9,0,0,9,12.5,1054.0,72,49.0,68.1,MEDIACION,0.125,-0.295,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 2,,Civil,,0,35,0,2,0,0,2,5.4,1096.0,37,34.0,91.9,DAÑOS Y PERJUICIOS,0.054,-0.366,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 3,,Civil,,0,37,0,9,0,0,9,19.6,1092.0,46,30.0,65.2,DAÑOS Y PERJUICIOS,0.196,-0.224,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 4,,Civil,,0,55,0,11,0,0,11,16.7,1156.0,66,49.0,74.2,DAÑOS Y PERJUICIOS,0.167,-0.253,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 5,,Civil,,0,42,0,5,0,0,5,10.6,1495.0,47,42.0,89.4,DAÑOS Y PERJUICIOS,0.106,-0.314,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 6,,Civil,,0,45,0,25,0,0,25,35.7,889.0,70,33.0,47.1,DAÑOS Y PERJUICIOS,0.357,-0.063,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 7,,Civil,,0,32,0,4,0,0,4,11.1,1228.0,36,22.0,61.1,DAÑOS Y PERJUICIOS,0.111,-0.309,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 8,,Civil,,0,37,0,17,0,0,17,31.5,1192.0,54,26.0,48.1,DAÑOS Y PERJUICIOS,0.315,-0.105,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Doc Y Loc 1,,Civil,,0,1,0,0,0,0,0,0.0,622.0,1,0.0,0.0,PAGO POR CONSIGNACION / CONSIGNACION,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 2,,Civil,,0,0,0,3,0,0,3,100.0,291.0,3,0.0,0.0,CUMPLIMIENTO DE CONTRATO,1.0,0.58,OK,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 3,,Civil,,0,0,0,1,0,0,1,100.0,363.0,1,0.0,0.0,DAÑOS Y PERJUICIOS,1.0,0.58,OK,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 4,,Civil,,0,4,0,2,0,0,2,33.3,1244.0,6,4.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 6,,Civil,,0,1,0,0,0,0,0,0.0,585.0,1,0.0,0.0,COBRO (ORDINARIO),0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 7,,Civil,,0,5,0,0,0,0,0,0.0,1221.0,5,4.0,80.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 8,,Civil,,0,2,0,0,0,0,0,0.0,1386.0,2,2.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 9,,Civil,,0,2,0,1,0,0,1,33.3,1015.0,3,2.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
-Tucumán | Concepcion | Juzgado Civil Y Com 1,,Civil,,0,36,0,2,0,0,2,5.3,1457.0,38,36.0,94.7,DAÑOS Y PERJUICIOS,0.053,-0.367,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Concepcion | Juzgado Civil Y Com 2,,Civil,,0,69,0,13,0,0,13,15.9,1442.0,82,69.0,84.1,DAÑOS Y PERJUICIOS,0.159,-0.261,BAJO,ALTO,,,,,,False,,False,False,90.0,🔴
-Tucumán | Concepcion | Juzgado Civil Y Com 3,,Civil,,0,10,0,6,0,0,6,37.5,662.0,16,9.0,56.2,PARTIDAS,0.375,-0.045,BAJO,ALTO,,,,,,False,,False,False,88.8,🔴
-Tucumán | Concepcion | Juzgado Doc Y Loc 3,,Civil,,0,1,0,0,0,0,0,0.0,1105.0,1,1.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,False,,False,True,0.0,⚪
+﻿juzgado,jurisdiccion,fuero,anio,pendientes_inicio,pendientes_cierre,agregadas,dictadas_def,dictadas_inter,ingresos,resueltos,clearance_rate,disposition_time,total_causas_oral,mora_2anios,pct_mora,objeto_principal,vs_wjp_civil,gap_wjp_civil,vs_cepej_cr,vs_cepej_dt,magistrado,fecha_jura,antiguedad_anos,en_licencia,vacante,magistrado_fuente,concurso_activo,concurso_numero,sin_datos_estadisticos,muestra_insuficiente,ira_score,ira_semaforo
+Buenos Aires | Avellaneda | Juzgado 1,,Civil,,0,429,0,53,0,0,53,11.0,815.0,482,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.11,-0.31,BAJO,ALTO,Pablo Ernesto Bocaccia,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Avellaneda | Juzgado 2,,Civil,,0,615,0,19,0,0,19,3.0,560.0,634,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.03,-0.39,BAJO,ALTO,Maria Elisa Reghenzani,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,54.3,🟡
+Buenos Aires | Azul | Juzgado 1,,Civil,,0,112,0,43,0,0,43,27.7,452.0,155,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.277,-0.143,BAJO,ALTO,José Federico Peña,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,49.7,🟡
+Buenos Aires | Azul | Juzgado 2,,Civil,,0,157,0,92,0,0,92,36.9,555.0,249,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.369,-0.051,BAJO,ALTO,Rodrigo Ezequiel Bionda,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,54.1,🟡
+Buenos Aires | Azul | Juzgado 3,,Civil,,0,123,0,35,0,0,35,22.2,383.0,158,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.222,-0.198,BAJO,ALTO,Mariana Álvarez,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,46.7,🟡
+Buenos Aires | Bahia Blanca | Juzgado 1,,Civil,,0,21,0,12,0,0,12,36.4,344.0,33,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.364,-0.056,BAJO,ALTO,Juan Carlos Tufari,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,45.0,🟡
+Buenos Aires | Bahia Blanca | Juzgado 2,,Civil,,0,200,0,64,0,0,64,24.2,506.0,264,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.242,-0.178,BAJO,ALTO,María Selva Fortunato,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,52.0,🟡
+Buenos Aires | Bahia Blanca | Juzgado 3,,Civil,,0,102,0,9,0,0,9,8.1,434.0,111,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.081,-0.339,BAJO,ALTO,Néstor Javier Carlos,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,48.9,🟡
+Buenos Aires | Bahia Blanca | Juzgado 4,,Civil,,0,139,0,42,0,0,42,23.2,291.0,181,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.232,-0.188,BAJO,ALTO,Orlando Mattii,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,42.7,🟡
+Buenos Aires | Bahia Blanca | Juzgado 6,,Civil,,0,159,0,31,0,0,31,16.3,601.0,190,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.163,-0.257,BAJO,ALTO,Cristian Antonio Marrón,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,56.1,🟡
+Buenos Aires | Campana | Juzgado 3,,Civil,,0,127,0,194,0,0,194,60.4,1141.0,321,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.604,0.184,BAJO,ALTO,Oscar Juan Aráoz,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,54.8,🟡
+Buenos Aires | Dolores | Juzgado 1,,Civil,,0,111,0,106,0,0,106,48.8,641.0,217,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.488,0.068,BAJO,ALTO,- vacante,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,57.9,🟡
+Buenos Aires | Dolores | Juzgado 2,,Civil,,0,329,0,263,0,0,263,44.4,771.0,592,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.444,0.024,BAJO,ALTO,Daniela Galdós,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Dolores | Juzgado 3,,Civil,,0,130,0,47,0,0,47,26.6,621.0,177,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.266,-0.154,BAJO,ALTO,- Vacante Subroga el Dr. Fabio Isaac Arriagada,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,57.0,🟡
+Buenos Aires | Dolores | Juzgado 4,,Civil,,0,138,0,143,0,0,143,50.9,1011.0,281,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.509,0.089,BAJO,ALTO,Marcos Fernando Val,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.5,🟡
+Buenos Aires | Junin | Juzgado 1,,Civil,,0,445,0,183,0,0,183,29.1,710.0,628,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.291,-0.129,BAJO,ALTO,Fernando Horacio Castro Mitarotonda,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Junin | Juzgado 2,,Civil,,0,315,0,162,0,0,162,34.0,478.0,477,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.34,-0.08,BAJO,ALTO,Daniela Karina Ragazzini,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,50.8,🟡
+Buenos Aires | Junin | Juzgado 3,,Civil,,0,258,0,90,0,0,90,25.9,444.0,348,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.259,-0.161,BAJO,ALTO,- vacante,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,49.3,🟡
+Buenos Aires | Junin | Juzgado 4,,Civil,,0,283,0,125,0,0,125,30.6,582.0,408,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.306,-0.114,BAJO,ALTO,María Fabiana Patiño,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,55.3,🟡
+Buenos Aires | La Plata | Juzgado 1,,Civil,,0,158,0,108,0,0,108,40.6,756.0,266,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.406,-0.014,BAJO,ALTO,María Cecilia Valeros,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 10,,Civil,,0,136,0,57,0,0,57,29.5,719.0,193,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.295,-0.125,BAJO,ALTO,Silvina Cairo,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 11,,Civil,,0,1,0,70,0,0,70,98.6,727.0,71,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.986,0.566,BAJO,ALTO,Paula Buffarini,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,20.7,🟢
+Buenos Aires | La Plata | Juzgado 12,,Civil,,0,213,0,107,0,0,107,33.4,914.0,320,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.334,-0.086,BAJO,ALTO,Maria Daniela Ferenc,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 14,,Civil,,0,261,0,155,0,0,155,37.3,585.0,416,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.373,-0.047,BAJO,ALTO,Nicolás Jorge Negri,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,55.4,🟡
+Buenos Aires | La Plata | Juzgado 17,,Civil,,0,245,0,169,0,0,169,40.8,1256.0,414,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.408,-0.012,BAJO,ALTO,Sandra Nilda Grahl,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 18,,Civil,,0,269,0,138,0,0,138,33.9,871.0,407,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.339,-0.081,BAJO,ALTO,María Verónica Leglise,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 19,,Civil,,0,113,0,248,0,0,248,68.7,953.0,361,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.687,0.267,BAJO,ALTO,María Cecilia Tanco,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,50.6,🟡
+Buenos Aires | La Plata | Juzgado 2,,Civil,,0,261,0,148,0,0,148,36.2,959.0,409,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.362,-0.058,BAJO,ALTO,Vicente Santos Atela,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 20,,Civil,,0,223,0,30,0,0,30,11.9,489.0,253,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.119,-0.301,BAJO,ALTO,Luciana Tedesco Del Rivero,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,51.3,🟡
+Buenos Aires | La Plata | Juzgado 4,,Civil,,0,208,0,71,0,0,71,25.4,1050.0,279,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.254,-0.166,BAJO,ALTO,Gladys Mabel Cardoni,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 5,,Civil,,0,115,0,75,0,0,75,39.5,875.0,190,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.395,-0.025,BAJO,ALTO,Fabiana Maricel Coradi,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | La Plata | Juzgado 6,,Civil,,0,97,0,79,0,0,79,44.9,916.0,176,0.0,0.0, ,0.449,0.029,BAJO,ALTO,Juan José De Oliveira,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Lanus | Juzgado 2,,Civil,,0,460,0,171,0,0,171,27.1,876.0,631,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.271,-0.149,BAJO,ALTO,,,,,,,False,,False,False,60.0,🔴
+Buenos Aires | Lomas De Zamora | Juzgado 1,,Civil,,0,3,0,7,0,0,7,70.0,354.0,10,0.0,0.0,DESALOJO (EXCEPTO POR FALTA DE PAGO),0.7,0.28,BAJO,ALTO,Carlos Mario Casas,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,35.4,🟡
+Buenos Aires | Lomas De Zamora | Juzgado 11,,Civil,,0,637,0,55,0,0,55,7.9,1961.0,692,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.079,-0.341,BAJO,ALTO,María Zulema Vila,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Lomas De Zamora | Juzgado 7,,Civil,,0,1,0,32,0,0,32,97.0,716.0,33,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.97,0.55,BAJO,ALTO,- Vacante,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,21.5,🟢
+Buenos Aires | Mar Del Plata | Juzgado 1,,Civil,,0,209,0,44,0,0,44,17.4,775.0,253,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.174,-0.246,BAJO,ALTO,Heber Daniel Amalfi,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mar Del Plata | Juzgado 10,,Civil,,0,241,0,237,0,0,237,49.6,1017.0,478,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.496,0.076,BAJO,ALTO,Mariana Lucìa Tonto de Bessone,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mar Del Plata | Juzgado 11,,Civil,,0,137,0,48,0,0,48,25.9,404.0,185,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.259,-0.161,BAJO,ALTO,Patricia Noemí Juárez,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,47.6,🟡
+Buenos Aires | Mar Del Plata | Juzgado 13,,Civil,,0,119,0,94,0,0,94,44.1,672.0,213,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.441,0.021,BAJO,ALTO,Maximiliano Colángelo,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.2,🟡
+Buenos Aires | Mar Del Plata | Juzgado 14,,Civil,,0,268,0,43,0,0,43,13.8,1213.0,311,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.138,-0.282,BAJO,ALTO,Patricio Gustavo Groppo,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mar Del Plata | Juzgado 15,,Civil,,0,379,0,191,0,0,191,33.5,399.0,570,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.335,-0.085,BAJO,ALTO,Héctor Fabián Casas,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,47.3,🟡
+Buenos Aires | Mar Del Plata | Juzgado 16,,Civil,,0,395,0,122,0,0,122,23.6,409.0,517,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.236,-0.184,BAJO,ALTO,Alejandro Ulises Almenta,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,47.8,🟡
+Buenos Aires | Mar Del Plata | Juzgado 2,,Civil,,0,145,0,117,0,0,117,44.7,866.0,262,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.447,0.027,BAJO,ALTO,Nancy Micaela Bessone,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mar Del Plata | Juzgado 3,,Civil,,0,307,0,211,0,0,211,40.7,784.0,518,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.407,-0.013,BAJO,ALTO,Luis Diego Benvenuto Vignola,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mar Del Plata | Juzgado 6,,Civil,,0,225,0,58,0,0,58,20.5,364.0,283,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.205,-0.215,BAJO,ALTO,Gabriela Judit De Sábato,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,45.8,🟡
+Buenos Aires | Mar Del Plata | Juzgado 7,,Civil,,0,141,0,112,0,0,112,44.3,835.0,253,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.443,0.023,BAJO,ALTO,Daniela Valeria Basso,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mar Del Plata | Juzgado 8,,Civil,,0,208,0,42,0,0,42,16.8,598.0,250,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.168,-0.252,BAJO,ALTO,Hernán Félix Krzyszycha,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,56.0,🟡
+Buenos Aires | Mar Del Plata | Juzgado 9,,Civil,,0,279,0,117,0,0,117,29.5,950.0,396,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.295,-0.125,BAJO,ALTO,Guillermo Abel Pocatino,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mercedes | Juzgado 1,,Civil,,0,120,0,20,0,0,20,14.3,799.0,140,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.143,-0.277,BAJO,ALTO,Nicolas Ángel Porfido,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Mercedes | Juzgado 10,,Civil,,0,186,0,25,0,0,25,11.8,662.0,211,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.118,-0.302,BAJO,ALTO,Cintia Carolina Soto,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,58.8,🟡
+Buenos Aires | Mercedes | Juzgado 4,,Civil,,0,134,0,53,0,0,53,28.3,673.0,187,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.283,-0.137,BAJO,ALTO,Marcelo Fabian Valle,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.3,🟡
+Buenos Aires | Mercedes | Juzgado 6,,Civil,,0,156,0,134,0,0,134,46.2,1063.0,290,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.462,0.042,BAJO,ALTO,- vacante,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Moreno-General Rodriguez | Juzgado 1,,Civil,,0,286,0,84,0,0,84,22.7,675.0,370,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.227,-0.193,BAJO,ALTO,Mirtha Inés Francese,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.3,🟡
+Buenos Aires | Moreno-General Rodriguez | Juzgado 2,,Civil,,0,400,0,134,0,0,134,25.1,772.0,534,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.251,-0.169,BAJO,ALTO,Gabriel Horacio Acosta,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Moreno-General Rodriguez | Juzgado 3,,Civil,,0,362,0,175,0,0,175,32.6,666.0,537,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.326,-0.094,BAJO,ALTO,Leandro Nahuel Joandet,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.0,🟡
+Buenos Aires | Moreno-General Rodriguez | Juzgado 4,,Civil,,0,52,0,0,0,0,0,0.0,0.0,52,0.0,0.0,DESALOJO (EXCEPTO POR FALTA DE PAGO),0.0,-0.42,BAJO,—,Diego Ignacio Sarcona,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,15.0,🟢
+Buenos Aires | Moron | Juzgado 1,,Civil,,0,210,0,17,0,0,17,7.5,538.0,227,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.075,-0.345,BAJO,ALTO,Javier Alberto Occhiuzzi,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,53.4,🟡
+Buenos Aires | Moron | Juzgado 11,,Civil,,0,474,0,314,0,0,314,39.8,1055.0,788,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.398,-0.022,BAJO,ALTO,Gabriela Fernanda Gil,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Moron | Juzgado 12,,Civil,,0,615,0,216,0,0,216,26.0,816.0,831,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.26,-0.16,BAJO,ALTO,Mónica Liliana Preisz,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Moron | Juzgado 3,,Civil,,0,233,0,71,0,0,71,23.4,676.0,304,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.234,-0.186,BAJO,ALTO,- vacante,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.4,🟡
+Buenos Aires | Moron | Juzgado 4,,Civil,,0,184,0,59,0,0,59,24.3,371.0,243,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.243,-0.177,BAJO,ALTO,Jorge Eugenio del Valle Cella,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,46.1,🟡
+Buenos Aires | Moron | Juzgado 5,,Civil,,0,347,0,35,0,0,35,9.2,642.0,382,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.092,-0.328,BAJO,ALTO,Débora Elena Lelkes,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,57.9,🟡
+Buenos Aires | Moron | Juzgado 6,,Civil,,0,290,0,14,0,0,14,4.6,869.0,304,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.046,-0.374,BAJO,ALTO,Pablo Daniel Rezzónico,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Moron | Juzgado 7,,Civil,,0,489,0,279,0,0,279,36.3,883.0,768,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.363,-0.057,BAJO,ALTO,Ramiro Juliàn Tabossi Chaves,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Moron | Juzgado 8,,Civil,,0,308,0,109,0,0,109,26.1,712.0,417,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.261,-0.159,BAJO,ALTO,Christian Mariano Magnoni,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Moron | Juzgado 9,,Civil,,0,99,0,285,0,0,285,74.2,999.0,384,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.742,0.322,BAJO,ALTO,María Victoria Aloe,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,47.9,🟡
+Buenos Aires | Necochea | Juzgado 1,,Civil,,0,143,0,82,0,0,82,36.4,609.0,225,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.364,-0.056,BAJO,ALTO,Jorge Balbi,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,56.5,🟡
+Buenos Aires | Olavarria | Juzgado 1,,Civil,,0,191,0,187,0,0,187,49.5,639.0,378,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.495,0.075,BAJO,ALTO,Ana Mabel Eseverri,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,57.8,🟡
+Buenos Aires | Olavarria | Juzgado 2,,Civil,,0,189,0,228,0,0,228,54.7,540.0,417,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.547,0.127,BAJO,ALTO,María Hilda Galdós,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,51.1,🟡
+Buenos Aires | Pergamino | Juzgado 1,,Civil,,0,180,0,60,0,0,60,25.0,342.0,240,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.25,-0.17,BAJO,ALTO,Ramiro Ricardo Guerrico,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,44.9,🟡
+Buenos Aires | Pergamino | Juzgado 2,,Civil,,0,9,0,0,0,0,0,0.0,0.0,9,0.0,0.0,DAÑOS Y PERJ. AUTOM. S/LESIONES (EXC. ESTADO),0.0,-0.42,BAJO,—,- vacante,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Buenos Aires | Pergamino | Juzgado 3,,Civil,,0,170,0,119,0,0,119,41.2,462.0,289,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.412,-0.008,BAJO,ALTO,Renato Eduardo Santore,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,50.1,🟡
+Buenos Aires | Quilmes | Juzgado 10,,Civil,,0,179,0,102,0,0,102,36.3,949.0,281,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.363,-0.057,BAJO,ALTO,Vivian Cintia Díaz,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Quilmes | Juzgado 3,,Civil,,0,487,0,64,0,0,64,11.6,554.0,551,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.116,-0.304,BAJO,ALTO,Diana Ivone Español,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,54.1,🟡
+Buenos Aires | Quilmes | Juzgado 8,,Civil,,0,677,0,81,0,0,81,10.7,679.0,758,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.107,-0.313,BAJO,ALTO,Claudia Noemí Celerier,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.5,🟡
+Buenos Aires | Quilmes | Juzgado 9,,Civil,,0,638,0,167,0,0,167,20.7,818.0,805,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.207,-0.213,BAJO,ALTO,María del Carmen Campodónico,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Isidro | Juzgado 11,,Civil,,0,299,0,86,0,0,86,22.3,418.0,385,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.223,-0.197,BAJO,ALTO,Marta Mónica Capalbo,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,48.2,🟡
+Buenos Aires | San Isidro | Juzgado 12,,Civil,,0,355,0,295,0,0,295,45.4,723.0,650,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.454,0.034,BAJO,ALTO,- Vacante Subroga el Dr. Mariano Luis Vieyra,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Isidro | Juzgado 14,,Civil,,0,7,0,0,0,0,0,0.0,0.0,7,0.0,0.0,DAÑOS Y PERJ.RESP.PROFESIONAL (EXCLUIDO ESTADO),0.0,-0.42,BAJO,—,Pablo Lautaro García Pazos,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Buenos Aires | San Isidro | Juzgado 15,,Civil,,0,392,0,200,0,0,200,33.8,511.0,592,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.338,-0.082,BAJO,ALTO,Mariano Luis Vieyra,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,52.2,🟡
+Buenos Aires | San Isidro | Juzgado 16,,Civil,,0,447,0,267,0,0,267,37.4,386.0,714,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.374,-0.046,BAJO,ALTO,María Teresa Petrone,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,46.8,🟡
+Buenos Aires | San Isidro | Juzgado 2,,Civil,,0,287,0,119,0,0,119,29.3,434.0,406,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.293,-0.127,BAJO,ALTO,Mariano García Franqueira,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,48.9,🟡
+Buenos Aires | San Isidro | Juzgado 3,,Civil,,0,309,0,83,0,0,83,21.2,394.0,392,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.212,-0.208,BAJO,ALTO,María Alejandra Peña,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,47.1,🟡
+Buenos Aires | San Isidro | Juzgado 4,,Civil,,0,65,0,0,0,0,0,0.0,0.0,65,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.0,-0.42,BAJO,—,Miguel Luis Álvarez,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,15.0,🟢
+Buenos Aires | San Isidro | Juzgado 5,,Civil,,0,291,0,56,0,0,56,16.1,746.0,347,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.161,-0.259,BAJO,ALTO,Alicia Angela Ortolani,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Isidro | Juzgado 6,,Civil,,0,35,0,0,0,0,0,0.0,0.0,35,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.0,-0.42,BAJO,—,Mariano Aristóbulo Bonanni,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,15.0,🟢
+Buenos Aires | San Isidro | Juzgado 7,,Civil,,0,413,0,59,0,0,59,12.5,678.0,472,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.125,-0.295,BAJO,ALTO,Maria Cecilia Padrones,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.5,🟡
+Buenos Aires | San Isidro | Juzgado 9,,Civil,,0,305,0,26,0,0,26,7.9,784.0,331,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.079,-0.341,BAJO,ALTO,Gabriela Antonia Paladín,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Justo | Juzgado 1,,Civil,,0,129,0,29,0,0,29,18.4,1233.0,158,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.184,-0.236,BAJO,ALTO,Laura Elizabeth Mato,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Justo | Juzgado 10,,Civil,,0,1,0,14,0,0,14,93.3,362.0,15,0.0,0.0,DESALOJO (EXCEPTO POR FALTA DE PAGO),0.933,0.513,BAJO,ALTO,Edith Irene Rota,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,9.1,🟢
+Buenos Aires | San Justo | Juzgado 2,,Civil,,0,262,0,158,0,0,158,37.6,1155.0,420,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.376,-0.044,BAJO,ALTO,Agustín Marano,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Justo | Juzgado 3,,Civil,,0,379,0,150,0,0,150,28.4,1189.0,529,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.284,-0.136,BAJO,ALTO,Alejandra Silvia Ronsini,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Justo | Juzgado 4,,Civil,,0,269,0,108,0,0,108,28.6,642.0,377,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.286,-0.134,BAJO,ALTO,Norberto Luis Valentini,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,57.9,🟡
+Buenos Aires | San Justo | Juzgado 5,,Civil,,0,306,0,193,0,0,193,38.7,1047.0,499,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.387,-0.033,BAJO,ALTO,Mariano Gastón Sohaner,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Justo | Juzgado 6,,Civil,,0,121,0,29,0,0,29,19.3,655.0,150,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.193,-0.227,BAJO,ALTO,Ignacio Alberto Trotta,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,58.5,🟡
+Buenos Aires | San Justo | Juzgado 7,,Civil,,0,176,0,16,0,0,16,8.3,516.0,192,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.083,-0.337,BAJO,ALTO,Rubén Daniel Iglesias,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,52.4,🟡
+Buenos Aires | San Justo | Juzgado 8,,Civil,,0,309,0,85,0,0,85,21.6,966.0,394,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.216,-0.204,BAJO,ALTO,Nora Graciela Módolo,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Justo | Juzgado 9,,Civil,,0,227,0,82,0,0,82,26.5,464.0,309,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.265,-0.155,BAJO,ALTO,Rodrigo Carlos Suárez Della Porta,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,50.2,🟡
+Buenos Aires | San Martin | Juzgado 1,,Civil,,0,389,0,82,0,0,82,17.4,829.0,471,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.174,-0.246,BAJO,ALTO,- vacante,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Martin | Juzgado 10,,Civil,,0,330,0,124,0,0,124,27.3,661.0,454,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.273,-0.147,BAJO,ALTO,Elina Mercedes Fernández,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,58.7,🟡
+Buenos Aires | San Martin | Juzgado 11,,Civil,,0,325,0,97,0,0,97,23.0,671.0,422,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.23,-0.19,BAJO,ALTO,- Vacante Subroga el Dr. Marcelo Escola,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,59.2,🟡
+Buenos Aires | San Martin | Juzgado 12,,Civil,,0,361,0,75,0,0,75,17.2,850.0,436,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.172,-0.248,BAJO,ALTO,Verónica Viviana Vidal,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Martin | Juzgado 2,,Civil,,0,367,0,58,0,0,58,13.6,579.0,425,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.136,-0.284,BAJO,ALTO,- Vacante Subroga el Dr. Federico Gregorio Eribe,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,55.2,🟡
+Buenos Aires | San Martin | Juzgado 3,,Civil,,0,226,0,43,0,0,43,16.0,541.0,269,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.16,-0.26,BAJO,ALTO,Silvio José Mazzarello,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,53.5,🟡
+Buenos Aires | San Martin | Juzgado 4,,Civil,,0,357,0,44,0,0,44,11.0,634.0,401,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.11,-0.31,BAJO,ALTO,Federico Gregorio Gabriel Eribe,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,57.6,🟡
+Buenos Aires | San Martin | Juzgado 8,,Civil,,0,381,0,40,0,0,40,9.5,712.0,421,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.095,-0.325,BAJO,ALTO,- Vacante Subroga la Dra. Elina Mercedes Fernandez,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | San Martin | Juzgado 9,,Civil,,0,266,0,354,0,0,354,57.1,735.0,620,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.571,0.151,BAJO,ALTO,Paulo Alberto Maresca,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,56.5,🟡
+Buenos Aires | San Nicolas | Juzgado 1,,Civil,,0,9,0,53,0,0,53,85.5,477.0,62,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.855,0.435,BAJO,ALTO,Hernán Víctor Prat,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,33.0,🟡
+Buenos Aires | San Nicolas | Juzgado 3,,Civil,,0,0,0,44,0,0,44,100.0,631.0,44,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),1.0,0.58,OK,ALTO,Esteban Luis Magni,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,17.4,🟢
+Buenos Aires | San Nicolas | Juzgado 4,,Civil,,0,5,0,6,0,0,6,54.5,412.0,11,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.545,0.125,BAJO,ALTO,María Eugenia Sormani,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,45.7,🟡
+Buenos Aires | San Nicolas | Juzgado 6,,Civil,,0,5,0,31,0,0,31,86.1,642.0,36,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.861,0.441,BAJO,ALTO,Fernando Alberto Enghelmayer,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,39.9,🟡
+Buenos Aires | Tandil | Juzgado 1,,Civil,,0,76,0,33,0,0,33,30.3,779.0,109,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.303,-0.117,BAJO,ALTO,José Martín Zárate,,,True,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,60.0,🔴
+Buenos Aires | Tandil | Juzgado 2,,Civil,,0,140,0,23,0,0,23,14.1,380.0,163,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.141,-0.279,BAJO,ALTO,Francisco Augusto Blanc,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,46.5,🟡
+Buenos Aires | Trenque Lauquen | Juzgado 1,,Civil,,0,277,0,60,0,0,60,17.8,439.0,337,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.178,-0.242,BAJO,ALTO,- Vacante Subroga el Dr. Mendez Carlos,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,49.1,🟡
+Buenos Aires | Trenque Lauquen | Juzgado 2,,Civil,,0,338,0,171,0,0,171,33.6,607.0,509,0.0,0.0,DAÑOS Y PERJ.AUTOM. C/LES. O MUERTE (EXC.ESTADO),0.336,-0.084,BAJO,ALTO,Sebastian Alejandro Martiarena,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,56.4,🟡
+Buenos Aires | Tres Arroyos | Juzgado 1,,Civil,,0,22,0,10,0,0,10,31.2,630.0,32,0.0,0.0,"COBRO SUMARIO SUMAS DINERO (EXC.ALQUILERES,ETC)",0.312,-0.108,BAJO,ALTO,Fernando Marcelo Elizalde,,,False,,"Guía Judicial de la Suprema Corte de Buenos Aires, consultada el 23/12/2026",False,,False,False,57.4,🟡
+Chaco | Charata | Juzgado Charata - 1,,Civil,,0,59,0,2,0,0,2,3.3,553.0,61,0.0,0.0,DAÑOS Y PERJUICIOS,0.033,-0.387,BAJO,ALTO,,,,,,,False,,False,False,54.0,🟡
+Chaco | Charata | Juzgado Charata - 2,,Civil,,0,58,0,1,0,0,1,1.7,555.0,59,0.0,0.0,DAÑOS Y PERJUICIOS,0.017,-0.403,BAJO,ALTO,,,,,,,False,,False,False,54.1,🟡
+Chaco | Gral. San Martín | Juzgado Gral. San Martín - 1,,Civil,,0,50,0,0,0,0,0,0.0,556.0,50,0.0,0.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,29.2,🟢
+Chaco | Juan José Castelli | Juzgado Juan José Castelli - 1,,Civil,,0,37,0,0,0,0,0,0.0,560.0,37,0.0,0.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,29.3,🟢
+Chaco | Pcia. Roque Sáenz Peña | Juzgado Pcia. Roque Sáenz Peña - 1,,Civil,,0,114,0,0,0,0,0,0.0,557.0,114,0.0,0.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,29.2,🟢
+Chaco | Pcia. Roque Sáenz Peña | Juzgado Pcia. Roque Sáenz Peña - 2,,Civil,,0,125,0,2,0,0,2,1.6,550.0,127,0.0,0.0,DAÑOS Y PERJUICIOS,0.016,-0.404,BAJO,ALTO,,,,,,,False,,False,False,53.9,🟡
+Chaco | Resistencia | Juzgado Resistencia - 1,,Civil,,0,3,0,0,0,0,0,0.0,542.0,3,0.0,0.0,NULIDAD,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Chaco | Resistencia | Juzgado Resistencia - 14,,Civil,,0,1,0,0,0,0,0,0.0,660.0,1,0.0,0.0,ESCRITURACIÓN,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Chaco | Resistencia | Juzgado Resistencia - 15,,Civil,,0,3,0,0,0,0,0,0.0,631.0,3,0.0,0.0,ESCRITURACIÓN,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Chaco | Resistencia | Juzgado Resistencia - 16,,Civil,,0,104,0,1,0,0,1,1.0,565.0,105,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.01,-0.41,BAJO,ALTO,,,,,,,False,,False,False,54.6,🟡
+Chaco | Resistencia | Juzgado Resistencia - 17,,Civil,,0,100,0,2,0,0,2,2.0,550.0,102,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.02,-0.4,BAJO,ALTO,,,,,,,False,,False,False,53.9,🟡
+Chaco | Resistencia | Juzgado Resistencia - 19,,Civil,,0,107,0,1,0,0,1,0.9,559.0,108,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.009,-0.411,BAJO,ALTO,,,,,,,False,,False,False,54.3,🟡
+Chaco | Resistencia | Juzgado Resistencia - 2,,Civil,,0,96,0,1,0,0,1,1.0,562.0,97,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.01,-0.41,BAJO,ALTO,,,,,,,False,,False,False,54.4,🟡
+Chaco | Resistencia | Juzgado Resistencia - 20,,Civil,,0,114,0,0,0,0,0,0.0,560.0,114,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,29.3,🟢
+Chaco | Resistencia | Juzgado Resistencia - 21,,Civil,,0,111,0,1,0,0,1,0.9,565.0,112,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.009,-0.411,BAJO,ALTO,,,,,,,False,,False,False,54.6,🟡
+Chaco | Resistencia | Juzgado Resistencia - 22,,Civil,,0,109,0,0,0,0,0,0.0,567.0,109,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,29.7,🟢
+Chaco | Resistencia | Juzgado Resistencia - 3,,Civil,,0,110,0,3,0,0,3,2.7,546.0,113,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.027,-0.393,BAJO,ALTO,,,,,,,False,,False,False,53.7,🟡
+Chaco | Resistencia | Juzgado Resistencia - 4,,Civil,,0,109,0,3,0,0,3,2.7,549.0,112,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.027,-0.393,BAJO,ALTO,,,,,,,False,,False,False,53.9,🟡
+Chaco | Resistencia | Juzgado Resistencia - 5,,Civil,,0,98,0,4,0,0,4,3.9,534.0,102,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.039,-0.381,BAJO,ALTO,,,,,,,False,,False,False,53.2,🟡
+Chaco | Resistencia | Juzgado Resistencia - 6,,Civil,,0,106,0,0,0,0,0,0.0,561.0,106,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,29.4,🟢
+Chaco | Resistencia | Juzgado Resistencia - 7,,Civil,,0,102,0,4,0,0,4,3.8,543.0,106,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.038,-0.382,BAJO,ALTO,,,,,,,False,,False,False,53.6,🟡
+Chaco | Resistencia | Juzgado Resistencia - 9,,Civil,,0,115,0,0,0,0,0,0.0,561.0,115,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,29.4,🟢
+Chaco | Villa Ángela | Juzgado Villa Ángela - 1,,Civil,,0,52,0,3,0,0,3,5.5,536.0,55,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.055,-0.365,BAJO,ALTO,,,,,,,False,,False,False,53.3,🟡
+Chaco | Villa Ángela | Juzgado Villa Ángela - 2,,Civil,,0,39,0,3,0,0,3,7.1,536.0,42,0.0,0.0,DAÑOS Y PERJUICIOS POR ACCIDENTE DE TRÁNSITO,0.071,-0.349,BAJO,ALTO,,,,,,,False,,False,False,53.3,🟡
+Chubut | Comodoro Rivadavia | Juzgado 1,,Civil,,0,7,0,0,0,0,0,0.0,1218.0,7,7.0,100.0,Daños y perjuicios,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Chubut | Comodoro Rivadavia | Juzgado 2,,Civil,,0,21,0,5,0,0,5,19.2,966.0,26,18.0,69.2,Daños y perjuicios,0.192,-0.228,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Chubut | Esquel | Juzgado 1,,Civil,,0,24,0,1,0,0,1,4.0,878.0,25,21.0,84.0,Daños y perjuicios,0.04,-0.38,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Chubut | Lago Puelo | Juzgado 1,,Civil,,0,8,0,0,0,0,0,0.0,914.0,8,8.0,100.0,Daños y perjuicios,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Chubut | Puerto Madryn | Juzgado 1,,Civil,,0,12,0,1,0,0,1,7.7,1063.0,13,8.0,61.5,Daños y perjuicios,0.077,-0.343,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Chubut | Trelew | Juzgado 1,,Civil,,0,8,0,1,0,0,1,11.1,700.0,9,6.0,66.7,Daños y perjuicios,0.111,-0.309,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Chubut | Trelew | Juzgado 2,,Civil,,0,5,0,3,0,0,3,37.5,663.0,8,4.0,50.0,Daños y perjuicios,0.375,-0.045,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com  5A Nom-Sec,,Civil,,0,40,0,14,0,0,14,25.9,703.0,54,13.0,24.1,ORDINARIO - TRAM ORAL,0.259,-0.161,BAJO,ALTO,,,,,,,False,,False,False,88.9,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com  6A Nom-Sec,,Civil,,0,45,0,19,0,0,19,29.7,821.0,64,23.0,35.9,ORDINARIO - TRAM ORAL,0.297,-0.123,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com  9A Nom-Sec,,Civil,,0,27,0,4,0,0,4,12.9,642.0,31,6.0,19.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.129,-0.291,BAJO,ALTO,,,,,,,False,,False,False,81.2,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 12A Nom-Sec,,Civil,,0,24,0,1,0,0,1,4.0,527.0,25,2.0,8.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.04,-0.38,BAJO,ALTO,,,,,,,False,,False,False,62.5,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 15A Nom-Sec,,Civil,,0,39,0,19,0,0,19,32.8,845.0,58,28.0,48.3,ORDINARIO - TRAM ORAL,0.328,-0.092,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 16A Nom-Sec,,Civil,,0,1,0,0,0,0,0,0.0,436.0,1,0.0,0.0,ABREVIADO - DAÑOS Y PERJUICIOS - OTRAS FORMAS DE RESPONSABILIDAD EXTRACONTRACTUAL - TRAM ORAL,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 17A Nom-Sec,,Civil,,0,32,0,9,0,0,9,22.0,710.0,41,19.0,46.3,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.22,-0.2,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 27A Nom-Sec,,Civil,,0,30,0,4,0,0,4,11.8,944.0,34,17.0,50.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.118,-0.302,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 31A Nom-Sec,,Civil,,0,26,0,7,0,0,7,21.2,696.0,33,13.0,39.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.212,-0.208,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 32A Nom-Sec,,Civil,,0,22,0,8,0,0,8,26.7,612.0,30,7.0,23.3,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.267,-0.153,BAJO,ALTO,,,,,,,False,,False,False,84.6,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 34A Nom-Sec,,Civil,,0,28,0,7,0,0,7,20.0,667.0,35,8.0,22.9,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.2,-0.22,BAJO,ALTO,,,,,,,False,,False,False,86.5,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 35A Nom-Sec,,Civil,,0,26,0,5,0,0,5,16.1,543.0,31,5.0,16.1,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.161,-0.259,BAJO,ALTO,,,,,,,False,,False,False,72.9,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 36A Nom-Sec,,Civil,,0,28,0,5,0,0,5,15.2,784.0,33,15.0,45.5,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.152,-0.268,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 48A Nom-Sec,,Civil,,0,26,0,3,0,0,3,10.3,582.0,29,3.0,10.3,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.103,-0.317,BAJO,ALTO,,,,,,,False,,False,False,67.7,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 49A Nom-Sec,,Civil,,0,24,0,15,0,0,15,38.5,567.0,39,6.0,15.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.385,-0.035,BAJO,ALTO,,,,,,,False,,False,False,73.1,🔴
+Córdoba | Cordoba | Juzgado Juzg 1A Inst Civ Com 51A Nom-Sec,,Civil,,0,56,0,3,0,0,3,5.1,1078.0,59,40.0,67.8,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.051,-0.369,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.2A,,Civil,,0,14,0,4,0,0,4,22.2,669.0,18,7.0,38.9,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.222,-0.198,BAJO,ALTO,,,,,,,False,,False,False,89.1,🔴
+Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.3A-Sec.5 - Rio Cuarto,,Civil,,0,1,0,0,0,0,0,0.0,439.0,1,0.0,0.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.4A-Sec.7 - Rio Cuarto,,Civil,,0,1,0,0,0,0,0,0.0,1091.0,1,1.0,100.0,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.6A,,Civil,,0,17,0,16,0,0,16,48.5,707.0,33,14.0,42.4,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.485,0.065,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Córdoba | Rio Cuarto | Juzgado J.1A Inst.C.C.Fam.7A,,Civil,,0,32,0,17,0,0,17,34.7,667.0,49,14.0,28.6,ABREVIADO - DAÑOS Y PERJUCIOS - ACCIDENTES DE TRANSITO - TRAM ORAL,0.347,-0.073,BAJO,ALTO,,,,,,,False,,False,False,89.0,🔴
+Entre Ríos | Chajarí | Juzgado 1,,Civil,,0,15,0,22,0,0,22,59.5,618.0,37,8.0,21.6,ORDINARIO DAÑOS Y PERJUICIOS,0.595,0.175,BAJO,ALTO,,,,,,,False,,False,False,78.0,🔴
+Entre Ríos | Chajarí | Juzgado 2,,Civil,,0,19,0,12,0,0,12,38.7,946.0,31,14.0,45.2,ORDINARIO DAÑOS Y PERJUICIOS,0.387,-0.033,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Colón | Juzgado 1,,Civil,,0,29,0,6,0,0,6,17.1,1294.0,35,29.0,82.9,USUCAPION,0.171,-0.249,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Colón | Juzgado 2,,Civil,,0,17,0,9,0,0,9,34.6,1237.0,26,15.0,57.7,USUCAPION,0.346,-0.074,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Concordia | Juzgado 1,,Civil,,0,12,0,25,0,0,25,67.6,681.0,37,11.0,29.7,ORDINARIO DAÑOS Y PERJUICIOS,0.676,0.256,BAJO,ALTO,,,,,,,False,,False,False,80.8,🔴
+Entre Ríos | Concordia | Juzgado 2,,Civil,,0,21,0,18,0,0,18,46.2,964.0,39,21.0,53.8,ORDINARIO,0.462,0.042,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Concordia | Juzgado 3,,Civil,,0,23,0,9,0,0,9,28.1,898.0,32,19.0,59.4,ORDINARIO,0.281,-0.139,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Concordia | Juzgado 4,,Civil,,0,21,0,16,0,0,16,43.2,825.0,37,18.0,48.6,ORDINARIO,0.432,0.012,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Concordia | Juzgado 6,,Civil,,0,21,0,24,0,0,24,53.3,804.0,45,20.0,44.4,ORDINARIO (CIVIL),0.533,0.113,BAJO,ALTO,,,,,,,False,,False,False,88.3,🔴
+Entre Ríos | Diamante | Juzgado 1,,Civil,,0,28,0,21,0,0,21,42.9,1158.0,49,27.0,55.1,ORDINARIO,0.429,0.009,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Federación | Juzgado 1,,Civil,,0,7,0,2,0,0,2,22.2,1142.0,9,7.0,77.8,ORDINARIO,0.222,-0.198,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Entre Ríos | Federal | Juzgado 1,,Civil,,0,11,0,18,0,0,18,62.1,747.0,29,8.0,27.6,DESALOJO,0.621,0.201,BAJO,ALTO,,,,,,,False,,False,False,84.0,🔴
+Entre Ríos | Feliciano | Juzgado 1,,Civil,,0,6,0,1,0,0,1,14.3,2058.0,7,6.0,85.7,USUCAPION,0.143,-0.277,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Entre Ríos | Gualeguay | Juzgado 1,,Civil,,0,15,0,13,0,0,13,46.4,789.0,28,12.0,42.9,ORDINARIO DAÑOS Y PERJUICIOS,0.464,0.044,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Gualeguay | Juzgado 2,,Civil,,0,21,0,13,0,0,13,38.2,1039.0,34,21.0,61.8,ORDINARIO DAÑOS Y PERJUICIOS,0.382,-0.038,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Gualeguaychú | Juzgado 1,,Civil,,0,16,0,17,0,0,17,51.5,981.0,33,15.0,45.5,USUCAPION,0.515,0.095,BAJO,ALTO,,,,,,,False,,False,False,89.2,🔴
+Entre Ríos | Gualeguaychú | Juzgado 2,,Civil,,0,18,0,13,0,0,13,41.9,967.0,31,17.0,54.8,ORDINARIO DAÑOS Y PERJUICIOS,0.419,-0.001,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Gualeguaychú | Juzgado 3,,Civil,,0,26,0,17,0,0,17,39.5,882.0,43,21.0,48.8,ORDINARIO DAÑOS Y PERJUICIOS,0.395,-0.025,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Islas Del Ibicuy | Juzgado 1,,Civil,,0,2,0,2,0,0,2,50.0,847.0,4,2.0,50.0,DESALOJO,0.5,0.08,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Entre Ríos | La Paz | Juzgado 1,,Civil,,0,5,0,10,0,0,10,66.7,925.0,15,5.0,33.3,ORDINARIO DAÑOS Y PERJUICIOS,0.667,0.247,BAJO,ALTO,,,,,,,False,,False,False,81.7,🔴
+Entre Ríos | La Paz | Juzgado 2,,Civil,,0,19,0,6,0,0,6,24.0,1398.0,25,18.0,72.0,USUCAPION,0.24,-0.18,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Nogoyá | Juzgado 1,,Civil,,0,10,0,11,0,0,11,52.4,990.0,21,8.0,38.1,ORDINARIO DAÑ‘OS Y PERJUICIOS,0.524,0.104,BAJO,ALTO,,,,,,,False,,False,False,88.8,🔴
+Entre Ríos | Nogoyá | Juzgado 2,,Civil,,0,16,0,8,0,0,8,33.3,955.0,24,15.0,62.5,ORDINARIO DAÑOS Y PERJUICIOS,0.333,-0.087,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Paraná | Juzgado 1,,Civil,,0,20,0,23,0,0,23,53.5,700.0,43,19.0,44.2,ORDINARIO,0.535,0.115,BAJO,ALTO,,,,,,,False,,False,False,88.2,🔴
+Entre Ríos | Paraná | Juzgado 2,,Civil,,0,21,0,27,0,0,27,56.2,665.0,48,13.0,27.1,ORDINARIO ACCIDENTES DE TRANSITO,0.562,0.142,BAJO,ALTO,,,,,,,False,,False,False,85.8,🔴
+Entre Ríos | Paraná | Juzgado 3,,Civil,,0,25,0,16,0,0,16,39.0,1117.0,41,21.0,51.2,ORDINARIO ACCIDENTES DE TRANSITO,0.39,-0.03,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Paraná | Juzgado 4,,Civil,,0,10,0,9,0,0,9,47.4,775.0,19,9.0,47.4,ORDINARIO,0.474,0.054,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Paraná | Juzgado 5,,Civil,,0,30,0,21,0,0,21,41.2,1083.0,51,29.0,56.9,ORDINARIO ACCIDENTES DE TRANSITO,0.412,-0.008,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Paraná | Juzgado 6,,Civil,,0,27,0,19,0,0,19,41.3,866.0,46,19.0,41.3,ORDINARIO ACCIDENTES DE TRANSITO,0.413,-0.007,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Paraná | Juzgado 7,,Civil,,0,12,0,32,0,0,32,72.7,846.0,44,8.0,18.2,ORDINARIO ACCIDENTES DE TRANSITO,0.727,0.307,BAJO,ALTO,,,,,,,False,,False,False,70.5,🔴
+Entre Ríos | Paraná | Juzgado 8,,Civil,,0,15,0,26,0,0,26,63.4,749.0,41,14.0,34.1,ORDINARIO ACCIDENTES DE TRANSITO,0.634,0.214,BAJO,ALTO,,,,,,,False,,False,False,83.3,🔴
+Entre Ríos | San Salvador | Juzgado 1,,Civil,,0,20,0,1,0,0,1,4.8,1143.0,21,19.0,90.5,USUCAPION,0.048,-0.372,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Tala | Juzgado 1,,Civil,,0,20,0,18,0,0,18,47.4,743.0,38,18.0,47.4,USUCAPION,0.474,0.054,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Uruguay | Juzgado 1,,Civil,,0,44,0,13,0,0,13,22.8,1102.0,57,41.0,71.9,ORDINARIO DAÑOS Y PERJUICIOS,0.228,-0.192,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Uruguay | Juzgado 2,,Civil,,0,40,0,14,0,0,14,25.9,1138.0,54,39.0,72.2,ORDINARIO DAÑOS Y PERJUICIOS,0.259,-0.161,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Victoria | Juzgado 1,,Civil,,0,9,0,13,0,0,13,59.1,1172.0,22,9.0,40.9,USUCAPION,0.591,0.171,BAJO,ALTO,,,,,,,False,,False,False,85.5,🔴
+Entre Ríos | Villaguay | Juzgado 1,,Civil,,0,20,0,10,0,0,10,33.3,1033.0,30,19.0,63.3,USUCAPION,0.333,-0.087,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Entre Ríos | Villaguay | Juzgado 2,,Civil,,0,12,0,12,0,0,12,50.0,1083.0,24,9.0,37.5,USUCAPION,0.5,0.08,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Juzgados Federales,Federal de Comodoro Rivadavia,Federal,,0,969,9,1001,205,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,,,,,,,False,,False,False,15.0,🟢
+Juzgados Federales | Caleta Olivia,Federal de Comodoro Rivadavia,Federal,,0,782,0,782,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"YAÑEZ, Marta Isabel",2011-01-24,15.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+Juzgados Federales | Comodoro Rivadavia,Federal de Comodoro Rivadavia,Federal,,0,540,0,540,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"PARCIO DE SELEME, Eva Liliana",2001-12-12,25.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+Juzgados Federales | Esquel,Federal de Comodoro Rivadavia,Federal,,0,302,0,302,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"OTRANTO, Guido Sebastián",2011-09-09,15.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+Juzgados Federales | Rawson N° 1,Federal de Comodoro Rivadavia,Federal,,0,744,16,749,309,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"SASTRE, Hugo Ricardo",2008-04-01,18.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+Juzgados Federales | Rawson N° 2,Federal de Comodoro Rivadavia,Federal,,0,2535,0,2535,1091,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"LLERAL, Guillermo Gustavo",2016-10-04,10.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+Juzgados Federales | Río Gallegos,Federal de Comodoro Rivadavia,Federal,,1,426,0,426,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"VÁZQUEZ, Claudio Marcelo",2020-11-24,6.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+Juzgados Federales | Río Grande,Federal de Comodoro Rivadavia,Federal,,0,141,0,141,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"BORRUTO, Mariel Ester",2019-05-09,7.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+Juzgados Federales | Ushuaia,Federal de Comodoro Rivadavia,Federal,,1,49,0,49,0,0,0,0.0,0.0,0,,,,0.0,-0.42,BAJO,—,"CALVETE, Federico Heriberto",2001-12-05,25.0,False,False,Padrón vigente de magistrados (datos.jus.gob.ar),False,,False,False,15.0,🟢
+San Juan | Juzgado Administrativo - Contencioso,,Civil,,0,19,0,1,0,0,1,5.0,1137.0,20,16.0,80.0,ORDINARIO,0.05,-0.37,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Civil - 11°,,Civil,,0,70,0,3,0,0,3,4.1,807.0,73,39.0,53.4,ORDINARIO,0.041,-0.379,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Civil - 1°,,Civil,,0,40,0,1,0,0,1,2.4,530.0,41,0.0,0.0,ORDINARIO,0.024,-0.396,BAJO,ALTO,,,,,,,False,,False,False,53.0,🟡
+San Juan | Juzgado Civil - 3°,,Civil,,0,83,0,5,0,0,5,5.7,770.0,88,43.0,48.9,ORDINARIO,0.057,-0.363,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Civil - 4°,,Civil,,0,99,0,3,0,0,3,2.9,816.0,102,43.0,42.2,ORDINARIO,0.029,-0.391,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Civil - 5°,,Civil,,0,41,0,1,0,0,1,2.4,1244.0,42,31.0,73.8,DAÑOS Y PERJUICIOS,0.024,-0.396,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Civil - 7°,,Civil,,0,142,0,0,0,0,0,0.0,1339.0,142,33.0,23.2,ORDINARIO,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,62.8,🔴
+San Juan | Juzgado Civil - 8°,,Civil,,0,44,0,0,0,0,0,0.0,798.0,44,13.0,29.5,ORDINARIO,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,65.0,🔴
+San Juan | Juzgado Civil - 9°,,Civil,,0,128,0,5,0,0,5,3.8,781.0,133,42.0,31.6,ORDINARIO,0.038,-0.382,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Especial - Comercial Especial,,Comercial,,0,8,0,2,0,0,2,20.0,1050.0,10,7.0,70.0,REVISIÓN (ART. 37 LEY 24522),0.2,-0.22,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Laboral - 1°,,Laboral,,0,157,0,0,0,0,0,0.0,537.0,157,3.0,1.9,ORDINARIO,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,30.6,🟡
+San Juan | Juzgado Laboral - 2°,,Laboral,,0,163,0,16,0,0,16,8.9,544.0,179,12.0,6.7,ORDINARIO,0.089,-0.331,BAJO,ALTO,,,,,,,False,,False,False,61.7,🔴
+San Juan | Juzgado Laboral - 3°,,Laboral,,0,204,0,59,0,0,59,22.4,622.0,263,63.0,24.0,ORDINARIO,0.224,-0.196,BAJO,ALTO,,,,,,,False,,False,False,85.8,🔴
+San Juan | Juzgado Laboral - 4°,,Laboral,,0,166,0,2,0,0,2,1.2,625.0,168,37.0,22.0,ORDINARIO,0.012,-0.408,BAJO,ALTO,,,,,,,False,,False,False,83.6,🔴
+San Juan | Juzgado Laboral - 5°,,Laboral,,0,152,0,18,0,0,18,10.6,883.0,170,113.0,66.5,ORDINARIO,0.106,-0.314,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+San Juan | Juzgado Laboral - 6°,,Laboral,,0,142,0,12,0,0,12,7.8,492.0,154,0.0,0.0,ORDINARIO,0.078,-0.342,BAJO,ALTO,,,,,,,False,,False,False,51.4,🟡
+Santa Fe | Rosario | Circuito | Juzgado 1,,Civil,,0,542,0,98,0,0,98,15.3,681.0,640,183.0,28.6,DAÑOS Y PERJUICIOS,0.153,-0.267,BAJO,ALTO,,,,,,,False,,False,False,89.6,🔴
+Santa Fe | Rosario | Circuito | Juzgado 2,,Civil,,0,633,0,124,0,0,124,16.4,736.0,757,348.0,46.0,DAÑOS Y PERJUICIOS,0.164,-0.256,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Circuito | Juzgado 3,,Civil,,0,666,0,149,0,0,149,18.3,725.0,815,342.0,42.0,DAÑOS Y PERJUICIOS,0.183,-0.237,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Circuito | Juzgado 4,,Civil,,0,614,0,86,0,0,86,12.3,768.0,700,343.0,49.0,DAÑOS Y PERJUICIOS,0.123,-0.297,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Circuito | Juzgado 5,,Civil,,0,712,0,76,0,0,76,9.6,779.0,788,388.0,49.2,DAÑOS Y PERJUICIOS,0.096,-0.324,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 1,,Civil,,0,136,0,13,0,0,13,8.7,1154.0,149,98.0,65.8,DAÑOS Y PERJUICIOS,0.087,-0.333,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 10,,Civil,,0,86,0,2,0,0,2,2.3,942.0,88,84.0,95.5,DEMANDA DE DERECHO DE CONSUMO,0.023,-0.397,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 12,,Civil,,0,98,0,20,0,0,20,16.9,947.0,118,63.0,53.4,DAÑOS Y PERJUICIOS,0.169,-0.251,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 13,,Civil,,0,125,0,28,0,0,28,18.3,1025.0,153,84.0,54.9,DAÑOS Y PERJUICIOS,0.183,-0.237,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 14,,Civil,,0,120,0,18,0,0,18,13.0,1177.0,138,91.0,65.9,DAÑOS Y PERJUICIOS,0.13,-0.29,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 15,,Civil,,0,149,0,21,0,0,21,12.4,1001.0,170,96.0,56.5,DAÑOS Y PERJUICIOS,0.124,-0.296,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 16,,Civil,,0,154,0,20,0,0,20,11.5,1066.0,174,100.0,57.5,DAÑOS Y PERJUICIOS,0.115,-0.305,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 17,,Civil,,0,101,0,6,0,0,6,5.6,849.0,107,62.0,57.9,COBRO DE PESOS,0.056,-0.364,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 18,,Civil,,0,103,0,33,0,0,33,24.3,851.0,136,58.0,42.6,DAÑOS Y PERJUICIOS,0.243,-0.177,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 2,,Civil,,0,154,0,39,0,0,39,20.2,966.0,193,100.0,51.8,DAÑOS Y PERJUICIOS,0.202,-0.218,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 3,,Civil,,0,129,0,15,0,0,15,10.4,1050.0,144,86.0,59.7,DAÑOS Y PERJUICIOS,0.104,-0.316,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 5,,Civil,,0,125,0,25,0,0,25,16.7,923.0,150,90.0,60.0,DAÑOS Y PERJUICIOS,0.167,-0.253,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 6,,Civil,,0,181,0,30,0,0,30,14.2,1270.0,211,138.0,65.4,DAÑOS Y PERJUICIOS,0.142,-0.278,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 7,,Civil,,0,84,0,32,0,0,32,27.6,981.0,116,58.0,50.0,DAÑOS Y PERJUICIOS,0.276,-0.144,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 8,,Civil,,0,118,0,9,0,0,9,7.1,1023.0,127,85.0,66.9,DAÑOS Y PERJUICIOS,0.071,-0.349,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Distrito | Juzgado 9,,Civil,,0,87,0,34,0,0,34,28.1,954.0,121,48.0,39.7,DAÑOS Y PERJUICIOS,0.281,-0.139,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Extracontractual | Juzgado 1,,Civil,,0,1424,0,16,0,0,16,1.1,833.0,1440,551.0,38.3,DAÑOS Y PERJUICIOS,0.011,-0.409,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Extracontractual | Juzgado 2,,Civil,,0,1275,0,13,0,0,13,1.0,802.0,1288,489.0,38.0,DAÑOS Y PERJUICIOS,0.01,-0.41,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Rosario | Extracontractual | Juzgado 6,,Civil,,0,801,0,115,0,0,115,12.6,747.0,916,123.0,13.4,DAÑOS Y PERJUICIOS,0.126,-0.294,BAJO,ALTO,,,,,,,False,,False,False,76.1,🔴
+Santa Fe | Santa Fe | Circuito | Juzgado 1,,Civil,,0,106,0,6,0,0,6,5.4,949.0,112,97.0,86.6,JUICIOS SUMARIOS,0.054,-0.366,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Circuito | Juzgado 2,,Civil,,0,255,0,5,0,0,5,1.9,844.0,260,147.0,56.5,JUICIOS SUMARIOS,0.019,-0.401,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Circuito | Juzgado 3,,Civil,,0,267,0,19,0,0,19,6.6,828.0,286,186.0,65.0,JUICIOS SUMARIOS,0.066,-0.354,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 1,,Civil,,0,88,0,7,0,0,7,7.4,1044.0,95,62.0,65.3,JUICIOS ORDINARIOS,0.074,-0.346,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 10,,Civil,,0,59,0,5,0,0,5,7.8,1162.0,64,42.0,65.6,JUICIOS ORDINARIOS,0.078,-0.342,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 11,,Civil,,0,83,0,4,0,0,4,4.6,1187.0,87,74.0,85.1,DEMANDA ORDINARIA,0.046,-0.374,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 2,,Civil,,0,100,0,0,0,0,0,0.0,1069.0,100,70.0,70.0,DEMANDA ORDINARIA,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,65.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 3,,Civil,,0,65,0,15,0,0,15,18.8,1147.0,80,43.0,53.8,JUICIOS ORDINARIOS,0.188,-0.232,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 5,,Civil,,0,40,0,3,0,0,3,7.0,1166.0,43,36.0,83.7,JUICIOS ORDINARIOS,0.07,-0.35,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 7,,Civil,,0,94,0,9,0,0,9,8.7,1085.0,103,68.0,66.0,JUICIOS ORDINARIOS,0.087,-0.333,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 8,,Civil,,0,119,0,10,0,0,10,7.8,1070.0,129,78.0,60.5,DEMANDA ORDINARIA,0.078,-0.342,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Distrito | Juzgado 9,,Civil,,0,79,0,7,0,0,7,8.1,973.0,86,54.0,62.8,JUICIOS ORDINARIOS,0.081,-0.339,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santa Fe | Santa Fe | Extracontractual | Juzgado 1,,Civil,,0,107,0,0,0,0,0,0.0,556.0,107,1.0,0.9,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,30.3,🟡
+Santa Fe | Santa Fe | Extracontractual | Juzgado 4,,Civil,,0,68,0,0,0,0,0,0.0,719.0,68,7.0,10.3,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,47.4,🟡
+Santiago Del Estero | Añatuya | Juzgado Ac1,,Civil,,0,54,0,0,0,0,0,0.0,1482.0,54,52.0,96.3,PRESCRIPCION,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,65.0,🔴
+Santiago Del Estero | Banda | Juzgado Bc1,,Civil,,0,276,0,8,0,0,8,2.8,916.0,284,171.0,60.2,DAÑOS Y PERJUICIOS - BENEFICIO DE LITIGAR SIN GASTOS,0.028,-0.392,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Banda | Juzgado Bc2,,Civil,,0,225,0,6,0,0,6,2.6,924.0,231,131.0,56.7,DAÑOS Y PERJUICIOS - BENEFICIO DE LITIGAR SIN GASTOS,0.026,-0.394,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado C1,,Civil,,0,298,0,5,0,0,5,1.7,837.0,303,143.0,47.2,DAÑOS Y PERJUICIOS,0.017,-0.403,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado C2,,Civil,,0,272,0,18,0,0,18,6.2,921.0,290,143.0,49.3,DAÑOS Y PERJUICIOS,0.062,-0.358,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado C3,,Civil,,0,248,0,20,0,0,20,7.5,971.0,268,172.0,64.2,DAÑOS Y PERJUICIOS,0.075,-0.345,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado C4,,Civil,,0,359,0,18,0,0,18,4.8,1100.0,377,247.0,65.5,DAÑOS Y PERJUICIOS,0.048,-0.372,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado C5,,Civil,,0,412,0,13,0,0,13,3.1,1043.0,425,286.0,67.3,DAÑOS Y PERJUICIOS,0.031,-0.389,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado C6,,Civil,,0,321,0,19,0,0,19,5.6,1320.0,340,232.0,68.2,DAÑOS Y PERJUICIOS,0.056,-0.364,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado P1,,Civil,,0,58,0,3,0,0,3,4.9,1034.0,61,35.0,57.4,PRESCRIPCION,0.049,-0.371,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado P2,,Civil,,0,80,0,3,0,0,3,3.6,1168.0,83,69.0,83.1,PRESCRIPCION,0.036,-0.384,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado P3,,Civil,,0,29,0,2,0,0,2,6.5,1434.0,31,23.0,74.2,PRESCRIPCION,0.065,-0.355,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Capital | Juzgado P4,,Civil,,0,45,0,5,0,0,5,10.0,951.0,50,32.0,64.0,PRESCRIPCION,0.1,-0.32,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Santiago Del Estero | Frias | Juzgado Fc1,,Civil,,0,2,0,0,0,0,0,0.0,1075.0,2,2.0,100.0,PRESCRIPCION ADQUISITIVA VEINTEAÑAL,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Santiago Del Estero | Monte Quemado | Juzgado Mc1,,Civil,,0,10,0,0,0,0,0,0.0,1453.0,10,10.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,65.0,🔴
+Tierra Del Fuego | Norte | Juzgado Djn1,,Civil,,0,29,0,7,0,0,7,19.4,509.0,36,0.0,0.0,COBRO DE PESOS,0.194,-0.226,BAJO,ALTO,,,,,,,False,,False,False,52.1,🟡
+Tierra Del Fuego | Norte | Juzgado Djn2,,Civil,,0,20,0,7,0,0,7,25.9,692.0,27,8.0,29.6,DAÑOS Y PERJUICIOS,0.259,-0.161,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tierra Del Fuego | Sur | Juzgado Djs1,,Civil,,0,7,0,8,0,0,8,53.3,373.0,15,0.0,0.0,COBRO DE PESOS,0.533,0.113,BAJO,ALTO,,,,,,,False,,False,False,44.6,🟡
+Tierra Del Fuego | Sur | Juzgado Djs2,,Civil,,0,9,0,6,0,0,6,40.0,929.0,15,7.0,46.7,DAÑOS Y PERJUICIOS,0.4,-0.02,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 1,,Civil,,0,63,0,9,0,0,9,12.5,1054.0,72,49.0,68.1,MEDIACION,0.125,-0.295,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 2,,Civil,,0,35,0,2,0,0,2,5.4,1096.0,37,34.0,91.9,DAÑOS Y PERJUICIOS,0.054,-0.366,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 3,,Civil,,0,37,0,9,0,0,9,19.6,1092.0,46,30.0,65.2,DAÑOS Y PERJUICIOS,0.196,-0.224,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 4,,Civil,,0,55,0,11,0,0,11,16.7,1156.0,66,49.0,74.2,DAÑOS Y PERJUICIOS,0.167,-0.253,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 5,,Civil,,0,42,0,5,0,0,5,10.6,1495.0,47,42.0,89.4,DAÑOS Y PERJUICIOS,0.106,-0.314,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 6,,Civil,,0,45,0,25,0,0,25,35.7,889.0,70,33.0,47.1,DAÑOS Y PERJUICIOS,0.357,-0.063,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 7,,Civil,,0,32,0,4,0,0,4,11.1,1228.0,36,22.0,61.1,DAÑOS Y PERJUICIOS,0.111,-0.309,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 8,,Civil,,0,37,0,17,0,0,17,31.5,1192.0,54,26.0,48.1,DAÑOS Y PERJUICIOS,0.315,-0.105,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Doc Y Loc 1,,Civil,,0,1,0,0,0,0,0,0.0,622.0,1,0.0,0.0,PAGO POR CONSIGNACION / CONSIGNACION,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 2,,Civil,,0,0,0,3,0,0,3,100.0,291.0,3,0.0,0.0,CUMPLIMIENTO DE CONTRATO,1.0,0.58,OK,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 3,,Civil,,0,0,0,1,0,0,1,100.0,363.0,1,0.0,0.0,DAÑOS Y PERJUICIOS,1.0,0.58,OK,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 4,,Civil,,0,4,0,2,0,0,2,33.3,1244.0,6,4.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 6,,Civil,,0,1,0,0,0,0,0,0.0,585.0,1,0.0,0.0,COBRO (ORDINARIO),0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 7,,Civil,,0,5,0,0,0,0,0,0.0,1221.0,5,4.0,80.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 8,,Civil,,0,2,0,0,0,0,0,0.0,1386.0,2,2.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 9,,Civil,,0,2,0,1,0,0,1,33.3,1015.0,3,2.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Concepcion | Juzgado Civil Y Com 1,,Civil,,0,36,0,2,0,0,2,5.3,1457.0,38,36.0,94.7,DAÑOS Y PERJUICIOS,0.053,-0.367,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Concepcion | Juzgado Civil Y Com 2,,Civil,,0,69,0,13,0,0,13,15.9,1442.0,82,69.0,84.1,DAÑOS Y PERJUICIOS,0.159,-0.261,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Concepcion | Juzgado Civil Y Com 3,,Civil,,0,10,0,6,0,0,6,37.5,662.0,16,9.0,56.2,PARTIDAS,0.375,-0.045,BAJO,ALTO,,,,,,,False,,False,False,88.8,🔴
+Tucumán | Concepcion | Juzgado Doc Y Loc 3,,Civil,,0,1,0,0,0,0,0,0.0,1105.0,1,1.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
