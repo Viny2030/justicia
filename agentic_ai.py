@@ -81,7 +81,7 @@ _SYSTEM_BASE = (
 def _prompt_juzgado(d: dict) -> str:
     return f"""Perfil del juzgado/cámara "{d.get('juzgado', '—')}" ({d.get('fuero', '—')}, {d.get('jurisdiccion', '—')}):
 
-- IRA (Índice de Riesgo Algorítmico): {d.get('ira_score', '—')} ({d.get('ira_semaforo', '—')})
+- IRA (Índice de Riesgo Algorítmico): {'sin puntaje: menos de 10 causas, muestra insuficiente' if d.get('muestra_insuficiente') else str(d.get('ira_score', '—')) + ' (' + str(d.get('ira_semaforo', '—')) + ')'}
 - Clearance Rate: {d.get('clearance_rate', '—')}%
 - Disposition Time: {d.get('disposition_time', '—')} días
 - % Mora (+2 años): {'sin dato' if d.get('pct_mora') is None else str(d['pct_mora']) + '%'}

@@ -833,6 +833,7 @@ def pagina_nacional():
       <option value="🟢">🟢 Bajo riesgo</option>
       <option value="🟡">🟡 Riesgo medio</option>
       <option value="🔴">🔴 Alto riesgo</option>
+      <option value="⚪">⚪ Muestra insuficiente</option>
     </select>
   </label>
   <label>Buscar: <input id="fil-buscar" type="text" placeholder="juzgado, magistrado…"
@@ -963,11 +964,11 @@ async function cargarNacional() {
 
   // Semáforos
   const sf = d.kpis.semaforo||{};
-  document.getElementById('nac-semaf').innerHTML = ['🟢','🟡','🔴'].map(s=>`
+  document.getElementById('nac-semaf').innerHTML = ['🟢','🟡','🔴','⚪'].map(s=>`
     <div style="background:#1a2744;border-radius:8px;padding:10px 18px;text-align:center">
       <div style="font-size:1.6rem">${s}</div>
       <div style="font-size:1.4rem;font-weight:700;color:#e2e8f0">${sf[s]||0}</div>
-      <div style="font-size:.75rem;color:#64748b">${s==='🟢'?'Bajo riesgo':s==='🟡'?'Riesgo medio':'Alto riesgo'}</div>
+      <div style="font-size:.75rem;color:#64748b">${s==='🟢'?'Bajo riesgo':s==='🟡'?'Riesgo medio':s==='🔴'?'Alto riesgo':'Muestra insuficiente (menos de 10 causas)'}</div>
     </div>`).join('');
 
   // Fueros selector
@@ -1041,6 +1042,7 @@ async function cargarNacional() {
     {label:'🟢 Bajo riesgo',  val: sf['🟢']||0, color:'#22c55e'},
     {label:'🟡 Riesgo medio', val: sf['🟡']||0, color:'#f59e0b'},
     {label:'🔴 Alto riesgo',  val: sf['🔴']||0, color:'#e63946'},
+    {label:'⚪ Muestra insuficiente', val: sf['⚪']||0, color:'#64748b'},
   ];
   Plotly.newPlot('graf-ira-donut',[{
     type:'pie',
@@ -1197,7 +1199,7 @@ function exportarCSV() {
     return s.includes(',') || s.includes('"') || s.includes('\n') ? '"'+s.replace(/"/g,'""')+'"' : s;
   };
   const lines = [headers.map(esc).join(',')];
-  for(const r of rows) lines.push(cols.map(c=>esc(r[c]??'')).join(','));
+  for(const r of rows) lines.push(cols.map(c=>esc(c==='ira_score'&&r.muestra_insuficiente?'':(r[c]??''))).join(','));
   const blob = new Blob(['﻿'+lines.join('\n')], {type:'text/csv;charset=utf-8'});
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -1238,7 +1240,7 @@ function filtrarTabla(resetPage=true) {
   tbody.innerHTML = pageRows.map(r=>`
     <tr class="nac-tr-click" style="border-bottom:1px solid #1e3058"
         onclick='abrirDetalle(${JSON.stringify(r).replace(/'/g,"&#39;")})'>
-      <td style="padding:6px 10px;font-size:1.1rem;text-align:center">${r.ira_semaforo||'⬜'} <span style="font-size:.72rem;color:#64748b">${r.ira_score||0}</span></td>
+      <td style="padding:6px 10px;font-size:1.1rem;text-align:center">${r.ira_semaforo||'⬜'} <span style="font-size:.72rem;color:#64748b">${r.muestra_insuficiente?'—':(r.ira_score||0)}</span></td>
       <td style="padding:6px 10px;color:#e2e8f0;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
           title="${r.juzgado||''}">${r.juzgado||'—'}</td>
       <td style="padding:6px 10px;color:#64748b;font-size:.75rem">${r.fuero||'—'}</td>
@@ -1267,7 +1269,7 @@ function abrirDetalle(r) {
   const cc  = v => !v||v===0?'#64748b':v>=100?'#22c55e':v>=80?'#f59e0b':'#e63946';
   const cdt = v => !v||v===0?'#64748b':v<=180?'#22c55e':v<=230?'#f59e0b':'#e63946';
   const cm  = v => v==null?'#64748b':v<5?'#22c55e':v<15?'#f59e0b':'#e63946';
-  const ci  = s => s==='🟢'?'#22c55e':s==='🟡'?'#f59e0b':'#e63946';
+  const ci  = s => s==='🟢'?'#22c55e':s==='🟡'?'#f59e0b':s==='⚪'?'#94a3b8':'#e63946';
   const fmtN= v => v!=null&&v!==''&&v!==0 ? Number(v).toLocaleString('es-AR') : null;
   const fmtCepej = v => !v||v==='—'?null
     : v==='OK'?'<span style="color:#22c55e">✓ OK</span>'
@@ -1292,7 +1294,7 @@ function abrirDetalle(r) {
   };
 
   const iraColor = ci(r.ira_semaforo||'');
-  const iraLabel = r.ira_semaforo==='🟢'?'Bajo riesgo':r.ira_semaforo==='🟡'?'Riesgo medio':'Alto riesgo';
+  const iraLabel = r.ira_semaforo==='🟢'?'Bajo riesgo':r.ira_semaforo==='🟡'?'Riesgo medio':r.muestra_insuficiente?'Menos de 10 causas: no se calcula el riesgo':'Alto riesgo';
 
   window.IA_DATOS = r;
 
@@ -1306,7 +1308,7 @@ function abrirDetalle(r) {
                   border-radius:8px;padding:10px 14px">
         <span style="font-size:2.2rem;line-height:1">${r.ira_semaforo||'⬜'}</span>
         <div>
-          <div style="color:${iraColor};font-size:1.25rem;font-weight:700">IRA ${r.ira_score||0}</div>
+          <div style="color:${iraColor};font-size:1.25rem;font-weight:700">${r.muestra_insuficiente?'Muestra insuficiente':'IRA '+(r.ira_score||0)}</div>
           <div style="color:#64748b;font-size:.75rem">${iraLabel}</div>
         </div>
         ${r.fuero?`<div style="margin-left:auto;background:#0d1b2e;border:1px solid #2d4a7a;

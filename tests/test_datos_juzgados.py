@@ -60,6 +60,17 @@ def test_mismo_numero_y_ciudad_pero_otro_tipo_es_otro_juzgado(tmp_path, monkeypa
                          "Santa Fe | Rosario | Distrito | Juzgado 1"]
 
 
+def test_con_menos_de_diez_causas_no_se_calcula_riesgo():
+    fila = {"total_causas_oral": 9, "pct_mora": 100.0, "clearance_rate": 0.1,
+            "disposition_time": 2000, "muestra_insuficiente": s.es_muestra_insuficiente(9, {})}
+    assert s.calcular_ira(fila) == (0.0, "⚪")
+
+
+@pytest.mark.parametrize("causas, pjn", [(10, {}), (0, {}), (3, {"pendientes_cierre": 40})])
+def test_el_resto_conserva_su_riesgo(causas, pjn):
+    assert not s.es_muestra_insuficiente(causas, pjn)
+
+
 @pytest.mark.parametrize("fila, organo", sorted(s.ORGANOS_PJN.items()))
 def test_cada_equivalencia_existe_una_sola_vez_en_el_padron(fila, organo):
     with open(os.path.join(RAIZ, "magistrados.json"), encoding="utf-8") as f:

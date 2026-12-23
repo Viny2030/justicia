@@ -428,7 +428,18 @@ CEPEJ_CR_BENCH     = 100.0
 CEPEJ_DT_BENCH     = 230
 MORA_ALERTA        = 15.0
 
+# Con menos causas que esto, un porcentaje de mora o de resolución no dice nada
+# sobre el juzgado. Es un corte propio del sitio, no un criterio de la fuente.
+MIN_CAUSAS_IRA = 10
+
+
+def es_muestra_insuficiente(causas_oral, pjn_data):
+    return not pjn_data and 0 < causas_oral < MIN_CAUSAS_IRA
+
+
 def calcular_ira(r):
+    if r.get("muestra_insuficiente"):
+        return 0.0, "⚪"
     # FIX #2: si no hay datos estadísticos, no calcular IRA — retornar "sin_datos" string (no emoji)
     if r.get("sin_datos_estadisticos"):
         return 0.0, "sin_datos"
@@ -624,6 +635,8 @@ def main():
             r.get("clearance_rate", 0)
         )
 
+        r["muestra_insuficiente"] = es_muestra_insuficiente(oral_total, pjn_data)
+
         ira, semaforo = calcular_ira(r)
         r["ira_score"]    = ira
         r["ira_semaforo"] = semaforo
@@ -654,7 +667,7 @@ def main():
 
     # FIX #2: contar usando bool puro — sin comparar emojis (falla en consola Windows cp1252)
     con_sin_datos    = sum(1 for r in lista if r.get("sin_datos_estadisticos"))
-    con_datos        = [r for r in lista if not r.get("sin_datos_estadisticos")]
+    con_datos        = [r for r in lista if not r.get("sin_datos_estadisticos") and not r.get("muestra_insuficiente")]
     con_ira_rojo     = sum(1 for r in con_datos if r.get("ira_score", 0) >= 60)
     con_ira_amarillo = sum(1 for r in con_datos if 30 <= r.get("ira_score", 0) < 60)
     con_ira_verde    = len(con_datos) - con_ira_rojo - con_ira_amarillo
