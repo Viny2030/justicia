@@ -274,7 +274,11 @@ def procesar_oralidad():
         jnum  = str(r.get("juzgado_numero", "")).strip()
         if not jnum or jnum in ("0", ""):
             continue
-        key = f"{prov} | Juzgado {jnum}"
+        # El número se repite entre ciudades (y en Santa Fe entre tipos de juzgado):
+        # con solo provincia y número se sumaban juzgados distintos en una fila.
+        ciudad = _nfc(r.get("localidad_nombre") or "").strip().title()
+        tipo = (r.get("juzgado_tipo") or "").strip()
+        key = " | ".join(p for p in (prov, ciudad, tipo, f"Juzgado {jnum}") if p)
 
         fecha_i_str = r.get("causa_fecha_ingreso") or r.get("causa_fecha_recepcion","")
         # Santa Fe publica la columna sin tilde.
