@@ -497,7 +497,7 @@ def manual():
           <div class="num">5</div>
           <div class="txt">
             <h4>🗺️ Nacional PJN</h4>
-            <p>Vista completa de los 153 juzgados relevados. Tabla filtrable por fuero, semáforo IRA, buscador por nombre o magistrado. Exportable a CSV.</p>
+            <p>Vista completa de los 309 juzgados relevados. Tabla filtrable por fuero, semáforo IRA, buscador por nombre o magistrado. Exportable a CSV.</p>
           </div>
         </div>
         <div class="paso">
@@ -780,7 +780,7 @@ def manual_en():
           <div class="num">5</div>
           <div class="txt">
             <h4>🗺️ National PJN</h4>
-            <p>Full view of the 153 courts surveyed. Table filterable by jurisdiction, IRA traffic light, search by name or judge. Exportable to CSV.</p>
+            <p>Full view of the 309 courts surveyed. Table filterable by jurisdiction, IRA traffic light, search by name or judge. Exportable to CSV.</p>
           </div>
         </div>
         <div class="paso">

@@ -44,6 +44,22 @@ def test_sin_fechas_la_mora_no_se_conoce(tmp_path, monkeypatch):
     assert r["mora_2anios"] is None and r["pct_mora"] is None
 
 
+def test_mismo_numero_en_otra_ciudad_es_otro_juzgado(tmp_path, monkeypatch):
+    filas = [_causa(localidad_nombre="ROSARIO"), _causa(localidad_nombre="SANTA FE"),
+             _causa(localidad_nombre="Santa Fe")]
+    r = _oralidad(tmp_path, monkeypatch, filas)
+    assert {k: v["total_causas"] for k, v in r.items()} == {
+        "Santa Fe | Rosario | Juzgado 1": 1, "Santa Fe | Santa Fe | Juzgado 1": 2}
+
+
+def test_mismo_numero_y_ciudad_pero_otro_tipo_es_otro_juzgado(tmp_path, monkeypatch):
+    filas = [_causa(localidad_nombre="ROSARIO", juzgado_tipo="Circuito"),
+             _causa(localidad_nombre="ROSARIO", juzgado_tipo="Distrito")]
+    r = _oralidad(tmp_path, monkeypatch, filas)
+    assert sorted(r) == ["Santa Fe | Rosario | Circuito | Juzgado 1",
+                         "Santa Fe | Rosario | Distrito | Juzgado 1"]
+
+
 @pytest.mark.parametrize("fila, organo", sorted(s.ORGANOS_PJN.items()))
 def test_cada_equivalencia_existe_una_sola_vez_en_el_padron(fila, organo):
     with open(os.path.join(RAIZ, "magistrados.json"), encoding="utf-8") as f:
