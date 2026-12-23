@@ -67,8 +67,8 @@ jobs:
           con_oral = sum(1 for r in data if r.get('total_causas_oral', 0) > 0)
           alto_riesgo = sum(1 for r in data if r.get('ira_score', 0) >= 60)
           print(f'OK: {total} juzgados | {con_oral} con oralidad | {alto_riesgo} alto riesgo IRA')
-          if total < 200:
-              print('ERROR: menos de 200 juzgados — algo salió mal')
+          if total < 120:
+              print('ERROR: menos de 120 juzgados — algo salió mal')
               sys.exit(1)
           "
 

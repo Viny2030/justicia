@@ -240,6 +240,10 @@ def procesar_oralidad():
             except Exception as e:
                 log.warning(f"  oralidad {fname}: {e}")
 
+    # El mismo dataset trae las encuestas de satisfacción (una fila por respuesta,
+    # no por causa): sin este filtro se contaban como causas pendientes.
+    filas = [r for r in filas if "encuesta_pregunta" not in r]
+
     if not filas:
         return {}
 
@@ -251,7 +255,8 @@ def procesar_oralidad():
     # disposition_time y la mora crecieran solos un día por día en cada corrida.
     fechas = []
     for r in filas:
-        for campo in ("proceso_finalización_fecha", "causa_fecha_ingreso", "causa_fecha_recepcion"):
+        for campo in ("proceso_finalización_fecha", "proceso_finalizacion_fecha",
+                      "causa_fecha_ingreso", "causa_fecha_recepcion"):
             v = str(r.get(campo) or "")[:10]
             try:
                 fechas.append(date.fromisoformat(v))
@@ -261,7 +266,7 @@ def procesar_oralidad():
     log.info(f"  Oralidad: fecha de corte del dataset = {fecha_corte}")
     agg = defaultdict(lambda: {
         "causas": 0, "dias_total": 0, "dias_cnt": 0,
-        "resueltas": 0, "mora": 0, "objetos": Counter()
+        "resueltas": 0, "mora": 0, "fechadas": 0, "objetos": Counter()
     })
 
     for r in filas:
@@ -272,7 +277,8 @@ def procesar_oralidad():
         key = f"{prov} | Juzgado {jnum}"
 
         fecha_i_str = r.get("causa_fecha_ingreso") or r.get("causa_fecha_recepcion","")
-        fecha_f_str = r.get("proceso_finalización_fecha","")
+        # Santa Fe publica la columna sin tilde.
+        fecha_f_str = r.get("proceso_finalización_fecha") or r.get("proceso_finalizacion_fecha", "")
         obj         = r.get("causa_objeto_litigio_descripcion","")
 
         agg[key]["causas"] += 1
@@ -281,6 +287,7 @@ def procesar_oralidad():
 
         try:
             fi = date.fromisoformat(fecha_i_str[:10])
+            agg[key]["fechadas"] += 1
             if fecha_f_str:
                 ff = date.fromisoformat(fecha_f_str[:10])
                 dias = (ff - fi).days
@@ -305,8 +312,9 @@ def procesar_oralidad():
         result[key] = {
             "total_causas":    total,
             "resueltas":       v["resueltas"],
-            "mora_2anios":     v["mora"],
-            "pct_mora":        round(v["mora"] / total * 100, 1) if total else 0,
+            # Sin ninguna fecha de ingreso no hay forma de saber si hay mora.
+            "mora_2anios":     v["mora"] if v["fechadas"] else None,
+            "pct_mora":        round(v["mora"] / total * 100, 1) if v["fechadas"] else None,
             "disposition_time": disp_time,
             "clearance_rate":  cr,
             "objeto_principal": top_obj,
@@ -367,9 +375,28 @@ def cargar_magistrados():
     return result
 
 
+# El PJN nombra estas filas distinto que el padrón. Son equivalencias revisadas
+# una por una (mismo juzgado, misma ciudad y número), no una búsqueda aproximada.
+ORGANOS_PJN = {
+    f"juzgados federales | {fila}": f"juzgado federal de primera instancia {organo}"
+    for fila, organo in {
+        "caleta olivia":      "de caleta olivia",
+        "comodoro rivadavia": "de comodoro rivadavia",
+        "esquel":             "de esquel",
+        "rawson n° 1":        "n° 1 de rawson",
+        "rawson n° 2":        "n° 2 de rawson",
+        "río gallegos":       "de rio gallegos",
+        "río grande":         "de río grande",
+        "ushuaia":            "de ushuaia",
+    }.items()
+}
+
+
 def buscar_magistrado(organismo, mags):
-    """Titular del órgano solo si el nombre completo coincide; si no, SIN_JUEZ."""
-    return mags.get(_nfc(organismo).strip().lower(), SIN_JUEZ)
+    """Titular del órgano solo si el nombre completo coincide (o tiene equivalencia
+    en ORGANOS_PJN); si no, SIN_JUEZ."""
+    clave = _nfc(organismo).strip().lower()
+    return mags.get(ORGANOS_PJN.get(clave, clave), SIN_JUEZ)
 
 def cargar_vacantes():
     path = ROOT / "vacantes.json"
@@ -567,8 +594,8 @@ def main():
             "clearance_rate":    pjn_data.get("clearance_rate") or oral_data.get("clearance_rate") or 0,
             "disposition_time":  pjn_data.get("disposition_time") or oral_data.get("disposition_time") or 0,
             "total_causas_oral": oral_total,
-            "mora_2anios":       oral_data.get("mora_2anios") or 0,
-            "pct_mora":          oral_data.get("pct_mora") or 0,
+            "mora_2anios":       oral_data.get("mora_2anios"),
+            "pct_mora":          oral_data.get("pct_mora"),
             "objeto_principal":  oral_data.get("objeto_principal",""),
             "vs_wjp_civil":    round((pjn_data.get("clearance_rate") or oral_data.get("clearance_rate") or 0) / 100, 3),
             "gap_wjp_civil":   round((pjn_data.get("clearance_rate") or oral_data.get("clearance_rate") or 0) / 100 - WJP_CIVIL_BENCH, 3),

@@ -51,5 +51,6 @@ def test_archivo_publicado_sin_jueces_en_juzgados_provinciales():
         filas = json.load(f)
     with open(os.path.join(RAIZ, "magistrados.json"), encoding="utf-8") as f:
         organos = {m["organo_nombre"].strip().lower() for m in json.load(f)}
-    ajenos = [r["juzgado"] for r in filas if r.get("magistrado") and r["juzgado"].strip().lower() not in organos]
+    ajenos = [r["juzgado"] for r in filas if r.get("magistrado")
+              and s.ORGANOS_PJN.get(r["juzgado"].lower(), r["juzgado"].strip().lower()) not in organos]
     assert ajenos == []

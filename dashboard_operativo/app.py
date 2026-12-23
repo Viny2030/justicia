@@ -795,8 +795,8 @@ def pagina_nacional():
   Datos: <em>scraper_juzgados_nacional.py</em> sobre estadisticas.pjn.gov.ar
   y el Programa de Oralidad Civil.<br>
   <strong>Casi todos son juzgados civiles provinciales.</strong> El padrón oficial de jueces
-  solo abarca la justicia federal y nacional: por eso el titular y el estado del cargo
-  figuran "Sin dato".
+  solo abarca la justicia federal y nacional: por eso en ellos el titular y el estado del cargo
+  figuran "Sin dato". Los juzgados federales muestran el titular del padrón vigente.
 </div>
 
 <!-- KPIs ─────────────────────────────────────── -->
@@ -1247,7 +1247,7 @@ function filtrarTabla(resetPage=true) {
       <td style="padding:6px 10px;text-align:right;color:#e2e8f0">${fmt(r.dictadas_def)}</td>
       <td style="padding:6px 10px;text-align:right;color:${color_dt(r.disposition_time)}">${fmt_dt(r.disposition_time)}</td>
       <td style="padding:6px 10px;text-align:right;color:${color_cr(r.clearance_rate)};font-weight:600">${fmt_cr(r.clearance_rate)}</td>
-      <td style="padding:6px 10px;text-align:right;color:${color_mora(r.pct_mora)}">${r.pct_mora!=null?r.pct_mora+'%':'—'}</td>
+      <td style="padding:6px 10px;text-align:right;color:${color_mora(r.pct_mora)}">${r.pct_mora!=null?r.pct_mora+'%':'<span style="color:#475569">Sin dato</span>'}</td>
       <td style="padding:6px 10px;text-align:right;font-size:.75rem">${r.vs_wjp_civil!=null&&r.vs_wjp_civil!==0?r.vs_wjp_civil:'<span style="color:#64748b">—</span>'}</td>
       <td style="padding:6px 10px;text-align:right;font-size:.75rem">${fmt_cepej(r.vs_cepej_cr)}</td>
       <td style="padding:6px 10px;text-align:right;font-size:.75rem">${fmt_cepej(r.vs_cepej_dt)}</td>
@@ -1272,6 +1272,16 @@ function abrirDetalle(r) {
   const fmtCepej = v => !v||v==='—'?null
     : v==='OK'?'<span style="color:#22c55e">✓ OK</span>'
     : '<span style="color:#e63946">✗ '+v+'</span>';
+
+  // Qué decir cuando no hay titular o no hay mora, según de dónde viene la fila.
+  const provincial = r.total_causas_oral > 0;
+  const sinDato = motivo => '<span style="color:#94a3b8">Sin dato: '+motivo+'</span>';
+  const sinJuez = sinDato(provincial
+    ? 'juzgado provincial, no figura en el padrón federal y nacional'
+    : 'la fila no identifica un juzgado en particular');
+  const sinMora = sinDato(provincial
+    ? 'las causas no tienen fecha de ingreso'
+    : 'la fuente del PJN no informa la antigüedad de las causas');
 
   const row = (label, val, color) => {
     if(val===null||val===undefined||val===''||val==='—') return '';
@@ -1307,7 +1317,8 @@ function abrirDetalle(r) {
 
     <!-- Magistrado -->
     <div class="pd-sec">👤 Magistrado</div>
-    ${row('Nombre', r.magistrado||'<span style="color:#475569">Sin dato</span>')}
+    ${row('Nombre', r.magistrado||sinJuez)}
+    ${r.magistrado&&!provincial ? row('Fuente del titular', 'Padrón vigente de magistrados (datos.jus.gob.ar)', '#94a3b8') : ''}
     ${row('Antigüedad', r.antiguedad_anos!=null?r.antiguedad_anos+' años':null)}
     ${row('Fecha de jura', r.fecha_jura||null, '#94a3b8')}
     ${row('Estado', r.vacante==null
@@ -1328,7 +1339,7 @@ function abrirDetalle(r) {
     ${row('Dictadas definitivas / año', fmtN(r.dictadas_def))}
     ${row('Ingresos', fmtN(r.ingresos))}
     ${row('Causas oralidad civil', fmtN(r.total_causas_oral))}
-    ${row('Mora +2 años', r.mora_2anios!=null?fmtN(r.mora_2anios)+' causas':null, cm(r.pct_mora||0))}
+    ${row('Mora +2 años', r.mora_2anios!=null?Number(r.mora_2anios).toLocaleString('es-AR')+' causas':sinMora, cm(r.pct_mora))}
 
     <!-- Eficiencia -->
     <div class="pd-sec">⚡ Eficiencia judicial</div>
@@ -1339,8 +1350,8 @@ function abrirDetalle(r) {
           r.disposition_time&&r.disposition_time>0 ? r.disposition_time+' días' : null,
           cdt(r.disposition_time))}
     ${row('% Mora',
-          r.pct_mora!=null ? r.pct_mora+'%' : null,
-          cm(r.pct_mora||0))}
+          r.pct_mora!=null ? r.pct_mora+'%' : sinMora,
+          cm(r.pct_mora))}
 
     <!-- Benchmarks -->
     <div class="pd-sec">🌐 Benchmarks internacionales</div>
