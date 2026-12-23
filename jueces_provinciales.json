@@ -14,6 +14,11 @@
    "fuente": "Dependencias del Poder Judicial del Chaco",
    "url": "https://www.justiciachaco.gov.ar/index.php?action=stj_dependencias",
    "consultado": "2026-12-23"
+  },
+  "entre rios": {
+   "fuente": "Guía Judicial del Poder Judicial de Entre Ríos",
+   "url": "https://www.jusentrerios.gov.ar/guia-judicial/",
+   "consultado": "2026-12-23"
   }
  },
  "juzgados": {
@@ -855,6 +860,142 @@
   },
   "chaco | villa angela | juzgado villa angela - 2": {
    "magistrado": "MALINA PABLO IVAN",
+   "en_licencia": false
+  },
+  "entre rios | colon | juzgado 1": {
+   "magistrado": "María José Diz",
+   "en_licencia": false
+  },
+  "entre rios | colon | juzgado 2": {
+   "magistrado": "Arieto Alejandro Ottogalli",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 1": {
+   "magistrado": "Julio Cesar Marcogiuseppe",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 2": {
+   "magistrado": "Gabriel Belén",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 3": {
+   "magistrado": "Justo José De Urquiza",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 4": {
+   "magistrado": "Jorge Ignacio Ponce",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 5": {
+   "magistrado": "Agustín Gonzalez",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 6": {
+   "magistrado": "Alejandro Daniel Rodriguez",
+   "en_licencia": false
+  },
+  "entre rios | diamante | juzgado 1": {
+   "magistrado": "Manuel Alejandro Ré",
+   "en_licencia": false
+  },
+  "entre rios | federacion | juzgado 1": {
+   "magistrado": "Juan Angel Fornerón",
+   "en_licencia": false
+  },
+  "entre rios | gualeguay | juzgado 1": {
+   "magistrado": "Sebastián Eugenio Ramón Leites",
+   "en_licencia": false
+  },
+  "entre rios | gualeguay | juzgado 2": {
+   "magistrado": "Rosa María Fernandez Campasso",
+   "en_licencia": false
+  },
+  "entre rios | gualeguaychu | juzgado 1": {
+   "magistrado": "Francisco Unamunzaga",
+   "en_licencia": false
+  },
+  "entre rios | gualeguaychu | juzgado 2": {
+   "magistrado": "Susana María Graciela Rearden",
+   "en_licencia": false
+  },
+  "entre rios | gualeguaychu | juzgado 3": {
+   "magistrado": "Ricardo Javier Mudrovici",
+   "en_licencia": false
+  },
+  "entre rios | islas del ibicuy | juzgado 1": {
+   "magistrado": "Federico Nemec",
+   "en_licencia": false
+  },
+  "entre rios | la paz | juzgado 1": {
+   "magistrado": "Diego Rodríguez",
+   "en_licencia": false
+  },
+  "entre rios | la paz | juzgado 2": {
+   "magistrado": "Silvia Alicia Vega",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 1": {
+   "magistrado": "Juan Carlos Coglionesse",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 10": {
+   "magistrado": "Ignacio Martín Basaldúa",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 2": {
+   "magistrado": "Gabriela Rosana Sione",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 3": {
+   "magistrado": "Daniela N. Prado",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 4": {
+   "magistrado": "Elena Beatriz Albornoz",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 5": {
+   "magistrado": "Juan Marcelo Micheloud",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 6": {
+   "magistrado": "Silvina Andrea Rufanacht",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 7": {
+   "magistrado": "Martín Furman",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 9": {
+   "magistrado": "Angel Luis Moia",
+   "en_licencia": false
+  },
+  "entre rios | san salvador | juzgado 1": {
+   "magistrado": "Arturo Mc. Loughlin",
+   "en_licencia": false
+  },
+  "entre rios | tala | juzgado 1": {
+   "magistrado": "Octavio Valentín Vergara",
+   "en_licencia": false
+  },
+  "entre rios | uruguay | juzgado 1": {
+   "magistrado": "Sonia Mabel Rondoni",
+   "en_licencia": false
+  },
+  "entre rios | uruguay | juzgado 2": {
+   "magistrado": "Gustavo Amílcar Vales",
+   "en_licencia": false
+  },
+  "entre rios | uruguay | juzgado 3": {
+   "magistrado": "Máximo Agustín Mir",
+   "en_licencia": false
+  },
+  "entre rios | villaguay | juzgado 1": {
+   "magistrado": "Santiago Cesar Petit",
+   "en_licencia": false
+  },
+  "entre rios | villaguay | juzgado 2": {
+   "magistrado": "Alfredo Alesio Eguiazú",
    "en_licencia": false
   },
   "santa fe | rosario | distrito | juzgado 1": {

@@ -405,7 +405,7 @@ def buscar_magistrado(organismo, mags):
     return mags.get(ORGANOS_PJN.get(clave, clave), SIN_JUEZ)
 
 def cargar_jueces_provinciales():
-    """Guías judiciales provinciales (scraper_jueces_pba.py y scraper_jueces_sf_chaco.py)."""
+    """Guías judiciales provinciales (scripts scraper_jueces_*.py)."""
     path = ROOT / "jueces_provinciales.json"
     if not path.exists():
         return {}
