@@ -13,7 +13,7 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlencode
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).parent
 URL = "https://scba.gov.ar/guia/organismos.asp"
@@ -51,19 +51,37 @@ def extraer(html):
     return resultado
 
 
+def bajar(url, datos=None):
+    pedido = Request(url, data=datos, headers={"User-Agent": "Mozilla/5.0"})
+    with urlopen(pedido, timeout=90) as r:
+        crudo = r.read()
+    try:
+        return crudo.decode("utf-8")
+    except UnicodeDecodeError:
+        return crudo.decode("cp1252", "replace")
+
+
+def guardar(provincia, fuente, url, jueces, minimo):
+    """Reemplaza los titulares de una provincia sin tocar los de las demás."""
+    if len(jueces) < minimo:
+        sys.exit(f"{provincia}: solo {len(jueces)} titulares: la guía cambió, no se escribe nada.")
+    ruta = ROOT / "jueces_provinciales.json"
+    actual = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+    fuentes = actual.get("fuentes", {})
+    juzgados = {k: v for k, v in actual.get("juzgados", {}).items()
+                if not k.startswith(f"{provincia} | ")}
+    fuentes[provincia] = {"fuente": fuente, "url": url, "consultado": date.today().isoformat()}
+    juzgados.update(jueces)
+    ruta.write_text(json.dumps({"fuentes": fuentes, "juzgados": dict(sorted(juzgados.items()))},
+                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{provincia}: {len(jueces)} titulares")
+
+
 def main():
     datos = urlencode({"reparticion": "Juzgado", "fuero": "Civil y Comercial",
                        "tope": "500", "buscar": "Buscar"}).encode()
-    with urlopen(URL, data=datos, timeout=90) as r:
-        jueces = extraer(r.read().decode("cp1252", "replace"))
-    if len(jueces) < 100:
-        sys.exit(f"Solo {len(jueces)} juzgados con titular: la guía cambió, no se escribe nada.")
-    salida = {"fuente": "Guía Judicial de la Suprema Corte de Buenos Aires",
-              "url": URL, "consultado": date.today().isoformat(),
-              "juzgados": dict(sorted(jueces.items()))}
-    (ROOT / "jueces_provinciales.json").write_text(
-        json.dumps(salida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(jueces)} titulares")
+    guardar("buenos aires", "Guía Judicial de la Suprema Corte de Buenos Aires", URL,
+            extraer(bajar(URL, datos)), minimo=100)
 
 
 if __name__ == "__main__":

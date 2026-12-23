@@ -405,14 +405,16 @@ def buscar_magistrado(organismo, mags):
     return mags.get(ORGANOS_PJN.get(clave, clave), SIN_JUEZ)
 
 def cargar_jueces_provinciales():
-    """Guías judiciales provinciales (hoy solo Buenos Aires, scraper_jueces_pba.py)."""
+    """Guías judiciales provinciales (scraper_jueces_pba.py y scraper_jueces_sf_chaco.py)."""
     path = ROOT / "jueces_provinciales.json"
     if not path.exists():
         return {}
     with open(path, encoding="utf-8") as f:
         d = json.load(f)
-    fuente = f"{d['fuente']}, consultada el {date.fromisoformat(d['consultado']):%d/%m/%Y}"
-    return {k: {**v, "magistrado_fuente": fuente} for k, v in d["juzgados"].items()}
+    fuentes = {p: f"{f['fuente']}, consultada el {date.fromisoformat(f['consultado']):%d/%m/%Y}"
+               for p, f in d["fuentes"].items()}
+    return {k: {**v, "magistrado_fuente": fuentes[k.split(" | ")[0]]}
+            for k, v in d["juzgados"].items()}
 
 
 def buscar_juez_provincial(organismo, guia):

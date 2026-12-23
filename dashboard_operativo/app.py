@@ -794,8 +794,8 @@ def pagina_nacional():
   comparación WJP / CEPEJ / CEJAS e Índice de Riesgo Algorítmico.
   Datos: <em>scraper_juzgados_nacional.py</em> sobre estadisticas.pjn.gov.ar
   y el Programa de Oralidad Civil.<br>
-  <strong>Casi todos son juzgados civiles provinciales.</strong> En los de la provincia de Buenos Aires
-  el titular sale de la Guía Judicial de su Suprema Corte; en los federales, del padrón nacional.
+  <strong>Casi todos son juzgados civiles provinciales.</strong> En los de Buenos Aires, Santa Fe
+  y Chaco el titular sale de las guías oficiales de sus poderes judiciales; en los federales, del padrón nacional.
   Es el titular actual, no necesariamente el del período de las estadísticas. En las demás
   provincias figura "Sin dato".
 </div>
