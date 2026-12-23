@@ -34,6 +34,11 @@
    "fuente": "Guía Judicial del Poder Judicial de Tierra del Fuego",
    "url": "https://justierradelfuego.gov.ar/guia-judicial/",
    "consultado": "2026-12-23"
+  },
+  "san juan": {
+   "fuente": "Guía Judicial 2026 del Poder Judicial de San Juan",
+   "url": "https://www.jussanjuan.gov.ar/wp-content/uploads/2026/05/GUIA-JUDICIAL-2026-2.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "juzgados": {
@@ -1191,6 +1196,62 @@
   },
   "entre rios | villaguay | juzgado 2": {
    "magistrado": "Alfredo Alesio Eguiazú",
+   "en_licencia": false
+  },
+  "san juan | juzgado administrativo - contencioso": {
+   "magistrado": "ADRIANA VERÓNICA TETTAMANTI",
+   "en_licencia": false
+  },
+  "san juan | juzgado civil - 1": {
+   "magistrado": "HÉCTOR RAFAEL ROLLAN",
+   "en_licencia": false
+  },
+  "san juan | juzgado civil - 11": {
+   "magistrado": "AMANDA ROSA DIAS",
+   "en_licencia": false
+  },
+  "san juan | juzgado civil - 4": {
+   "magistrado": "HUMBERTO J. CONTI PICCO",
+   "en_licencia": false
+  },
+  "san juan | juzgado civil - 5": {
+   "magistrado": "ROBERTO PABLO FARINA",
+   "en_licencia": false
+  },
+  "san juan | juzgado civil - 7": {
+   "magistrado": "VILMA BALMACEDA",
+   "en_licencia": false
+  },
+  "san juan | juzgado civil - 8": {
+   "magistrado": "WALTER RAMÓN OTIÑANO",
+   "en_licencia": false
+  },
+  "san juan | juzgado civil - 9": {
+   "magistrado": "PABLO NICOLÁS ORITJA",
+   "en_licencia": false
+  },
+  "san juan | juzgado especial - comercial especial": {
+   "magistrado": "JAVIER A. VAZQUEZ ANTONELLO",
+   "en_licencia": false
+  },
+  "san juan | juzgado laboral - 1": {
+   "magistrado": "MATIAS LEONEL PALLITO",
+   "en_licencia": false
+  },
+  "san juan | juzgado laboral - 2": {
+   "magistrado": "MARIELA CLAUDIA BERON",
+   "en_licencia": false
+  },
+  "san juan | juzgado laboral - 3": {
+   "magistrado": "MARÍA GABRIELA PADÍN",
+   "en_licencia": false
+  },
+  "san juan | juzgado laboral - 4": {
+   "magistrado": "FEDERICO MARCELO SORIA",
+   "en_licencia": false
+  },
+  "san juan | juzgado laboral - 6": {
+   "magistrado": "ANA GUILLERMINA PODESTÁ DE ORO VIDELA",
    "en_licencia": false
   },
   "santa fe | rosario | distrito | juzgado 1": {
