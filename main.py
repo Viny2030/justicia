@@ -497,7 +497,7 @@ def manual():
           <div class="num">5</div>
           <div class="txt">
             <h4>🗺️ Nacional PJN</h4>
-            <p>Vista completa de los 301 juzgados relevados. Tabla filtrable por fuero, semáforo IRA, buscador por nombre o magistrado. Exportable a CSV.</p>
+            <p>Vista completa de los 153 juzgados relevados. Tabla filtrable por fuero, semáforo IRA, buscador por nombre o magistrado. Exportable a CSV.</p>
           </div>
         </div>
         <div class="paso">
@@ -564,7 +564,7 @@ def manual():
           <h3>⚠️ % Mora (&gt; 2 años)</h3>
           <p>Porcentaje de causas que llevan más de 730 días sin resolución desde su ingreso. Indicador de "cola crítica" del sistema.</p>
           <div class="formula">% Mora = Causas &gt; 730 días activas / Total causas × 100</div>
-          <div class="bench">📌 Alerta: &gt; 15% · Fuente: datos_jus/oralidad — causas civiles individuales (75.894 causas relevadas)</div>
+          <div class="bench">📌 Alerta: &gt; 15% · Fuente: datos_jus/oralidad — causas civiles individuales (60.829 causas relevadas)</div>
         </div>
 
         <!-- WJP -->
@@ -614,7 +614,7 @@ def manual():
         <div class="sec-titulo">Fuentes de Datos</div>
         <div class="bloque">
           <ul>
-            <li><strong>datos.jus.gob.ar</strong> — Magistrados, oralidad civil (75.894 causas), vacantes</li>
+            <li><strong>datos.jus.gob.ar</strong> — Magistrados, oralidad civil (60.829 causas), vacantes</li>
             <li><strong>estadisticas.pjn.gov.ar</strong> — CSVs de sentencias, trámite y recursos por jurisdicción</li>
             <li><strong>csjn.gov.ar</strong> — Fallos CSJN, composición, acordadas</li>
             <li><strong>mpf.gov.ar / mpd.gov.ar</strong> — Fiscales y defensores</li>
@@ -780,7 +780,7 @@ def manual_en():
           <div class="num">5</div>
           <div class="txt">
             <h4>🗺️ National PJN</h4>
-            <p>Full view of the 301 courts surveyed. Table filterable by jurisdiction, IRA traffic light, search by name or judge. Exportable to CSV.</p>
+            <p>Full view of the 153 courts surveyed. Table filterable by jurisdiction, IRA traffic light, search by name or judge. Exportable to CSV.</p>
           </div>
         </div>
         <div class="paso">
@@ -847,7 +847,7 @@ def manual_en():
           <h3>⚠️ % Backlog (&gt; 2 years)</h3>
           <p>Percentage of cases that have gone more than 730 days without resolution since filing. An indicator of the system's "critical queue".</p>
           <div class="formula">% Backlog = Active cases &gt; 730 days / Total cases × 100</div>
-          <div class="bench">📌 Alert: &gt; 15% · Source: datos_jus/oralidad — individual civil cases (75,894 cases surveyed)</div>
+          <div class="bench">📌 Alert: &gt; 15% · Source: datos_jus/oralidad — individual civil cases (60,829 cases surveyed)</div>
         </div>
 
         <!-- WJP -->
@@ -897,7 +897,7 @@ def manual_en():
         <div class="sec-titulo">Data Sources</div>
         <div class="bloque">
           <ul>
-            <li><strong>datos.jus.gob.ar</strong> — Judges, civil orality program (75,894 cases), vacancies</li>
+            <li><strong>datos.jus.gob.ar</strong> — Judges, civil orality program (60,829 cases), vacancies</li>
             <li><strong>estadisticas.pjn.gov.ar</strong> — CSVs of rulings, proceedings and appeals by jurisdiction</li>
             <li><strong>csjn.gov.ar</strong> — Supreme Court rulings, composition, decisions (acordadas)</li>
             <li><strong>mpf.gov.ar / mpd.gov.ar</strong> — Prosecutors and public defenders</li>

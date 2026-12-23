@@ -84,7 +84,7 @@ def _prompt_juzgado(d: dict) -> str:
 - IRA (Índice de Riesgo Algorítmico): {d.get('ira_score', '—')} ({d.get('ira_semaforo', '—')})
 - Clearance Rate: {d.get('clearance_rate', '—')}%
 - Disposition Time: {d.get('disposition_time', '—')} días
-- % Mora (+2 años): {d.get('pct_mora', '—')}%
+- % Mora (+2 años): {'sin dato' if d.get('pct_mora') is None else str(d['pct_mora']) + '%'}
 - Pendientes al cierre: {d.get('pendientes_cierre', '—')}
 - Estado del cargo: {"sin dato" if d.get('vacante') is None else "Vacante" if d.get('vacante') else ("Licencia" if d.get('en_licencia') else "Activo")}
 - Magistrado: {d.get('magistrado') or 'sin dato (no significa que falte designarlo)'}
