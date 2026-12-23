@@ -284,26 +284,26 @@ Santiago Del Estero | Capital | Juzgado P3,,Civil,,0,29,0,2,0,0,2,6.5,1434.0,31,
 Santiago Del Estero | Capital | Juzgado P4,,Civil,,0,45,0,5,0,0,5,10.0,951.0,50,32.0,64.0,PRESCRIPCION,0.1,-0.32,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
 Santiago Del Estero | Frias | Juzgado Fc1,,Civil,,0,2,0,0,0,0,0,0.0,1075.0,2,2.0,100.0,PRESCRIPCION ADQUISITIVA VEINTEAÑAL,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
 Santiago Del Estero | Monte Quemado | Juzgado Mc1,,Civil,,0,10,0,0,0,0,0,0.0,1453.0,10,10.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,False,65.0,🔴
-Tierra Del Fuego | Norte | Juzgado Djn1,,Civil,,0,29,0,7,0,0,7,19.4,509.0,36,0.0,0.0,COBRO DE PESOS,0.194,-0.226,BAJO,ALTO,,,,,,,False,,False,False,52.1,🟡
-Tierra Del Fuego | Norte | Juzgado Djn2,,Civil,,0,20,0,7,0,0,7,25.9,692.0,27,8.0,29.6,DAÑOS Y PERJUICIOS,0.259,-0.161,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tierra Del Fuego | Sur | Juzgado Djs1,,Civil,,0,7,0,8,0,0,8,53.3,373.0,15,0.0,0.0,COBRO DE PESOS,0.533,0.113,BAJO,ALTO,,,,,,,False,,False,False,44.6,🟡
-Tierra Del Fuego | Sur | Juzgado Djs2,,Civil,,0,9,0,6,0,0,6,40.0,929.0,15,7.0,46.7,DAÑOS Y PERJUICIOS,0.4,-0.02,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 1,,Civil,,0,63,0,9,0,0,9,12.5,1054.0,72,49.0,68.1,MEDIACION,0.125,-0.295,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 2,,Civil,,0,35,0,2,0,0,2,5.4,1096.0,37,34.0,91.9,DAÑOS Y PERJUICIOS,0.054,-0.366,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 3,,Civil,,0,37,0,9,0,0,9,19.6,1092.0,46,30.0,65.2,DAÑOS Y PERJUICIOS,0.196,-0.224,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tierra Del Fuego | Norte | Juzgado Djn1,,Civil,,0,29,0,7,0,0,7,19.4,509.0,36,0.0,0.0,COBRO DE PESOS,0.194,-0.226,BAJO,ALTO,Horacio David Boccardo,,,False,,"Guía Judicial del Poder Judicial de Tierra del Fuego, consultada el 23/12/2026",False,,False,False,52.1,🟡
+Tierra Del Fuego | Norte | Juzgado Djn2,,Civil,,0,20,0,7,0,0,7,25.9,692.0,27,8.0,29.6,DAÑOS Y PERJUICIOS,0.259,-0.161,BAJO,ALTO,Pablo Hernán Bozzi,,,False,,"Guía Judicial del Poder Judicial de Tierra del Fuego, consultada el 23/12/2026",False,,False,False,90.0,🔴
+Tierra Del Fuego | Sur | Juzgado Djs1,,Civil,,0,7,0,8,0,0,8,53.3,373.0,15,0.0,0.0,COBRO DE PESOS,0.533,0.113,BAJO,ALTO,Sebastián Osado Viruel,,,False,,"Guía Judicial del Poder Judicial de Tierra del Fuego, consultada el 23/12/2026",False,,False,False,44.6,🟡
+Tierra Del Fuego | Sur | Juzgado Djs2,,Civil,,0,9,0,6,0,0,6,40.0,929.0,15,7.0,46.7,DAÑOS Y PERJUICIOS,0.4,-0.02,BAJO,ALTO,Gustavo Fernando González,,,False,,"Guía Judicial del Poder Judicial de Tierra del Fuego, consultada el 23/12/2026",False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 1,,Civil,,0,63,0,9,0,0,9,12.5,1054.0,72,49.0,68.1,MEDIACION,0.125,-0.295,BAJO,ALTO,PEDRO ESTEBAN YANE MANA,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 2,,Civil,,0,35,0,2,0,0,2,5.4,1096.0,37,34.0,91.9,DAÑOS Y PERJUICIOS,0.054,-0.366,BAJO,ALTO,ANDREA VIVIANA ABATE,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 3,,Civil,,0,37,0,9,0,0,9,19.6,1092.0,46,30.0,65.2,DAÑOS Y PERJUICIOS,0.196,-0.224,BAJO,ALTO,ILEANA RAQUEL MELCHIORI,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,False,90.0,🔴
 Tucumán | Capital | Juzgado Civil Y Com 4,,Civil,,0,55,0,11,0,0,11,16.7,1156.0,66,49.0,74.2,DAÑOS Y PERJUICIOS,0.167,-0.253,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 5,,Civil,,0,42,0,5,0,0,5,10.6,1495.0,47,42.0,89.4,DAÑOS Y PERJUICIOS,0.106,-0.314,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 6,,Civil,,0,45,0,25,0,0,25,35.7,889.0,70,33.0,47.1,DAÑOS Y PERJUICIOS,0.357,-0.063,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Civil Y Com 7,,Civil,,0,32,0,4,0,0,4,11.1,1228.0,36,22.0,61.1,DAÑOS Y PERJUICIOS,0.111,-0.309,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 5,,Civil,,0,42,0,5,0,0,5,10.6,1495.0,47,42.0,89.4,DAÑOS Y PERJUICIOS,0.106,-0.314,BAJO,ALTO,PEDRO DANIEL CAGNA,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 6,,Civil,,0,45,0,25,0,0,25,35.7,889.0,70,33.0,47.1,DAÑOS Y PERJUICIOS,0.357,-0.063,BAJO,ALTO,RAMON AGUSTIN VIDAL,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,False,90.0,🔴
+Tucumán | Capital | Juzgado Civil Y Com 7,,Civil,,0,32,0,4,0,0,4,11.1,1228.0,36,22.0,61.1,DAÑOS Y PERJUICIOS,0.111,-0.309,BAJO,ALTO,MIRTA ESTELA CASARES,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,False,90.0,🔴
 Tucumán | Capital | Juzgado Civil Y Com 8,,Civil,,0,37,0,17,0,0,17,31.5,1192.0,54,26.0,48.1,DAÑOS Y PERJUICIOS,0.315,-0.105,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
-Tucumán | Capital | Juzgado Doc Y Loc 1,,Civil,,0,1,0,0,0,0,0,0.0,622.0,1,0.0,0.0,PAGO POR CONSIGNACION / CONSIGNACION,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 2,,Civil,,0,0,0,3,0,0,3,100.0,291.0,3,0.0,0.0,CUMPLIMIENTO DE CONTRATO,1.0,0.58,OK,ALTO,,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 3,,Civil,,0,0,0,1,0,0,1,100.0,363.0,1,0.0,0.0,DAÑOS Y PERJUICIOS,1.0,0.58,OK,ALTO,,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 4,,Civil,,0,4,0,2,0,0,2,33.3,1244.0,6,4.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 6,,Civil,,0,1,0,0,0,0,0,0.0,585.0,1,0.0,0.0,COBRO (ORDINARIO),0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 7,,Civil,,0,5,0,0,0,0,0,0.0,1221.0,5,4.0,80.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 8,,Civil,,0,2,0,0,0,0,0,0.0,1386.0,2,2.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
-Tucumán | Capital | Juzgado Doc Y Loc 9,,Civil,,0,2,0,1,0,0,1,33.3,1015.0,3,2.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,,,,,,,False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 1,,Civil,,0,1,0,0,0,0,0,0.0,622.0,1,0.0,0.0,PAGO POR CONSIGNACION / CONSIGNACION,0.0,-0.42,BAJO,ALTO,MARIA DEL ROSARIO ARIAS GOMEZ,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 2,,Civil,,0,0,0,3,0,0,3,100.0,291.0,3,0.0,0.0,CUMPLIMIENTO DE CONTRATO,1.0,0.58,OK,ALTO,MARIA VICTORIA GOMEZ TACCONI,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 3,,Civil,,0,0,0,1,0,0,1,100.0,363.0,1,0.0,0.0,DAÑOS Y PERJUICIOS,1.0,0.58,OK,ALTO,CARLOS RAÚL RIVAS,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 4,,Civil,,0,4,0,2,0,0,2,33.3,1244.0,6,4.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,ARIEL FABIAN ANTONIO,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 6,,Civil,,0,1,0,0,0,0,0,0.0,585.0,1,0.0,0.0,COBRO (ORDINARIO),0.0,-0.42,BAJO,ALTO,ENZO DARIO PAUTASSI,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 7,,Civil,,0,5,0,0,0,0,0,0.0,1221.0,5,4.0,80.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,MARCOS GASTON MAUVECIN,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 8,,Civil,,0,2,0,0,0,0,0,0.0,1386.0,2,2.0,100.0,DAÑOS Y PERJUICIOS,0.0,-0.42,BAJO,ALTO,CECILIA MARIA SUSANA WAYAR,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
+Tucumán | Capital | Juzgado Doc Y Loc 9,,Civil,,0,2,0,1,0,0,1,33.3,1015.0,3,2.0,66.7,ESPECIALES (RESIDUAL),0.333,-0.087,BAJO,ALTO,ALICIA VALENTINA RUIZ DE LOS LLANOS,,,False,,"Guía Judicial del Poder Judicial de Tucumán, consultada el 23/12/2026",False,,False,True,0.0,⚪
 Tucumán | Concepcion | Juzgado Civil Y Com 1,,Civil,,0,36,0,2,0,0,2,5.3,1457.0,38,36.0,94.7,DAÑOS Y PERJUICIOS,0.053,-0.367,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
 Tucumán | Concepcion | Juzgado Civil Y Com 2,,Civil,,0,69,0,13,0,0,13,15.9,1442.0,82,69.0,84.1,DAÑOS Y PERJUICIOS,0.159,-0.261,BAJO,ALTO,,,,,,,False,,False,False,90.0,🔴
 Tucumán | Concepcion | Juzgado Civil Y Com 3,,Civil,,0,10,0,6,0,0,6,37.5,662.0,16,9.0,56.2,PARTIDAS,0.375,-0.045,BAJO,ALTO,,,,,,,False,,False,False,88.8,🔴

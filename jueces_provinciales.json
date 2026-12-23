@@ -24,6 +24,16 @@
    "fuente": "Nómina de magistrados del Poder Judicial de Córdoba (datos al 16/06/2026)",
    "url": "https://www.justiciacordoba.gob.ar/Estatico/justiciaCordoba/files/Contenido/OficinasJudiciales/magistradosFuncionarios/N%C3%B3mina%20de%20magistrados%20y%20funcionarios%20judiciales.pdf",
    "consultado": "2026-12-23"
+  },
+  "tucuman": {
+   "fuente": "Guía Judicial del Poder Judicial de Tucumán",
+   "url": "https://www.justucuman.gov.ar/guia-judicial/buscador/centro-judicial-capital",
+   "consultado": "2026-12-23"
+  },
+  "tierra del fuego": {
+   "fuente": "Guía Judicial del Poder Judicial de Tierra del Fuego",
+   "url": "https://justierradelfuego.gov.ar/guia-judicial/",
+   "consultado": "2026-12-23"
   }
  },
  "juzgados": {
@@ -1341,6 +1351,102 @@
   },
   "santa fe | santa fe | extracontractual | juzgado 6": {
    "magistrado": "MARIA GEORGINA RODRIGUEZ",
+   "en_licencia": false
+  },
+  "tierra del fuego | norte | juzgado djn1": {
+   "magistrado": "Horacio David Boccardo",
+   "en_licencia": false
+  },
+  "tierra del fuego | norte | juzgado djn2": {
+   "magistrado": "Pablo Hernán Bozzi",
+   "en_licencia": false
+  },
+  "tierra del fuego | sur | juzgado djs1": {
+   "magistrado": "Sebastián Osado Viruel",
+   "en_licencia": false
+  },
+  "tierra del fuego | sur | juzgado djs2": {
+   "magistrado": "Gustavo Fernando González",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 1": {
+   "magistrado": "PEDRO ESTEBAN YANE MANA",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 10": {
+   "magistrado": "SANTIAGO JOSE PERAL",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 11": {
+   "magistrado": "INES DE LOS ANGELES YAMUSS",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 13": {
+   "magistrado": "RAUL EUGENIO MARTIN TEJERIZO",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 15": {
+   "magistrado": "MARIA FLORENCIA GUTIERREZ",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 16": {
+   "magistrado": "DANIEL LORENZO IGLESIAS",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 2": {
+   "magistrado": "ANDREA VIVIANA ABATE",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 3": {
+   "magistrado": "ILEANA RAQUEL MELCHIORI",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 5": {
+   "magistrado": "PEDRO DANIEL CAGNA",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 6": {
+   "magistrado": "RAMON AGUSTIN VIDAL",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado civil y com 7": {
+   "magistrado": "MIRTA ESTELA CASARES",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 1": {
+   "magistrado": "MARIA DEL ROSARIO ARIAS GOMEZ",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 2": {
+   "magistrado": "MARIA VICTORIA GOMEZ TACCONI",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 3": {
+   "magistrado": "CARLOS RAÚL RIVAS",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 4": {
+   "magistrado": "ARIEL FABIAN ANTONIO",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 5": {
+   "magistrado": "MARIA RITA ROMANO",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 6": {
+   "magistrado": "ENZO DARIO PAUTASSI",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 7": {
+   "magistrado": "MARCOS GASTON MAUVECIN",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 8": {
+   "magistrado": "CECILIA MARIA SUSANA WAYAR",
+   "en_licencia": false
+  },
+  "tucuman | capital | juzgado doc y loc 9": {
+   "magistrado": "ALICIA VALENTINA RUIZ DE LOS LLANOS",
    "en_licencia": false
   }
  }
