@@ -531,6 +531,7 @@ def manual():
             <tr><td class="s-rojo">🔴 Alto riesgo</td><td>≥ 60</td><td>Intervención prioritaria recomendada</td></tr>
             <tr><td class="s-amarillo">🟡 Riesgo medio</td><td>30–59</td><td>Monitoreo reforzado</td></tr>
             <tr><td class="s-verde">🟢 Normal</td><td>&lt; 30</td><td>Funcionamiento dentro de parámetros</td></tr>
+            <tr><td>⚪ Muestra insuficiente</td><td>—</td><td>Menos de 10 causas relevadas: no se calcula el IRA</td></tr>
           </table>
         </div>
 
@@ -814,6 +815,7 @@ def manual_en():
             <tr><td class="s-rojo">🔴 High risk</td><td>≥ 60</td><td>Priority intervention recommended</td></tr>
             <tr><td class="s-amarillo">🟡 Medium risk</td><td>30–59</td><td>Enhanced monitoring</td></tr>
             <tr><td class="s-verde">🟢 Normal</td><td>&lt; 30</td><td>Operating within parameters</td></tr>
+            <tr><td>⚪ Insufficient sample</td><td>—</td><td>Fewer than 10 cases surveyed: the IRA is not computed</td></tr>
           </table>
         </div>
 
