@@ -1,7 +1,26 @@
 {
- "fuente": "Guía Judicial de la Suprema Corte de Buenos Aires",
- "url": "https://scba.gov.ar/guia/organismos.asp",
- "consultado": "2026-12-23",
+ "fuentes": {
+  "buenos aires": {
+   "fuente": "Guía Judicial de la Suprema Corte de Buenos Aires",
+   "url": "https://scba.gov.ar/guia/organismos.asp",
+   "consultado": "2026-12-23"
+  },
+  "santa fe": {
+   "fuente": "Guía Judicial del Poder Judicial de Santa Fe",
+   "url": "https://www.justiciasantafe.gov.ar/reportes/reports/guia_judicial/?slug=circunscripcion-no2",
+   "consultado": "2026-12-23"
+  },
+  "chaco": {
+   "fuente": "Dependencias del Poder Judicial del Chaco",
+   "url": "https://www.justiciachaco.gov.ar/index.php?action=stj_dependencias",
+   "consultado": "2026-12-23"
+  },
+  "entre rios": {
+   "fuente": "Guía Judicial del Poder Judicial de Entre Ríos",
+   "url": "https://www.jusentrerios.gov.ar/guia-judicial/",
+   "consultado": "2026-12-23"
+  }
+ },
  "juzgados": {
   "buenos aires | avellaneda | juzgado 1": {
    "magistrado": "Pablo Ernesto Bocaccia",
@@ -729,6 +748,414 @@
   },
   "buenos aires | zarate | juzgado 4": {
    "magistrado": "Leandro Marcos Cappello",
+   "en_licencia": false
+  },
+  "chaco | charata | juzgado charata - 1": {
+   "magistrado": "LONGHI CLAUDIO SILVIO HUGO",
+   "en_licencia": false
+  },
+  "chaco | charata | juzgado charata - 2": {
+   "magistrado": "BERNAD CLAUDIO FEDERICO",
+   "en_licencia": false
+  },
+  "chaco | pcia. roque saenz pena | juzgado pcia. roque saenz pena - 1": {
+   "magistrado": "FILIPCHUK MONICA MARISEL",
+   "en_licencia": false
+  },
+  "chaco | pcia. roque saenz pena | juzgado pcia. roque saenz pena - 2": {
+   "magistrado": "ZOVAK MARIA LAURA PRAXEDIS",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 1": {
+   "magistrado": "PICCIRILLO CLAUDIA FABIANA",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 10": {
+   "magistrado": "JOKMANOVICH NICOLAS ALEJANDRO",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 11": {
+   "magistrado": "CACERES BEATRIZ ESTHER",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 12": {
+   "magistrado": "ESPER GABRIELA ELIZABETH",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 13": {
+   "magistrado": "CANOSA CLAUDIA ELIZABETH",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 14": {
+   "magistrado": "SALGADO ANDRES MARTIN",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 15": {
+   "magistrado": "FARIAS ADRIAN FERNANDO ALBERTO",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 16": {
+   "magistrado": "FELDER SILVIA MIRTA",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 17": {
+   "magistrado": "BEINARAVICIUS ORLANDO JORGE",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 18": {
+   "magistrado": "SOTELO SANDRA SOLEDAD",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 19": {
+   "magistrado": "LESTANI EMILIANO JOSE",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 2": {
+   "magistrado": "KASSOR ANA MARIELA",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 20": {
+   "magistrado": "TROTTI RAFAEL MARTIN",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 21": {
+   "magistrado": "FLORES JULIAN FERNANDO BENITO",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 22": {
+   "magistrado": "MORO MIRIAM RAQUEL",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 23": {
+   "magistrado": "LAVENAS FERNANDO LUIS",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 3": {
+   "magistrado": "RAMIREZ MARIA CRISTINA RAQUEL",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 5": {
+   "magistrado": "MARCON ALEJANDRA EDITH",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 6": {
+   "magistrado": "SERRANO MARIA SOLEDAD",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 7": {
+   "magistrado": "YAGAS ANA KARINA",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 8": {
+   "magistrado": "LOCKETT OLGA SUSANA",
+   "en_licencia": false
+  },
+  "chaco | resistencia | juzgado resistencia - 9": {
+   "magistrado": "CIMA MARIA LORENA",
+   "en_licencia": false
+  },
+  "chaco | villa angela | juzgado villa angela - 1": {
+   "magistrado": "AGUIRRE HUGO ORLANDO",
+   "en_licencia": false
+  },
+  "chaco | villa angela | juzgado villa angela - 2": {
+   "magistrado": "MALINA PABLO IVAN",
+   "en_licencia": false
+  },
+  "entre rios | colon | juzgado 1": {
+   "magistrado": "María José Diz",
+   "en_licencia": false
+  },
+  "entre rios | colon | juzgado 2": {
+   "magistrado": "Arieto Alejandro Ottogalli",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 1": {
+   "magistrado": "Julio Cesar Marcogiuseppe",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 2": {
+   "magistrado": "Gabriel Belén",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 3": {
+   "magistrado": "Justo José De Urquiza",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 4": {
+   "magistrado": "Jorge Ignacio Ponce",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 5": {
+   "magistrado": "Agustín Gonzalez",
+   "en_licencia": false
+  },
+  "entre rios | concordia | juzgado 6": {
+   "magistrado": "Alejandro Daniel Rodriguez",
+   "en_licencia": false
+  },
+  "entre rios | diamante | juzgado 1": {
+   "magistrado": "Manuel Alejandro Ré",
+   "en_licencia": false
+  },
+  "entre rios | federacion | juzgado 1": {
+   "magistrado": "Juan Angel Fornerón",
+   "en_licencia": false
+  },
+  "entre rios | gualeguay | juzgado 1": {
+   "magistrado": "Sebastián Eugenio Ramón Leites",
+   "en_licencia": false
+  },
+  "entre rios | gualeguay | juzgado 2": {
+   "magistrado": "Rosa María Fernandez Campasso",
+   "en_licencia": false
+  },
+  "entre rios | gualeguaychu | juzgado 1": {
+   "magistrado": "Francisco Unamunzaga",
+   "en_licencia": false
+  },
+  "entre rios | gualeguaychu | juzgado 2": {
+   "magistrado": "Susana María Graciela Rearden",
+   "en_licencia": false
+  },
+  "entre rios | gualeguaychu | juzgado 3": {
+   "magistrado": "Ricardo Javier Mudrovici",
+   "en_licencia": false
+  },
+  "entre rios | islas del ibicuy | juzgado 1": {
+   "magistrado": "Federico Nemec",
+   "en_licencia": false
+  },
+  "entre rios | la paz | juzgado 1": {
+   "magistrado": "Diego Rodríguez",
+   "en_licencia": false
+  },
+  "entre rios | la paz | juzgado 2": {
+   "magistrado": "Silvia Alicia Vega",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 1": {
+   "magistrado": "Juan Carlos Coglionesse",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 10": {
+   "magistrado": "Ignacio Martín Basaldúa",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 2": {
+   "magistrado": "Gabriela Rosana Sione",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 3": {
+   "magistrado": "Daniela N. Prado",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 4": {
+   "magistrado": "Elena Beatriz Albornoz",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 5": {
+   "magistrado": "Juan Marcelo Micheloud",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 6": {
+   "magistrado": "Silvina Andrea Rufanacht",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 7": {
+   "magistrado": "Martín Furman",
+   "en_licencia": false
+  },
+  "entre rios | parana | juzgado 9": {
+   "magistrado": "Angel Luis Moia",
+   "en_licencia": false
+  },
+  "entre rios | san salvador | juzgado 1": {
+   "magistrado": "Arturo Mc. Loughlin",
+   "en_licencia": false
+  },
+  "entre rios | tala | juzgado 1": {
+   "magistrado": "Octavio Valentín Vergara",
+   "en_licencia": false
+  },
+  "entre rios | uruguay | juzgado 1": {
+   "magistrado": "Sonia Mabel Rondoni",
+   "en_licencia": false
+  },
+  "entre rios | uruguay | juzgado 2": {
+   "magistrado": "Gustavo Amílcar Vales",
+   "en_licencia": false
+  },
+  "entre rios | uruguay | juzgado 3": {
+   "magistrado": "Máximo Agustín Mir",
+   "en_licencia": false
+  },
+  "entre rios | villaguay | juzgado 1": {
+   "magistrado": "Santiago Cesar Petit",
+   "en_licencia": false
+  },
+  "entre rios | villaguay | juzgado 2": {
+   "magistrado": "Alfredo Alesio Eguiazú",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 1": {
+   "magistrado": "RICARDO ALBERTO RUIZ",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 10": {
+   "magistrado": "MAURO RAUL BONATO",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 11": {
+   "magistrado": "LUCIANO DANIEL CARBAJO",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 12": {
+   "magistrado": "FABIAN EDUARDO DANIEL BELLIZIA",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 13": {
+   "magistrado": "VERÓNICA GOTLIEB",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 14": {
+   "magistrado": "MARCELO CARLOS MAURICIO QUAGLIA",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 15": {
+   "magistrado": "SEBASTIÁN JOSÉ RUPIL",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 16": {
+   "magistrado": "SABRINA CAMPBELL",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 17": {
+   "magistrado": "MARÍA SILVIA BEDUINO",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 18": {
+   "magistrado": "SUSANA SILVINA GUEILER",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 19": {
+   "magistrado": "DANIEL HUMBERTO GONZÁLEZ",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 2": {
+   "magistrado": "MÓNICA KLEBCAR",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 20": {
+   "magistrado": "EDUARDO HORACIO ARICHULUAGA",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 21": {
+   "magistrado": "CECILIA ANDREA CAMAÑO",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 22": {
+   "magistrado": "MAXIMILIANO NELSON GUSTAVO COSSARI",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 3": {
+   "magistrado": "EZEQUIEL MARÍA ZABALE",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 4": {
+   "magistrado": "NICOLÁS VILLANUEVA",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 5": {
+   "magistrado": "LUCRECIA MANTELLO",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 6": {
+   "magistrado": "FERNANDO ALEJANDRO MÉCOLI",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 7": {
+   "magistrado": "MARCELO NOLBERTO QUIROGA",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 8": {
+   "magistrado": "LUCIANO DANIEL JUAREZ",
+   "en_licencia": false
+  },
+  "santa fe | rosario | distrito | juzgado 9": {
+   "magistrado": "MARÍA FABIANA GENESIO",
+   "en_licencia": false
+  },
+  "santa fe | rosario | extracontractual | juzgado 1": {
+   "magistrado": "RAMIRO AVILÉ CRESPO",
+   "en_licencia": false
+  },
+  "santa fe | rosario | extracontractual | juzgado 2": {
+   "magistrado": "SUSANA TERESITA IGARZABAL",
+   "en_licencia": false
+  },
+  "santa fe | rosario | extracontractual | juzgado 3": {
+   "magistrado": "LUCIANA PAULA MARTINEZ",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 10": {
+   "magistrado": "MARÍA ROMINA KILGELMANN",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 2": {
+   "magistrado": "CARLOS FEDERICO MARCOLIN",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 3": {
+   "magistrado": "Viviana Elizabeth Naveda Marcó",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 4": {
+   "magistrado": "Francisco José Depetris",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 5": {
+   "magistrado": "Rodrigo Carlos Ureta Cortés",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 6": {
+   "magistrado": "GABRIEL OSCAR ABAD",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 7": {
+   "magistrado": "LUCIO ALFREDO PALACIOS",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 8": {
+   "magistrado": "IVÁN GUSTAVO DI CHIAZZA",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 9": {
+   "magistrado": "JOSÉ IGNACIO LIZASOAIN",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | extracontractual | juzgado 1": {
+   "magistrado": "CRISTIAN OMAR WERLEN",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | extracontractual | juzgado 2": {
+   "magistrado": "ESTEBAN GABRIEL MASINO",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | extracontractual | juzgado 3": {
+   "magistrado": "NERINA CLARISA GASTALDI",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | extracontractual | juzgado 4": {
+   "magistrado": "JAVIER FRANCISCO AGA",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | extracontractual | juzgado 5": {
+   "magistrado": "GABRIEL ALEJANDRO SCAGLIA",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | extracontractual | juzgado 6": {
+   "magistrado": "MARIA GEORGINA RODRIGUEZ",
    "en_licencia": false
   }
  }
