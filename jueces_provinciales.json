@@ -39,6 +39,11 @@
    "fuente": "Guía Judicial 2026 del Poder Judicial de San Juan",
    "url": "https://www.jussanjuan.gov.ar/wp-content/uploads/2026/05/GUIA-JUDICIAL-2026-2.pdf",
    "consultado": "2026-12-23"
+  },
+  "santiago del estero": {
+   "fuente": "Página de jurisdicciones del Poder Judicial de Santiago del Estero",
+   "url": "https://www.jussantiago.gov.ar/web/#/organizacion/jurisdicciones",
+   "consultado": "2026-12-24"
   }
  },
  "juzgados": {
@@ -1480,6 +1485,10 @@
   },
   "santa fe | santa fe | extracontractual | juzgado 6": {
    "magistrado": "MARIA GEORGINA RODRIGUEZ",
+   "en_licencia": false
+  },
+  "santiago del estero | monte quemado | juzgado mc1": {
+   "magistrado": "VALERIA DE LOS ANGELES DIAZ",
    "en_licencia": false
   },
   "tierra del fuego | norte | juzgado djn1": {
