@@ -24,7 +24,17 @@ POR_JUZGADO = {
 
 # Grupos enteros: el primer comienzo de clave que coincide.
 POR_GRUPO = {
-    "santiago del estero | ": "Todavía no cargamos la guía judicial de Santiago del Estero.",
+    # Santiago del Estero: su página (jussantiago.gov.ar) muestra Colegios de Jueces.
+    "santiago del estero | capital | juzgado c": "La página oficial no lista juzgados civiles numerados: "
+        "las causas las atienden dos Colegios de Jueces, con cinco integrantes cada uno.",
+    "santiago del estero | capital | juzgado p": "La página oficial lista un Juzgado de Paz Letrado con "
+        "cuatro jueces sin numerar; no se puede saber cuál corresponde.",
+    "santiago del estero | banda | ": "La página oficial ya no lista juzgados: hay dos Colegios de Jueces "
+        "civiles (Roxana del Valle Vera en el I, Pedro Carlos Juri en el II) y no dice cuál reemplazó a cuál.",
+    "santiago del estero | anatuya | ": "La página oficial ya no lista el juzgado: hay un Colegio de Jueces "
+        "civil con un integrante, Álvaro Rafael Mansilla.",
+    "santiago del estero | frias | ": "La página oficial ya no lista el juzgado: hay un Colegio de Jueces "
+        "civil con un integrante, Ana Cecilia Sampaolesi.",
     "chubut | ": "En Chubut hay juzgados civiles y de ejecución con la misma numeración y las "
         "estadísticas no dicen a cuál se refieren.",
     "santa fe | rosario | circuito | ": SIN_CIRCUITO.format("Rosario"),
