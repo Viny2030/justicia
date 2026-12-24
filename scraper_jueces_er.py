@@ -31,10 +31,18 @@ def _lineas(html):
 
 def extraer(html, ciudad):
     resultado, civil, numero = {}, False, 1
-    for linea in _lineas(html):
+    lineas = _lineas(html)
+    for i, linea in enumerate(lineas):
         plano = normalizar(linea)
         num = re.match(r"juzgado n\D{0,2}(\d+)", plano.replace("º", "").replace("°", ""))
-        if num:
+        cargo = re.match(r"jueza? civil y comercial n\D{0,2}(\d+)$", plano.replace("º", "").replace("°", ""))
+        if cargo:
+            # algunas jurisdicciones ponen el cargo como título y el nombre abajo
+            juez = re.match(r"dra?\.\s*(.+)", "".join(lineas[i + 1:i + 2]), re.I)
+            if juez:
+                clave = f"entre rios | {normalizar(ciudad)} | juzgado {int(cargo.group(1))}"
+                resultado.setdefault(clave, {"magistrado": juez.group(1).strip(" ."), "en_licencia": False})
+        elif num:
             numero = int(num.group(1))
         elif plano.startswith(("juzgado", "camara", "tribunal")):
             civil = plano.startswith("juzgado") and "civil" in plano and "paz" not in plano

@@ -38,3 +38,23 @@ def test_chaco_cruza_por_localidad_y_numero():
         "chaco | pcia. roque saenz pena | juzgado pcia. roque saenz pena - 2",
         {"magistrado": "PEREZ ANA MARIA", "en_licencia": False})
     assert g.fila_chaco("JUZGADO CIVIL Y COMERCIAL Nº 2", datos, "<b>SECRETARIO: </b>") is None
+
+
+def test_santa_fe_undecima_nominacion_y_encabezado_mal_escrito():
+    html = ("<p>JUZGADOS DE PRIMERA INSTANCIA DE DISTRITO EN LO CIVIL Y COMERCIAL</p>"
+            + _sf("DECIMO PRIMERA NOMINACION", "Jueza", "Dra. Once")
+            + "<p>JUZGADOS UNIPERSONALES DE RESPONSABILIDAD EXTRACONTRACTUAL</p>"
+            + _sf("JUZGADOS UNIPERSONAL DE RESPONSABILIDAD EXTRACONTRACTUAL N° 5", "Juez", "Dr. Cinco")
+            + _sf("JUZGADO UNIPERSONAL DE RESPONSABILIDAD EXTRACONTRACTUAL N° 6", "Juez", "Dra. Seis"))
+    assert {k: v["magistrado"] for k, v in g.extraer_santafe(html, "rosario").items()} == {
+        "santa fe | rosario | distrito | juzgado 11": "Once",
+        "santa fe | rosario | extracontractual | juzgado 5": "Cinco",
+        "santa fe | rosario | extracontractual | juzgado 6": "Seis",
+    }
+
+
+def test_chaco_juzgado_unico_de_su_localidad_no_lleva_numero():
+    datos = "<b>Localidad: </b>JUAN JOSE CASTELLI<b> - Dpto: </b>X"
+    cargos = "<b>JUEZ: </b><br/><i>JUEZ 1RA. INSTANCIA - PEREZ ANA</i>"
+    assert g.fila_chaco("JUZGADO CIVIL, COMERCIAL Y LABORAL", datos, cargos)[0] == (
+        "chaco | juan jose castelli | juzgado juan jose castelli - 1")

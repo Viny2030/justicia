@@ -28,6 +28,8 @@ from urllib.parse import urljoin, urlparse
 
 import pandas as pd
 
+from motivos_sin_titular import motivo as motivo_sin_titular
+
 from scraper_jueces_pba import normalizar
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
@@ -646,6 +648,7 @@ def main():
         mag = {**mag, "magistrado_fuente": ""} if mag is SIN_JUEZ else {
             **mag, "magistrado_fuente": "Padrón vigente de magistrados (datos.jus.gob.ar)"}
         mag.update(buscar_juez_provincial(organismo, guia_provincial) or {})
+        mag["motivo_sin_titular"] = "" if mag["magistrado"] else motivo_sin_titular(normalizar(organismo))
 
         r.update({
             **mag,
