@@ -796,8 +796,8 @@ def pagina_nacional():
   y el Programa de Oralidad Civil.<br>
   <strong>Casi todos son juzgados civiles provinciales.</strong> En los de Buenos Aires, Santa Fe,
   Córdoba, Entre Ríos, Chaco, Tucumán, San Juan y Tierra del Fuego el titular sale de las guías oficiales de sus poderes judiciales; en los federales, del padrón nacional.
-  Es el titular actual, no necesariamente el del período de las estadísticas. En las demás
-  provincias figura "Sin dato".
+  Es el titular actual, no necesariamente el del período de las estadísticas. Donde falta figura
+  "Sin dato *", con el motivo.
 </div>
 
 <!-- KPIs ─────────────────────────────────────── -->
@@ -889,6 +889,8 @@ def pagina_nacional():
 
 <!-- Tabla ────────────────────────────────────── -->
 <div class="seccion">📋 Detalle por Juzgado</div>
+<p style="color:#94a3b8;font-size:.78rem;margin:6px 0 0">* Sin titular: el motivo de cada juzgado aparece al
+  pasar el cursor sobre «Sin dato *» o al abrirlo. También sale en el CSV.</p>
 <div style="overflow-x:auto;margin-top:8px">
 <table id="nac-tabla" style="width:100%;border-collapse:collapse;font-size:.78rem;min-width:1200px">
   <thead>
@@ -1186,11 +1188,11 @@ function cambiarPagina(page) {
 
 function exportarCSV() {
   const rows = _filtrarRows();
-  const cols = ['juzgado','fuero','magistrado','antiguedad_anos','ira_semaforo','ira_score',
+  const cols = ['juzgado','fuero','magistrado','motivo_sin_titular','antiguedad_anos','ira_semaforo','ira_score',
                 'pendientes_cierre','dictadas_def','disposition_time','clearance_rate',
                 'pct_mora','mora_2anios','vs_cepej_cr','vs_cepej_dt',
                 'vacante','en_licencia','jurisdiccion','anio'];
-  const headers = ['Juzgado','Fuero','Magistrado','Antigüedad (años)','IRA Semáforo','IRA Score',
+  const headers = ['Juzgado','Fuero','Magistrado','Motivo sin titular','Antigüedad (años)','IRA Semáforo','IRA Score',
                    'Pendientes cierre','Sent./año','Disp.Time (días)','Clearance Rate (%)',
                    '% Mora','Causas mora +2años','vs CEPEJ CR','vs CEPEJ DT',
                    'Vacante','En Licencia','Jurisdicción','Año'];
@@ -1245,7 +1247,7 @@ function filtrarTabla(resetPage=true) {
       <td style="padding:6px 10px;color:#e2e8f0;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
           title="${r.juzgado||''}">${r.juzgado||'—'}</td>
       <td style="padding:6px 10px;color:#64748b;font-size:.75rem">${r.fuero||'—'}</td>
-      <td style="padding:6px 10px;color:#93c5fd;font-size:.78rem">${r.magistrado||'<span style="color:#475569">Sin dato</span>'}${r.antiguedad_anos?'<br><span style="color:#64748b;font-size:.72rem">'+r.antiguedad_anos+' años</span>':''}</td>
+      <td style="padding:6px 10px;color:#93c5fd;font-size:.78rem">${r.magistrado||'<span style="color:#94a3b8;cursor:help" title="'+(r.motivo_sin_titular||'')+'">Sin dato *</span>'}${r.antiguedad_anos?'<br><span style="color:#64748b;font-size:.72rem">'+r.antiguedad_anos+' años</span>':''}</td>
       <td style="padding:6px 10px;text-align:right;color:#e2e8f0">${fmt(r.pendientes_cierre)}</td>
       <td style="padding:6px 10px;text-align:right;color:#e2e8f0">${fmt(r.dictadas_def)}</td>
       <td style="padding:6px 10px;text-align:right;color:${color_dt(r.disposition_time)}">${fmt_dt(r.disposition_time)}</td>
@@ -1279,9 +1281,7 @@ function abrirDetalle(r) {
   // Qué decir cuando no hay titular o no hay mora, según de dónde viene la fila.
   const provincial = r.total_causas_oral > 0;
   const sinDato = motivo => '<span style="color:#94a3b8">Sin dato: '+motivo+'</span>';
-  const sinJuez = sinDato(provincial
-    ? 'juzgado provincial sin titular en las fuentes cargadas'
-    : 'la fila no identifica un juzgado en particular');
+  const sinJuez = '<span style="color:#94a3b8">Sin dato *<br><small>'+(r.motivo_sin_titular||'')+'</small></span>';
   const sinMora = sinDato(provincial
     ? 'las causas no tienen fecha de ingreso'
     : 'la fuente del PJN no informa la antigüedad de las causas');

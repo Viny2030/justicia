@@ -33,7 +33,7 @@ def extraer_santafe(html, ciudad):
     resultado, tipo, numero, vistos = {}, None, None, set()
     for i, linea in enumerate(lineas):
         plano = normalizar(linea)
-        if plano.startswith("juzgados "):
+        if plano.startswith("juzgados ") and not re.search(r"\d\.?$", plano):
             tipo = ("distrito" if plano.endswith("distrito en lo civil y comercial")
                     else "extracontractual" if "extracontractual" in plano else None)
             if tipo in vistos:
@@ -44,9 +44,9 @@ def extraer_santafe(html, ciudad):
         if not tipo:
             continue
         m = re.match(r"juzgados? .*?n(?:ro)?\s*[.°o]?\s*(\d+)", plano.replace("º", "o"))
-        nom = re.match(r"(\w+) nominacion", plano)
-        if m or (nom and nom.group(1) in ORDINALES):
-            numero = int(m.group(1)) if m else ORDINALES[nom.group(1)]
+        nom = re.match(r"(decimo )?(\w+) nominacion", plano)
+        if m or (nom and nom.group(2) in ORDINALES):
+            numero = int(m.group(1)) if m else ORDINALES[nom.group(2)] + (10 if nom.group(1) else 0)
         elif numero and plano in ("juez", "jueza") and i + 1 < len(lineas):
             juez = re.match(r":?\s*DRA?\.\s*(.+)", lineas[i + 1], re.I)
             if juez:
@@ -61,12 +61,13 @@ def fila_chaco(titulo, datos, cargos):
     numero = re.search(r"N\s*[º°]\s*(\d+)", titulo)
     ciudad = re.search(r"Localidad: </b>\s*([^<]+)", datos)
     juez = re.search(r"<b>JUEZ: </b>.*?<i>([^<]+)</i>", cargos, re.S)
-    if not (numero and ciudad and juez):
+    if not (ciudad and juez):
         return None
     ciudad = normalizar(ciudad.group(1))
     ciudad = CIUDADES_CHACO.get(ciudad, ciudad)
     nombre = " ".join(html_lib.unescape(juez.group(1)).split(" - ", 1)[-1].split())
-    return (f"chaco | {ciudad} | juzgado {ciudad} - {numero.group(1)}",
+    # Sin número en el título es el único juzgado civil de su localidad: el 1.
+    return (f"chaco | {ciudad} | juzgado {ciudad} - {numero.group(1) if numero else 1}",
             {"magistrado": nombre, "en_licencia": False})
 
 
@@ -78,12 +79,16 @@ def main():
 
     chaco = {}
     enlaces = re.findall(r'id="linkid_(\d+)">(JUZGADO CIVIL[^<]*?COMERCIAL[^<]*)<', bajar(CH_URL))
+    repetidas = set()
     for iddep, titulo in enlaces:
         form = urlencode({"id_depen": iddep}).encode()
         fila = fila_chaco(titulo, bajar(CH_DATOS.format(""), form),
                           bajar(CH_DATOS.format("_estructuras"), form))
         if fila:
+            if fila[0] in chaco:  # dos juzgados con la misma clave: no se sabe cuál es
+                repetidas.add(fila[0])
             chaco[fila[0]] = fila[1]
+    chaco = {k: v for k, v in chaco.items() if k not in repetidas}
     guardar("chaco", "Dependencias del Poder Judicial del Chaco", CH_URL, chaco, minimo=15)
 
 

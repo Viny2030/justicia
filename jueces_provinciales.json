@@ -8,17 +8,17 @@
   "santa fe": {
    "fuente": "Guía Judicial del Poder Judicial de Santa Fe",
    "url": "https://www.justiciasantafe.gov.ar/reportes/reports/guia_judicial/?slug=circunscripcion-no2",
-   "consultado": "2026-12-23"
+   "consultado": "2026-12-24"
   },
   "chaco": {
    "fuente": "Dependencias del Poder Judicial del Chaco",
    "url": "https://www.justiciachaco.gov.ar/index.php?action=stj_dependencias",
-   "consultado": "2026-12-23"
+   "consultado": "2026-12-24"
   },
   "entre rios": {
    "fuente": "Guía Judicial del Poder Judicial de Entre Ríos",
    "url": "https://www.jusentrerios.gov.ar/guia-judicial/",
-   "consultado": "2026-12-23"
+   "consultado": "2026-12-24"
   },
   "cordoba": {
    "fuente": "Nómina de magistrados del Poder Judicial de Córdoba (datos al 16/06/2026)",
@@ -778,6 +778,14 @@
    "magistrado": "BERNAD CLAUDIO FEDERICO",
    "en_licencia": false
   },
+  "chaco | gral. san martin | juzgado gral. san martin - 1": {
+   "magistrado": "LEDESMA ADRIANA CAROLINA",
+   "en_licencia": false
+  },
+  "chaco | juan jose castelli | juzgado juan jose castelli - 1": {
+   "magistrado": "GAYNECOTCHE SELVA SANDRA ELIZABETH",
+   "en_licencia": false
+  },
   "chaco | pcia. roque saenz pena | juzgado pcia. roque saenz pena - 1": {
    "magistrado": "FILIPCHUK MONICA MARISEL",
    "en_licencia": false
@@ -1062,6 +1070,14 @@
    "magistrado": "Santiago BUITRAGO",
    "en_licencia": false
   },
+  "entre rios | chajari | juzgado 1": {
+   "magistrado": "José Manuel Lena",
+   "en_licencia": false
+  },
+  "entre rios | chajari | juzgado 2": {
+   "magistrado": "Mariano Luis Velasco",
+   "en_licencia": false
+  },
   "entre rios | colon | juzgado 1": {
    "magistrado": "María José Diz",
    "en_licencia": false
@@ -1134,6 +1150,14 @@
    "magistrado": "Silvia Alicia Vega",
    "en_licencia": false
   },
+  "entre rios | nogoya | juzgado 1": {
+   "magistrado": "María Elena Zamboni",
+   "en_licencia": false
+  },
+  "entre rios | nogoya | juzgado 2": {
+   "magistrado": "María Gabriela Tepsich",
+   "en_licencia": false
+  },
   "entre rios | parana | juzgado 1": {
    "magistrado": "Juan Carlos Coglionesse",
    "en_licencia": false
@@ -1188,6 +1212,14 @@
   },
   "entre rios | uruguay | juzgado 3": {
    "magistrado": "Máximo Agustín Mir",
+   "en_licencia": false
+  },
+  "entre rios | victoria | juzgado 1": {
+   "magistrado": "Luis Francisco Marquez Chada",
+   "en_licencia": false
+  },
+  "entre rios | victoria | juzgado 2": {
+   "magistrado": "Patricia Gabriela Sanabria",
    "en_licencia": false
   },
   "entre rios | villaguay | juzgado 1": {
@@ -1346,6 +1378,10 @@
    "magistrado": "RAMIRO AVILÉ CRESPO",
    "en_licencia": false
   },
+  "santa fe | rosario | extracontractual | juzgado 10": {
+   "magistrado": "CLAUDIA ALEJANDRA RAGONESE",
+   "en_licencia": false
+  },
   "santa fe | rosario | extracontractual | juzgado 2": {
    "magistrado": "SUSANA TERESITA IGARZABAL",
    "en_licencia": false
@@ -1354,8 +1390,40 @@
    "magistrado": "LUCIANA PAULA MARTINEZ",
    "en_licencia": false
   },
+  "santa fe | rosario | extracontractual | juzgado 5": {
+   "magistrado": "EDGARDO MARIO BONOMELLI",
+   "en_licencia": false
+  },
+  "santa fe | rosario | extracontractual | juzgado 6": {
+   "magistrado": "JORGELINA ENTROCASI",
+   "en_licencia": false
+  },
+  "santa fe | rosario | extracontractual | juzgado 7": {
+   "magistrado": "ANALIA NIEVES MAZZA",
+   "en_licencia": false
+  },
+  "santa fe | rosario | extracontractual | juzgado 8": {
+   "magistrado": "IGNACIO VICENTE AGUIRRE",
+   "en_licencia": false
+  },
+  "santa fe | rosario | extracontractual | juzgado 9": {
+   "magistrado": "HORACIO LINCOLN ALLENDE RUBINO",
+   "en_licencia": false
+  },
   "santa fe | santa fe | distrito | juzgado 10": {
    "magistrado": "MARÍA ROMINA KILGELMANN",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 11": {
+   "magistrado": "ANA ROSA ÁLVAREZ",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 12": {
+   "magistrado": "JAVIER FERNANDO DEUD",
+   "en_licencia": false
+  },
+  "santa fe | santa fe | distrito | juzgado 13": {
+   "magistrado": "Guillermo Adrián Vales",
    "en_licencia": false
   },
   "santa fe | santa fe | distrito | juzgado 2": {
