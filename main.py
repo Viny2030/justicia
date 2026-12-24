@@ -436,6 +436,7 @@ def manual():
       <a href="#grafos">Red de vacantes</a>
       <a href="#funcionamiento">Cómo funciona</a>
       <a href="#relaciones">Relación con otros sitios</a>
+      <a href="#titulares">Titulares</a>
       <a href="#limitaciones">Limitaciones</a>
     </div>
 
@@ -545,7 +546,7 @@ def manual():
             <li><strong>CR &gt; 100%:</strong> Se reduce el stock de pendientes (situación ideal).</li>
             <li><strong>CR &lt; 100%:</strong> Se acumula mora — cada punto por debajo es aumento de la deuda judicial.</li>
           </ul>
-          <div class="bench">📌 Benchmark CEPEJ: ≥ 100% · Promedio Argentina: 16.5% · WJP Factor 7 (Justicia Civil): 0.42/1.00</div>
+          <div class="bench">📌 Benchmark CEPEJ: ≥ 100% · Promedio de los juzgados relevados (al 24/12/2026): 26.1% · WJP Factor 7 (Justicia Civil): 0.42/1.00</div>
         </div>
 
         <!-- Disposition Time -->
@@ -554,10 +555,10 @@ def manual():
           <p>Tiempo promedio en días que tarda un juzgado en resolver una causa desde su ingreso. Calculado sobre causas civiles con fecha de ingreso y resolución en los datos de oralidad.</p>
           <div class="formula">DT = Promedio de (fecha_resolución − fecha_ingreso) en días</div>
           <ul>
-            <li>Incluye tanto causas resueltas como causas activas (estimando desde hoy).</li>
+            <li>Incluye tanto causas resueltas como causas activas (medidas hasta la última fecha que registran los datos, diciembre de 2020).</li>
             <li>Se reportan percentiles <code>P50</code> (mediana), <code>P75</code> y <code>P90</code> para entender la distribución.</li>
           </ul>
-          <div class="bench">📌 Benchmark CEPEJ: ≤ 230 días · Promedio Argentina: 2.314 días (~6.3 años) · 100% de juzgados con datos está por encima del benchmark</div>
+          <div class="bench">📌 Benchmark CEPEJ: ≤ 230 días · Promedio de los juzgados relevados: 811 días (~2,2 años) · 100% de juzgados con datos está por encima del benchmark</div>
         </div>
 
         <!-- % Mora -->
@@ -616,6 +617,7 @@ def manual():
         <div class="bloque">
           <ul>
             <li><strong>datos.jus.gob.ar</strong> — Magistrados, oralidad civil (60.829 causas), vacantes</li>
+            <li><strong>Guías judiciales provinciales</strong> — Titulares de los juzgados provinciales</li>
             <li><strong>estadisticas.pjn.gov.ar</strong> — CSVs de sentencias, trámite y recursos por jurisdicción</li>
             <li><strong>csjn.gov.ar</strong> — Fallos CSJN, composición, acordadas</li>
             <li><strong>mpf.gov.ar / mpd.gov.ar</strong> — Fiscales y defensores</li>
@@ -665,13 +667,28 @@ def manual():
   <p style="font-size:.85em">Detalle de todas las conexiones y de cómo se verifican las cifras entre sitios: <a href="https://mapa.ecosistematransparencia.com.ar/manual#conexiones" target="_blank" rel="noopener">mapa.ecosistematransparencia.com.ar/manual#conexiones</a></p>
 </div>
 
+      <!-- Titulares -->
+      <div class="seccion" id="titulares">
+        <div class="sec-titulo">Titular de cada juzgado</div>
+        <div class="bloque">
+          <ul>
+            <li><strong>Juzgados federales:</strong> el nombre sale del padrón de magistrados de datos.jus.gob.ar.</li>
+            <li><strong>Juzgados provinciales:</strong> sale de las guías oficiales de los poderes judiciales de Buenos Aires, Santa Fe, Córdoba, Entre Ríos, Chaco, Tucumán, San Juan, Santiago del Estero y Tierra del Fuego. Se cargan a mano, no con la actualización diaria.</li>
+            <li>Es el <strong>titular actual</strong> a la fecha de la consulta, no necesariamente quien estaba a cargo en el período de las estadísticas.</li>
+            <li><strong>Sin dato *:</strong> no se pudo identificar al titular. El motivo aparece al pasar el cursor, al abrir el juzgado y en el CSV. No significa que el cargo esté vacante.</li>
+            <li>Al 24/12/2026 hay titular en 265 de los 309 juzgados.</li>
+          </ul>
+        </div>
+      </div>
+
       <!-- Limitaciones -->
       <div class="seccion" id="limitaciones">
         <div class="sec-titulo">Limitaciones y Advertencias</div>
         <div class="bloque">
           <ul>
             <li>Los datos de oralidad cubren <strong>causas civiles individuales</strong> de juzgados que adhirieron al programa de oralidad — no representan la totalidad del sistema.</li>
-            <li>El <strong>clearance rate</strong> promedio de 16.5% es bajo en parte porque muchos juzgados tienen causas históricas no resueltas que pesan en el denominador.</li>
+            <li>Los datos de oralidad llegan hasta <strong>diciembre de 2020</strong>. Las encuestas de satisfacción que publica el mismo dataset no se cuentan como causas.</li>
+            <li>El <strong>clearance rate</strong> promedio de 26.1% es bajo en parte porque muchos juzgados tienen causas históricas no resueltas que pesan en el denominador.</li>
             <li>Los <strong>indicadores internacionales</strong> (WJP, CEPEJ) fueron diseñados para sistemas judiciales completos — su aplicación a juzgados individuales es una adaptación metodológica del autor.</li>
             <li>El sistema no tiene acceso a <strong>expedientes individuales</strong> ni a datos de gestión interna de cada juzgado.</li>
           </ul>
@@ -720,6 +737,7 @@ def manual_en():
       <a href="#grafos">Vacancies network</a>
       <a href="#funcionamiento">How it works</a>
       <a href="#relaciones">Other sites</a>
+      <a href="#titulares">Judges in charge</a>
       <a href="#limitaciones">Limitations</a>
     </div>
 
@@ -829,7 +847,7 @@ def manual_en():
             <li><strong>CR &gt; 100%:</strong> The stock of pending cases goes down (ideal situation).</li>
             <li><strong>CR &lt; 100%:</strong> Backlog builds up — every point below is an increase in judicial debt.</li>
           </ul>
-          <div class="bench">📌 CEPEJ benchmark: ≥ 100% · Argentina average: 16.5% · WJP Factor 7 (Civil Justice): 0.42/1.00</div>
+          <div class="bench">📌 CEPEJ benchmark: ≥ 100% · Average of the courts surveyed (as of 24/12/2026): 26.1% · WJP Factor 7 (Civil Justice): 0.42/1.00</div>
         </div>
 
         <!-- Disposition Time -->
@@ -841,7 +859,7 @@ def manual_en():
             <li>Includes both resolved and active cases (active ones estimated up to today).</li>
             <li>Percentiles <code>P50</code> (median), <code>P75</code> and <code>P90</code> are reported to show the distribution.</li>
           </ul>
-          <div class="bench">📌 CEPEJ benchmark: ≤ 230 days · Argentina average: 2,314 days (~6.3 years) · 100% of courts with data are above the benchmark</div>
+          <div class="bench">📌 CEPEJ benchmark: ≤ 230 days · Average of the courts surveyed: 811 days (~2.2 years) · 100% of courts with data are above the benchmark</div>
         </div>
 
         <!-- % Backlog -->
@@ -900,6 +918,7 @@ def manual_en():
         <div class="bloque">
           <ul>
             <li><strong>datos.jus.gob.ar</strong> — Judges, civil orality program (60,829 cases), vacancies</li>
+            <li><strong>Provincial judicial directories</strong> — Judges of the provincial courts</li>
             <li><strong>estadisticas.pjn.gov.ar</strong> — CSVs of rulings, proceedings and appeals by jurisdiction</li>
             <li><strong>csjn.gov.ar</strong> — Supreme Court rulings, composition, decisions (acordadas)</li>
             <li><strong>mpf.gov.ar / mpd.gov.ar</strong> — Prosecutors and public defenders</li>
@@ -949,13 +968,28 @@ def manual_en():
   <p style="font-size:.85em">Every connection in detail, and how figures are cross-checked between sites: <a href="https://mapa.ecosistematransparencia.com.ar/en/manual#conexiones" target="_blank" rel="noopener">mapa.ecosistematransparencia.com.ar/en/manual#conexiones</a></p>
 </div>
 
+      <!-- Judges in charge -->
+      <div class="seccion" id="titulares">
+        <div class="sec-titulo">Judge in charge of each court</div>
+        <div class="bloque">
+          <ul>
+            <li><strong>Federal courts:</strong> the name comes from the judges roster on datos.jus.gob.ar.</li>
+            <li><strong>Provincial courts:</strong> it comes from the official directories of the judiciaries of Buenos Aires, Santa Fe, Córdoba, Entre Ríos, Chaco, Tucumán, San Juan, Santiago del Estero and Tierra del Fuego. They are loaded by hand, not by the daily update.</li>
+            <li>It is the <strong>current judge</strong> on the date consulted, not necessarily the one in charge during the period of the statistics.</li>
+            <li><strong>Sin dato * (no data):</strong> the judge could not be identified. The reason (in Spanish) appears on hover, on opening the court and in the CSV. It does not mean the post is vacant.</li>
+            <li>As of 24/12/2026, 265 of the 309 courts have a judge named.</li>
+          </ul>
+        </div>
+      </div>
+
       <!-- Limitations -->
       <div class="seccion" id="limitaciones">
         <div class="sec-titulo">Limitations and Warnings</div>
         <div class="bloque">
           <ul>
             <li>The orality data covers <strong>individual civil cases</strong> from courts that joined the orality program — it does not represent the whole system.</li>
-            <li>The average <strong>clearance rate</strong> of 16.5% is low partly because many courts carry unresolved historical cases that weigh on the denominator.</li>
+            <li>The orality data runs up to <strong>December 2020</strong>. The satisfaction surveys published in the same dataset are not counted as cases.</li>
+            <li>The average <strong>clearance rate</strong> of 26.1% is low partly because many courts carry unresolved historical cases that weigh on the denominator.</li>
             <li>The <strong>international indicators</strong> (WJP, CEPEJ) were designed for whole judicial systems — applying them to individual courts is a methodological adaptation by the author.</li>
             <li>The system has no access to <strong>individual case files</strong> or to each court's internal management data.</li>
           </ul>
