@@ -433,6 +433,7 @@ def manual():
       <a href="#vacancia">↳ Vacancia</a>
       <div class="sep"></div>
       <a href="#fuentes">Fuentes de datos</a>
+      <a href="#ubicacion">Ubicación de juzgados</a>
       <a href="#grafos">Red de vacantes</a>
       <a href="#funcionamiento">Cómo funciona</a>
       <a href="#relaciones">Relación con otros sitios</a>
@@ -632,6 +633,12 @@ def manual():
         </div>
       </div>
 
+<div id="ubicacion" class="seccion bloque">
+  <h2>🗺️ Ubicación de los juzgados</h2>
+  <p>La pestaña <a href="/operativo/nacional">Juzgados del país</a> muestra un mapa por ciudad y permite filtrar por provincia y departamento. El tamaño de cada punto indica cuántos juzgados hay y el color, las causas pendientes por juzgado.</p>
+  <p>El departamento y las coordenadas salen de la API <a href="https://datosgobar.github.io/georef-ar-api/" target="_blank" rel="noopener">Georef</a> (datos.gob.ar) y se guardan en <code>georef_localidades.json</code>: el sitio no la consulta al cargar. Un punto marca la ciudad, no el edificio del juzgado. Cuando el nombre del juzgado no trae ciudad (San Juan) no se la supone, y esos juzgados no aparecen en el mapa.</p>
+</div>
+
 <div id="grafos" class="seccion bloque">
   <h2>🕸️ Grafo de información: red de vacantes</h2>
   <p>Es el grafo de los datos del sitio (página <a href="/red">Red de vacantes</a>). Cada <strong>círculo</strong> es una de las 30 cámaras, con sus juzgados y tribunales: su tamaño depende de la cantidad de cargos y su color de la vacancia (verde, menor al 25 %; ámbar, de 25 % a 50 %; rojo, mayor al 50 %). Cada <strong>cuadrado</strong> es el ámbito en el que figura el concurso de esas vacantes. Una <strong>línea</strong> une una cámara con un ámbito cuando tiene vacantes allí, y es más gruesa cuantas más tiene.</p>
@@ -663,7 +670,7 @@ def manual():
   <h3>Conexiones</h3>
   <ul><li><strong>← lo usa Monitor IRI</strong>: Toma magistrados y vacantes para el riesgo financiero, operativo y de datos.</li><li><strong>← lo usa Mapa</strong>: Enlace y estado en vivo del sitio.</li></ul>
   <h3>Fuentes oficiales</h3>
-  <ul><li>datos.jus.gob.ar</li><li>CSJN</li><li>Estadísticas PJN</li></ul>
+  <ul><li>datos.jus.gob.ar</li><li>CSJN</li><li>Estadísticas PJN</li><li>Georef (datos.gob.ar): ubicación de los juzgados</li></ul>
   <p style="font-size:.85em">Detalle de todas las conexiones y de cómo se verifican las cifras entre sitios: <a href="https://mapa.ecosistematransparencia.com.ar/manual#conexiones" target="_blank" rel="noopener">mapa.ecosistematransparencia.com.ar/manual#conexiones</a></p>
 </div>
 
@@ -933,6 +940,12 @@ def manual_en():
         </div>
       </div>
 
+<div id="ubicacion-en" class="seccion bloque">
+  <h2>🗺️ Court locations</h2>
+  <p>The <a href="/operativo/nacional">Courts</a> tab shows a map by city and filters by province and department. The size of each dot is the number of courts and its colour the pending cases per court.</p>
+  <p>Department and coordinates come from the <a href="https://datosgobar.github.io/georef-ar-api/" target="_blank" rel="noopener">Georef</a> API (datos.gob.ar) and are stored in <code>georef_localidades.json</code>: the site does not call it when loading. A dot marks the city, not the court building. When a court's name has no city (San Juan) none is assumed, and those courts are not on the map.</p>
+</div>
+
 <div id="grafos" class="seccion bloque">
   <h2>🕸️ Information graph: vacancies network</h2>
   <p>This is the graph of the data on this site (the <a href="/red?lang=en">Vacancies network</a> page). Each <strong>circle</strong> is one of the 30 courts of appeals with its lower courts and tribunals: its size depends on the number of posts and its colour on the vacancy rate (green, below 25%; amber, 25% to 50%; red, above 50%). Each <strong>square</strong> is the body listed for the selection process of those vacancies. A <strong>line</strong> joins a court of appeals to a body when it has vacancies there, and it is thicker the more it has.</p>
@@ -964,7 +977,7 @@ def manual_en():
   <h3>Connections</h3>
   <ul><li><strong>← used by Monitor IRI</strong>: Pulls judges and vacancies for financial, operational and data risk.</li><li><strong>← used by Mapa</strong>: Link and live status of the site.</li></ul>
   <h3>Official sources</h3>
-  <ul><li>datos.jus.gob.ar</li><li>Supreme Court (CSJN)</li><li>PJN statistics</li></ul>
+  <ul><li>datos.jus.gob.ar</li><li>Supreme Court (CSJN)</li><li>PJN statistics</li><li>Georef (datos.gob.ar): court locations</li></ul>
   <p style="font-size:.85em">Every connection in detail, and how figures are cross-checked between sites: <a href="https://mapa.ecosistematransparencia.com.ar/en/manual#conexiones" target="_blank" rel="noopener">mapa.ecosistematransparencia.com.ar/en/manual#conexiones</a></p>
 </div>
 
