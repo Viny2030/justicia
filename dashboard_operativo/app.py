@@ -11,6 +11,7 @@ router = APIRouter()
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.append(ROOT)
 
+import georef
 from shared import BASE_CSS, DISCLAIMER, FOOTER, PLOTLY_JS, PLOTLY_BASE, IA_JS, nav_html
 
 # ── Helpers ───────────────────────────────────────────────────────────────────
@@ -727,7 +728,8 @@ def _cargar_nacional() -> list:
 def api_nacional(fuero: str = Query(""), semaforo: str = Query("")):
     """JSON: todos los juzgados PJN con métricas completas."""
     try:
-        rows = _cargar_nacional()
+        tabla_geo = georef.cargar()
+        rows = [georef.ubicar(r, tabla_geo) for r in _cargar_nacional()]
         if fuero:
             rows = [r for r in rows if fuero.lower() in (r.get("fuero", "") or "").lower()]
         if semaforo:
@@ -837,6 +839,16 @@ def pagina_nacional():
       <option value="⚪">⚪ Muestra insuficiente</option>
     </select>
   </label>
+  <label>Provincia:
+    <select id="fil-prov" onchange="cambiarProvincia()">
+      <option value="">Todas</option>
+    </select>
+  </label>
+  <label>Departamento:
+    <select id="fil-depto" onchange="filtrarTabla();dibujarMapa()">
+      <option value="">Todos</option>
+    </select>
+  </label>
   <label>Buscar: <input id="fil-buscar" type="text" placeholder="juzgado, magistrado…"
          oninput="filtrarTabla()" style="width:240px"></label>
   <label>Ordenar:
@@ -854,6 +866,13 @@ def pagina_nacional():
            border-radius:6px;font-size:.83rem;cursor:pointer;white-space:nowrap">
     ⬇ Exportar CSV
   </button>
+</div>
+
+<div class="chart-full" style="margin:16px 0">
+  <h2 style="color:var(--muted);margin:0 0 8px">🗺️ Juzgados por ciudad</h2>
+  <p style="color:#94a3b8;font-size:.78rem;margin:0 0 6px">El tamaño indica cuántos juzgados hay; el color, las causas
+    pendientes por juzgado. Ubicación según Georef (datos.gob.ar). Los juzgados sin ciudad identificada no aparecen.</p>
+  <div id="graf-mapa" style="height:520px"></div>
 </div>
 
 <!-- Gráficos ─────────────────────────────────── -->
@@ -1132,6 +1151,8 @@ async function cargarNacional() {
   }
 
   _tablaData = d.tabla || [];
+  llenarUbicaciones();
+  dibujarMapa();
   filtrarTabla();
 }
 
@@ -1150,6 +1171,7 @@ function _filtrarRows() {
   let rows = q
     ? _tablaData.filter(r=>(r.juzgado||'').toLowerCase().includes(q)||(r.magistrado||'').toLowerCase().includes(q)||(r.fuero||'').toLowerCase().includes(q))
     : [..._tablaData];
+  rows = rows.filter(_enZona);
   return _sortRows(rows, orden);
 }
 
@@ -1186,16 +1208,59 @@ function cambiarPagina(page) {
   document.getElementById('nac-tabla').scrollIntoView({behavior:'smooth', block:'start'});
 }
 
+function _opciones(id, valores, todas) {
+  const sel = document.getElementById(id), actual = sel.value;
+  sel.replaceChildren(new Option(todas, ''), ...valores.map(v => new Option(v, v)));
+  sel.value = valores.includes(actual) ? actual : '';
+}
+function _unicos(filas, campo) {
+  return [...new Set(filas.map(r => r[campo]).filter(Boolean))].sort((a,b) => a.localeCompare(b,'es'));
+}
+function llenarUbicaciones() {
+  _opciones('fil-prov', _unicos(_tablaData, 'provincia'), 'Todas');
+  const prov = document.getElementById('fil-prov').value;
+  _opciones('fil-depto', _unicos(_tablaData.filter(r => !prov || r.provincia === prov), 'departamento'), 'Todos');
+}
+function cambiarProvincia() { llenarUbicaciones(); filtrarTabla(); dibujarMapa(); }
+function _enZona(r) {
+  const prov = document.getElementById('fil-prov').value, depto = document.getElementById('fil-depto').value;
+  return (!prov || r.provincia === prov) && (!depto || r.departamento === depto);
+}
+function dibujarMapa() {
+  const ciudades = {};
+  for (const r of _tablaData.filter(_enZona)) {
+    if (r.lat == null) continue;
+    const c = ciudades[r.provincia+'|'+r.localidad] ||= {r, n:0, pend:0};
+    c.n++; c.pend += r.pendientes_cierre || 0;
+  }
+  const v = Object.values(ciudades);
+  Plotly.newPlot('graf-mapa', [{
+    type:'scattergeo', mode:'markers',
+    lat: v.map(c=>c.r.lat), lon: v.map(c=>c.r.lon),
+    text: v.map(c=>`<b>${c.r.localidad}</b> (${c.r.provincia})<br>Departamento ${c.r.departamento}<br>Juzgados: ${c.n}<br>Pendientes por juzgado: ${fmt(Math.round(c.pend/c.n))}`),
+    hoverinfo:'text',
+    marker:{size: v.map(c=>8+4*Math.sqrt(c.n)), color: v.map(c=>Math.round(c.pend/c.n)),
+            colorscale:'YlOrRd', reversescale:true, showscale:true, line:{color:'#0d1b36',width:1},
+            colorbar:{title:{text:'Pendientes<br>por juzgado'}, thickness:12}}
+  }], {
+    paper_bgcolor:'#1a2744', font:{color:'#e2e8f0',size:11}, margin:{l:0,r:0,t:0,b:0},
+    geo:{scope:'south america', resolution:50, bgcolor:'#1a2744', showland:true, landcolor:'#24365c',
+         showcountries:true, countrycolor:'#4a6a9a', showsubunits:true,
+         showocean:true, oceancolor:'#0d1b36',
+         lonaxis:{range:[-76,-52]}, lataxis:{range:[-56,-21]}}
+  }, cfg);
+}
+
 function exportarCSV() {
   const rows = _filtrarRows();
   const cols = ['juzgado','fuero','magistrado','motivo_sin_titular','antiguedad_anos','ira_semaforo','ira_score',
                 'pendientes_cierre','dictadas_def','disposition_time','clearance_rate',
                 'pct_mora','mora_2anios','vs_cepej_cr','vs_cepej_dt',
-                'vacante','en_licencia','jurisdiccion','anio'];
+                'vacante','en_licencia','jurisdiccion','anio','provincia','localidad','departamento','lat','lon'];
   const headers = ['Juzgado','Fuero','Magistrado','Motivo sin titular','Antigüedad (años)','IRA Semáforo','IRA Score',
                    'Pendientes cierre','Sent./año','Disp.Time (días)','Clearance Rate (%)',
                    '% Mora','Causas mora +2años','vs CEPEJ CR','vs CEPEJ DT',
-                   'Vacante','En Licencia','Jurisdicción','Año'];
+                   'Vacante','En Licencia','Jurisdicción','Año','Provincia','Localidad','Departamento','Latitud','Longitud'];
   const esc = v => {
     if(v==null) return '';
     const s = String(v);
@@ -1245,7 +1310,7 @@ function filtrarTabla(resetPage=true) {
         onclick='abrirDetalle(${JSON.stringify(r).replace(/'/g,"&#39;")})'>
       <td style="padding:6px 10px;font-size:1.1rem;text-align:center">${r.ira_semaforo||'⬜'} <span style="font-size:.72rem;color:#64748b">${r.muestra_insuficiente?'—':(r.ira_score||0)}</span></td>
       <td style="padding:6px 10px;color:#e2e8f0;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
-          title="${r.juzgado||''}">${r.juzgado||'—'}</td>
+          title="${r.juzgado||''}${r.departamento?' · Departamento '+r.departamento:''}">${r.juzgado||'—'}</td>
       <td style="padding:6px 10px;color:#64748b;font-size:.75rem">${r.fuero||'—'}</td>
       <td style="padding:6px 10px;color:#93c5fd;font-size:.78rem">${r.magistrado||'<span style="color:#94a3b8;cursor:help" title="'+(r.motivo_sin_titular||'')+'">Sin dato *</span>'}${r.antiguedad_anos?'<br><span style="color:#64748b;font-size:.72rem">'+r.antiguedad_anos+' años</span>':''}</td>
       <td style="padding:6px 10px;text-align:right;color:#e2e8f0">${fmt(r.pendientes_cierre)}</td>

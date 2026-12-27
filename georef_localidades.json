@@ -1,0 +1,361 @@
+{
+ "consultado": "2026-12-27",
+ "fuente": "Georef Argentina (datos.gob.ar)",
+ "localidades": {
+  "buenos aires|avellaneda": {
+   "departamento": "Avellaneda",
+   "lat": -34.6638,
+   "lon": -58.3627
+  },
+  "buenos aires|azul": {
+   "departamento": "Azul",
+   "lat": -36.7774,
+   "lon": -59.8634
+  },
+  "buenos aires|bahia blanca": {
+   "departamento": "Bahía Blanca",
+   "lat": -38.7228,
+   "lon": -62.2727
+  },
+  "buenos aires|campana": {
+   "departamento": "Campana",
+   "lat": -34.1384,
+   "lon": -58.883
+  },
+  "buenos aires|dolores": {
+   "departamento": "Dolores",
+   "lat": -36.3154,
+   "lon": -57.6755
+  },
+  "buenos aires|junin": {
+   "departamento": "Junín",
+   "lat": -34.5939,
+   "lon": -60.9464
+  },
+  "buenos aires|la plata": {
+   "departamento": "La Plata",
+   "lat": -34.9155,
+   "lon": -57.948
+  },
+  "buenos aires|lanus": {
+   "departamento": "Lanús",
+   "lat": -34.7076,
+   "lon": -58.3911
+  },
+  "buenos aires|lomas de zamora": {
+   "departamento": "Lomas de Zamora",
+   "lat": -34.7596,
+   "lon": -58.3995
+  },
+  "buenos aires|mar del plata": {
+   "departamento": "General Pueyrredón",
+   "lat": -38.0064,
+   "lon": -57.5438
+  },
+  "buenos aires|mercedes": {
+   "departamento": "Mercedes",
+   "lat": -34.6507,
+   "lon": -59.4314
+  },
+  "buenos aires|moreno-general rodriguez": {
+   "departamento": "Moreno",
+   "lat": -34.6469,
+   "lon": -58.7889
+  },
+  "buenos aires|moron": {
+   "departamento": "Morón",
+   "lat": -34.6475,
+   "lon": -58.6219
+  },
+  "buenos aires|necochea": {
+   "departamento": "Necochea",
+   "lat": -38.5712,
+   "lon": -58.7262
+  },
+  "buenos aires|olavarria": {
+   "departamento": "Olavarría",
+   "lat": -36.8938,
+   "lon": -60.3232
+  },
+  "buenos aires|pergamino": {
+   "departamento": "Pergamino",
+   "lat": -33.8911,
+   "lon": -60.5746
+  },
+  "buenos aires|quilmes": {
+   "departamento": "Quilmes",
+   "lat": -34.7201,
+   "lon": -58.2543
+  },
+  "buenos aires|san isidro": {
+   "departamento": "San Isidro",
+   "lat": -34.4699,
+   "lon": -58.5113
+  },
+  "buenos aires|san justo": {
+   "departamento": "La Matanza",
+   "lat": -34.6811,
+   "lon": -58.5637
+  },
+  "buenos aires|san martin": {
+   "departamento": "General San Martín",
+   "lat": -34.5779,
+   "lon": -58.5387
+  },
+  "buenos aires|san nicolas": {
+   "departamento": "San Nicolás",
+   "lat": -33.483,
+   "lon": -60.2931
+  },
+  "buenos aires|tandil": {
+   "departamento": "Tandil",
+   "lat": -37.3287,
+   "lon": -59.1369
+  },
+  "buenos aires|trenque lauquen": {
+   "departamento": "Trenque Lauquen",
+   "lat": -35.9733,
+   "lon": -62.7327
+  },
+  "buenos aires|tres arroyos": {
+   "departamento": "Tres Arroyos",
+   "lat": -38.3772,
+   "lon": -60.2752
+  },
+  "chaco|charata": {
+   "departamento": "Chacabuco",
+   "lat": -27.2179,
+   "lon": -61.1873
+  },
+  "chaco|gral. san martin": {
+   "departamento": "Libertador General San Martín",
+   "lat": -26.5363,
+   "lon": -59.3413
+  },
+  "chaco|juan jose castelli": {
+   "departamento": "General Güemes",
+   "lat": -25.9466,
+   "lon": -60.6201
+  },
+  "chaco|pcia. roque saenz pena": {
+   "departamento": "Comandante Fernández",
+   "lat": -26.791,
+   "lon": -60.4412
+  },
+  "chaco|resistencia": {
+   "departamento": "San Fernando",
+   "lat": -27.4511,
+   "lon": -58.9865
+  },
+  "chaco|villa angela": {
+   "departamento": "Mayor Luis J. Fontana",
+   "lat": -27.5769,
+   "lon": -60.7111
+  },
+  "chubut|comodoro rivadavia": {
+   "departamento": "Escalante",
+   "lat": -45.8626,
+   "lon": -67.494
+  },
+  "chubut|esquel": {
+   "departamento": "Futaleufú",
+   "lat": -42.9173,
+   "lon": -71.3216
+  },
+  "chubut|lago puelo": {
+   "departamento": "Cushamen",
+   "lat": -42.0601,
+   "lon": -71.5971
+  },
+  "chubut|puerto madryn": {
+   "departamento": "Biedma",
+   "lat": -42.7673,
+   "lon": -65.0367
+  },
+  "chubut|rawson": {
+   "departamento": "Rawson",
+   "lat": -43.3052,
+   "lon": -65.1037
+  },
+  "chubut|trelew": {
+   "departamento": "Rawson",
+   "lat": -43.2532,
+   "lon": -65.3094
+  },
+  "cordoba|cordoba": {
+   "departamento": "Capital",
+   "lat": -31.415,
+   "lon": -64.1791
+  },
+  "cordoba|rio cuarto": {
+   "departamento": "Río Cuarto",
+   "lat": -33.1238,
+   "lon": -64.349
+  },
+  "entre rios|chajari": {
+   "departamento": "Federación",
+   "lat": -30.7547,
+   "lon": -57.9818
+  },
+  "entre rios|colon": {
+   "departamento": "Colón",
+   "lat": -32.2251,
+   "lon": -58.1423
+  },
+  "entre rios|concordia": {
+   "departamento": "Concordia",
+   "lat": -31.3975,
+   "lon": -58.0172
+  },
+  "entre rios|diamante": {
+   "departamento": "Diamante",
+   "lat": -32.0671,
+   "lon": -60.6426
+  },
+  "entre rios|federacion": {
+   "departamento": "Federación",
+   "lat": -30.9903,
+   "lon": -57.9178
+  },
+  "entre rios|federal": {
+   "departamento": "Federal",
+   "lat": -30.9562,
+   "lon": -58.7796
+  },
+  "entre rios|feliciano": {
+   "departamento": "Feliciano",
+   "lat": -30.4139,
+   "lon": -58.7289
+  },
+  "entre rios|gualeguay": {
+   "departamento": "Gualeguay",
+   "lat": -33.1504,
+   "lon": -59.3106
+  },
+  "entre rios|gualeguaychu": {
+   "departamento": "Gualeguaychú",
+   "lat": -33.0078,
+   "lon": -58.5108
+  },
+  "entre rios|islas del ibicuy": {
+   "departamento": "Islas del Ibicuy",
+   "lat": -33.625,
+   "lon": -58.9339
+  },
+  "entre rios|la paz": {
+   "departamento": "La Paz",
+   "lat": -30.7405,
+   "lon": -59.6443
+  },
+  "entre rios|nogoya": {
+   "departamento": "Nogoyá",
+   "lat": -32.399,
+   "lon": -59.7877
+  },
+  "entre rios|parana": {
+   "departamento": "Paraná",
+   "lat": -31.7402,
+   "lon": -60.5274
+  },
+  "entre rios|san salvador": {
+   "departamento": "San Salvador",
+   "lat": -31.625,
+   "lon": -58.505
+  },
+  "entre rios|tala": {
+   "departamento": "Tala",
+   "lat": -32.3174,
+   "lon": -59.2673
+  },
+  "entre rios|uruguay": {
+   "departamento": "Uruguay",
+   "lat": -32.4478,
+   "lon": -58.5842
+  },
+  "entre rios|victoria": {
+   "departamento": "Victoria",
+   "lat": -32.6216,
+   "lon": -60.158
+  },
+  "entre rios|villaguay": {
+   "departamento": "Villaguay",
+   "lat": -31.8676,
+   "lon": -59.0269
+  },
+  "santa cruz|caleta olivia": {
+   "departamento": "Deseado",
+   "lat": -46.4478,
+   "lon": -67.5227
+  },
+  "santa cruz|rio gallegos": {
+   "departamento": "Güer Aike",
+   "lat": -51.6235,
+   "lon": -69.2159
+  },
+  "santa fe|rosario": {
+   "departamento": "Rosario",
+   "lat": -32.9472,
+   "lon": -60.6332
+  },
+  "santa fe|santa fe": {
+   "departamento": "La Capital",
+   "lat": -31.6575,
+   "lon": -60.7105
+  },
+  "santiago del estero|anatuya": {
+   "departamento": "General Taboada",
+   "lat": -28.4602,
+   "lon": -62.8335
+  },
+  "santiago del estero|banda": {
+   "departamento": "Banda",
+   "lat": -27.4347,
+   "lon": -64.2099
+  },
+  "santiago del estero|capital": {
+   "departamento": "Capital",
+   "lat": -27.8848,
+   "lon": -64.4357
+  },
+  "santiago del estero|frias": {
+   "departamento": "Choya",
+   "lat": -28.6375,
+   "lon": -65.1287
+  },
+  "santiago del estero|monte quemado": {
+   "departamento": "Copo",
+   "lat": -25.8036,
+   "lon": -62.8301
+  },
+  "tierra del fuego|norte": {
+   "departamento": "Río Grande",
+   "lat": -53.7863,
+   "lon": -67.6963
+  },
+  "tierra del fuego|rio grande": {
+   "departamento": "Río Grande",
+   "lat": -53.7863,
+   "lon": -67.6963
+  },
+  "tierra del fuego|sur": {
+   "departamento": "Ushuaia",
+   "lat": -54.8074,
+   "lon": -68.3038
+  },
+  "tierra del fuego|ushuaia": {
+   "departamento": "Ushuaia",
+   "lat": -54.8074,
+   "lon": -68.3038
+  },
+  "tucuman|capital": {
+   "departamento": "Capital",
+   "lat": -26.8332,
+   "lon": -65.217
+  },
+  "tucuman|concepcion": {
+   "departamento": "Chicligasta",
+   "lat": -27.3459,
+   "lon": -65.5927
+  }
+ }
+}
