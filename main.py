@@ -46,7 +46,22 @@ def inicio():
 .card-stats .stat-lbl{{font-size:.6rem;color:var(--muted);text-transform:uppercase;
                        letter-spacing:.5px;margin-top:3px}}
 .disclaimer{{margin:0 24px 24px}}
-</style></head><body>
+</style><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* celular */
+@media (max-width:700px){{
+  .topnav{{flex-wrap:wrap;height:auto;padding:6px 10px}}
+  .topnav .brand{{margin-right:8px}}
+  .topnav .links{{overflow-x:auto;max-width:100%}}
+  .contenido{{padding:12px}}
+  .hero,.disclaimer,.grid{{max-width:100%;box-sizing:border-box}}
+  .grid{{padding:0 12px 24px;gap:12px}}
+  .contenido table{{display:block;overflow-x:auto}}
+  .controles select,.controles input{{max-width:100%}}
+  #frescura-ficha{{margin-left:10px;margin-right:10px}}
+}}
+</style>
+</head><body>
 {nav_html("inicio")}
 <div id="frescura-ficha" data-api="/api/frescura" style="padding:0 24px"></div><script src="/frescura.js" defer></script>
 <div class="hero">
@@ -218,7 +233,22 @@ def acerca():
 .row .val{{font-family:monospace;font-size:.86rem;background:#0a1628;
            padding:3px 10px;border-radius:4px;color:var(--text);word-break:break-all}}
 .divider{{border-top:1px solid var(--border);margin:12px 0}}
-</style></head><body>
+</style><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* celular */
+@media (max-width:700px){{
+  .topnav{{flex-wrap:wrap;height:auto;padding:6px 10px}}
+  .topnav .brand{{margin-right:8px}}
+  .topnav .links{{overflow-x:auto;max-width:100%}}
+  .contenido{{padding:12px}}
+  .hero,.disclaimer,.grid{{max-width:100%;box-sizing:border-box}}
+  .grid{{padding:0 12px 24px;gap:12px}}
+  .contenido table{{display:block;overflow-x:auto}}
+  .controles select,.controles input{{max-width:100%}}
+  #frescura-ficha{{margin-left:10px;margin-right:10px}}
+}}
+</style>
+</head><body>
 {nav_html("")}
 <div class="wrap">
 
@@ -407,7 +437,22 @@ def manual():
     return HTMLResponse(f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8">
 <title>Manual de Usuario — Monitor Judicial</title>
-<style>{BASE_CSS}{_MANUAL_CSS}</style></head><body>
+<style>{BASE_CSS}{_MANUAL_CSS}</style><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* celular */
+@media (max-width:700px){{
+  .topnav{{flex-wrap:wrap;height:auto;padding:6px 10px}}
+  .topnav .brand{{margin-right:8px}}
+  .topnav .links{{overflow-x:auto;max-width:100%}}
+  .contenido{{padding:12px}}
+  .hero,.disclaimer,.grid{{max-width:100%;box-sizing:border-box}}
+  .grid{{padding:0 12px 24px;gap:12px}}
+  .contenido table{{display:block;overflow-x:auto}}
+  .controles select,.controles input{{max-width:100%}}
+  #frescura-ficha{{margin-left:10px;margin-right:10px}}
+}}
+</style>
+</head><body>
 {nav_html("manual")}
 <div class="wrap">
   <div class="hero-manual">
@@ -715,7 +760,22 @@ def manual_en():
     return HTMLResponse(f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <title>User Manual — Judicial Monitor</title>
-<style>{BASE_CSS}{_MANUAL_CSS}</style></head><body>
+<style>{BASE_CSS}{_MANUAL_CSS}</style><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* celular */
+@media (max-width:700px){{
+  .topnav{{flex-wrap:wrap;height:auto;padding:6px 10px}}
+  .topnav .brand{{margin-right:8px}}
+  .topnav .links{{overflow-x:auto;max-width:100%}}
+  .contenido{{padding:12px}}
+  .hero,.disclaimer,.grid{{max-width:100%;box-sizing:border-box}}
+  .grid{{padding:0 12px 24px;gap:12px}}
+  .contenido table{{display:block;overflow-x:auto}}
+  .controles select,.controles input{{max-width:100%}}
+  #frescura-ficha{{margin-left:10px;margin-right:10px}}
+}}
+</style>
+</head><body>
 {nav_html("manual")}
 <div class="wrap">
   <div class="hero-manual">
