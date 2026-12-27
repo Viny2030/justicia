@@ -611,7 +611,7 @@ async function recargar(){{
   document.getElementById('badge-juz').textContent=`Juzgados: ${{fmt(kpis.n_juzgados)}}`;
   // Si la fuente no trae cámaras no hay que afirmar que son 0 (ver /operativo/camaras)
   document.getElementById('badge-cam').textContent=`Cámaras: ${{fmt(kpis.n_camaras)}}`;
-  document.getElementById('badge-cam').hidden=!kpis.n_camaras;
+  document.getElementById('badge-cam').style.display=kpis.n_camaras?'':'none';
 
   const sinDatos=!tiempos.tiene_latencia;
   const nd=sinDatos?'<span class="sub">Sin datos de latencia</span>':null;
