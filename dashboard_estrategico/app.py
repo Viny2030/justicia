@@ -936,7 +936,7 @@ async function cargar(){
   document.getElementById('ia-corte-wrap').innerHTML = botonIA('corte', 'ia-box-corte', 'btn-ia-corte');
 
   const C2={bg:'#0a1628',card:'#1a2744',gold:'#c9a227',blue:'#3b82f6',red:'#e63946',green:'#22c55e',text:'#e2e8f0',muted:'#94a3b8',grid:'#2d4a7a'};
-  const Lx=(x={})=>Object.assign({plot_bgcolor:C2.card,paper_bgcolor:C2.card,font:{color:C2.text,family:'Segoe UI',size:12},margin:{l:10,r:10,t:30,b:40},xaxis:{gridcolor:C2.grid,linecolor:C2.grid},yaxis:{gridcolor:C2.grid,linecolor:C2.grid}},x);
+  const Lx=(x={})=>Object.assign({plot_bgcolor:C2.card,paper_bgcolor:C2.card,font:{color:C2.text,family:'Segoe UI',size:12},margin:{l:10,r:10,t:30,b:40},xaxis:{gridcolor:C2.grid,linecolor:C2.grid},yaxis:{gridcolor:C2.grid,linecolor:C2.grid,automargin:true}},x);
 
   const anios = c.serie.anios.map(String);
   Plotly.newPlot('graf-serie',[
@@ -1009,7 +1009,7 @@ def pagina_consejo():
             "<script>", PLOTLY_BASE, IA_JS,
             r"""
 const C2={bg:'#0a1628',card:'#1a2744',gold:'#c9a227',blue:'#3b82f6',red:'#e63946',green:'#22c55e',text:'#e2e8f0',muted:'#94a3b8',grid:'#2d4a7a'};
-const Lx=(x={})=>Object.assign({plot_bgcolor:C2.card,paper_bgcolor:C2.card,font:{color:C2.text,family:'Segoe UI',size:12},margin:{l:10,r:10,t:30,b:40},xaxis:{gridcolor:C2.grid,linecolor:C2.grid},yaxis:{gridcolor:C2.grid,linecolor:C2.grid}},x);
+const Lx=(x={})=>Object.assign({plot_bgcolor:C2.card,paper_bgcolor:C2.card,font:{color:C2.text,family:'Segoe UI',size:12},margin:{l:10,r:10,t:30,b:40},xaxis:{gridcolor:C2.grid,linecolor:C2.grid},yaxis:{gridcolor:C2.grid,linecolor:C2.grid,automargin:true}},x);
 
 async function cargar(){
   const[k,v,d]=await Promise.all([
@@ -1037,7 +1037,7 @@ async function cargar(){
   if(v.labels&&v.labels.length)
     Plotly.newPlot('graf-vacancia',[{type:'bar',orientation:'h',
       x:v.values,y:v.labels,marker:{color:C2.gold,opacity:.85}}],
-      Lx({yaxis:{autorange:'reversed',gridcolor:C2.grid}}),
+      Lx({yaxis:{automargin:true,autorange:'reversed',gridcolor:C2.grid}}),
       {responsive:true,displayModeBar:false});
   else
     document.getElementById('graf-vacancia').innerHTML='<p style="color:#4a5568;padding:16px">Sin columna de jurisdicción</p>';
@@ -1181,7 +1181,7 @@ const Lx=(x={})=>Object.assign({
   font:{color:C2.text,family:'Segoe UI',size:12},
   margin:{l:10,r:10,t:20,b:40},
   xaxis:{gridcolor:C2.grid,linecolor:C2.grid},
-  yaxis:{gridcolor:C2.grid,linecolor:C2.grid},
+  yaxis:{gridcolor:C2.grid,linecolor:C2.grid,automargin:true},
 },x);
 const cfg={responsive:true,displayModeBar:false};
 
@@ -1193,7 +1193,7 @@ Plotly.newPlot('graf-wjp-rank',[{type:'bar',orientation:'h',x:wjpScores,y:wjpLab
   marker:{color:wjpColors,opacity:.9},
   hovertemplate:'<b>%{y}</b><br>Score WJP: %{x}<extra></extra>'}],
   Lx({xaxis:{range:[0,0.82],title:{text:'Score (0–1)',font:{size:11}}},
-    yaxis:{autorange:'reversed'},margin:{l:10,r:60,t:10,b:40},
+    yaxis:{automargin:true,autorange:'reversed'},margin:{l:10,r:60,t:10,b:40},
     shapes:[{type:'line',x0:0.47,x1:0.47,y0:-0.5,y1:wjpLabels.length-0.5,
              line:{color:C2.gold,width:2,dash:'dot'}}],
     annotations:[{x:0.47,y:0.3,xanchor:'left',text:'ARG 0.47',
@@ -1262,7 +1262,7 @@ Plotly.newPlot('graf-wgi-dim',[{type:'bar',orientation:'h',
   marker:{color:wgiColors,opacity:.9},
   hovertemplate:'<b>%{y}</b><br>Score: %{x}<extra></extra>'}],
   Lx({xaxis:{range:[-0.65,0.65],title:{text:'Score (-2.5 a +2.5)',font:{size:11}}},
-     yaxis:{autorange:'reversed'},margin:{l:10,r:60,t:10,b:40},
+     yaxis:{automargin:true,autorange:'reversed'},margin:{l:10,r:60,t:10,b:40},
      shapes:[{type:'line',x0:0,x1:0,y0:-0.5,y1:5.5,line:{color:C2.muted,width:1,dash:'dot'}}]}),cfg);
 
 Plotly.newPlot('graf-wgi-rol',[{type:'bar',orientation:'h',
@@ -1270,7 +1270,7 @@ Plotly.newPlot('graf-wgi-rol',[{type:'bar',orientation:'h',
   marker:{color:rolColors,opacity:.9},
   hovertemplate:'<b>%{y}</b><br>Rule of Law: %{x}<extra></extra>'}],
   Lx({xaxis:{range:[-1.0,1.5],title:{text:'Score WGI Rule of Law',font:{size:11}}},
-     yaxis:{autorange:'reversed'},margin:{l:10,r:60,t:10,b:40},
+     yaxis:{automargin:true,autorange:'reversed'},margin:{l:10,r:60,t:10,b:40},
      shapes:[{type:'line',x0:0,x1:0,y0:-0.5,y1:rolLabels.length-0.5,
               line:{color:C2.muted,width:1,dash:'dot'}}]}),cfg);
 
@@ -1297,7 +1297,7 @@ Plotly.newPlot('graf-vdem-reg',[{type:'bar',orientation:'h',
   marker:{color:vdemRegColors,opacity:.9},
   hovertemplate:'<b>%{y}</b><br>JCI: %{x:.2f}<extra></extra>'}],
   Lx({xaxis:{range:[0,1.05],title:{text:'Judicial Constraints on Executive (0–1)',font:{size:11}}},
-     yaxis:{autorange:'reversed'},margin:{l:10,r:70,t:10,b:40},
+     yaxis:{automargin:true,autorange:'reversed'},margin:{l:10,r:70,t:10,b:40},
      shapes:[{type:'line',x0:0.59,x1:0.59,y0:-0.5,y1:vdemRegLabels.length-0.5,
               line:{color:C2.gold,width:2,dash:'dot'}}],
      annotations:[{x:0.59,y:0.3,xanchor:'left',text:'ARG 0.59',
@@ -1409,7 +1409,7 @@ Plotly.newPlot('graf-cejas-brechas',[{type:'bar',orientation:'h',
   marker:{color:brechColores,opacity:.9},
   hovertemplate:'<b>%{y}</b><br>Brecha vs estándar: %{x:.2f}<extra></extra>'}],
   Lx({xaxis:{range:[0,0.5],title:{text:'Brecha respecto al estándar mínimo (0.80)',font:{size:11}}},
-     yaxis:{autorange:'reversed'},margin:{l:10,r:70,t:10,b:40},
+     yaxis:{automargin:true,autorange:'reversed'},margin:{l:10,r:70,t:10,b:40},
      shapes:[{type:'line',x0:0.3,x1:0.3,y0:-0.5,y1:cejasDims.length-0.5,
               line:{color:C2.red,width:1.5,dash:'dot'}}],
      annotations:[{x:0.3,y:0.2,xanchor:'left',text:'Umbral crítico',
@@ -1829,6 +1829,7 @@ def pagina_candidatos():
     </tr></thead>
     <tbody id=\"cv-tbody\"></tbody>
   </table>
+  <p style=\"color:#94a3b8;font-size:.76rem;margin-top:8px\">El enlace al CV es el que publica datos.jus.gob.ar; algunos apuntan a archivos que el portal no tiene disponibles.</p>
 </div>
 """
 
