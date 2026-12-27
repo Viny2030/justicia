@@ -691,6 +691,9 @@ def manual():
 </div>
 
 <div id="funcionamiento" class="seccion bloque">
+  <h2>Idioma de la pantalla</h2>
+  <p>Los botones <strong>ES / EN</strong> cambian el idioma de menús, títulos, filtros, tablas y gráficos; un enlace con <code>?lang=en</code> abre el sitio en inglés. Los nombres propios y los datos quedan como vienen de la fuente.</p>
+
   <h2>⚙️ Grafo de funcionamiento: cómo trabaja este sitio</h2>
   <p>Muestra de qué fuentes toma los datos, qué procesos automáticos los transforman, dónde se guardan y qué publica. Cada nodo lleva su nombre; hacé clic en uno para ver de dónde recibe datos y a qué alimenta.</p>
   <iframe class="grafo-func" src="https://mapa.ecosistematransparencia.com.ar/funcionamiento?sitio=justicia&amp;embed=1" title="Cómo funciona este sitio" loading="lazy" style="width:100%;height:640px;border:1px solid #cbd5e1;border-radius:10px;background:#fff"></iframe>
@@ -1013,6 +1016,9 @@ def manual_en():
 </div>
 
 <div id="funcionamiento" class="seccion bloque">
+  <h2>Display language</h2>
+  <p>The <strong>ES / EN</strong> buttons switch the language of menus, titles, filters, tables and charts; a link with <code>?lang=en</code> opens the site in English. Proper names and the data stay as they come from the source.</p>
+
   <h2>⚙️ Workflow graph: how this site works</h2>
   <p>It shows where the site gets its data, which automated processes transform it, where it is stored and what it publishes. Every node carries its name; click one to see where it gets data from and what it feeds.</p>
   <iframe class="grafo-func" src="https://mapa.ecosistematransparencia.com.ar/funcionamiento?sitio=justicia&amp;embed=1&amp;lang=en" title="How this site works" loading="lazy" style="width:100%;height:640px;border:1px solid #cbd5e1;border-radius:10px;background:#fff"></iframe>
@@ -1209,6 +1215,27 @@ def red_vacantes():
 def pagina_red():
     with open(os.path.join(ROOT, "red_vacantes.html"), encoding="utf-8") as f:
         return HTMLResponse(f.read())
+
+
+@app.middleware("http")
+async def selector_de_idioma(request, call_next):
+    """Agrega i18n.js a las páginas HTML. /red y el manual ya tienen sus dos idiomas."""
+    from fastapi.responses import Response
+    respuesta = await call_next(request)
+    tipo = respuesta.headers.get("content-type", "")
+    if request.url.path in ("/red", "/manual", "/manual/en") or not tipo.startswith("text/html"):
+        return respuesta
+    cuerpo = b"".join([trozo async for trozo in respuesta.body_iterator])
+    antes, marca, despues = cuerpo.rpartition(b"</body>")
+    if marca:
+        cuerpo = antes + b'<script src="/i18n.js"></script>' + marca + despues
+    cabeceras = {k: v for k, v in respuesta.headers.items() if k.lower() != "content-length"}
+    return Response(cuerpo, status_code=respuesta.status_code, headers=cabeceras)
+
+
+@app.get("/i18n.js", include_in_schema=False)
+def i18n_js():
+    return FileResponse(os.path.join(ROOT, "i18n.js"), media_type="application/javascript")
 
 
 @app.get("/frescura.js", include_in_schema=False)
