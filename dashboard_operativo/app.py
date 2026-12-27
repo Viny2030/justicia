@@ -167,7 +167,22 @@ def _head(titulo):
   color:#c9a227;margin:18px 0 6px;padding-bottom:4px;border-bottom:1px solid #1e3058}}
 .nac-tr-click{{cursor:pointer;transition:background .15s}}
 .nac-tr-click:hover{{background:rgba(45,74,122,.35)!important}}
-</style></head><body>"""
+</style><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* celular */
+@media (max-width:700px){{
+  .topnav{{flex-wrap:wrap;height:auto;padding:6px 10px}}
+  .topnav .brand{{margin-right:8px}}
+  .topnav .links{{overflow-x:auto;max-width:100%}}
+  .contenido{{padding:12px}}
+  .hero,.disclaimer,.grid{{max-width:100%;box-sizing:border-box}}
+  .grid{{padding:0 12px 24px;gap:12px}}
+  .contenido table{{display:block;overflow-x:auto}}
+  .controles select,.controles input{{max-width:100%}}
+  #frescura-ficha{{margin-left:10px;margin-right:10px}}
+}}
+</style>
+</head><body>"""
 
 def _foot(): return f"{FOOTER}</body></html>"
 
