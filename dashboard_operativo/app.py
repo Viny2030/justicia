@@ -398,7 +398,9 @@ def api_juzgados(
 def api_estados(fuente: str = Query("juzgados_nacional.json")):
     try:
         registros = _cargar(fuente)
-        col = _col(registros, "estado", "situac", "activ", "resolucion", "fuero")
+        # El gráfico es "Distribución por Fuero". Buscar "activ" tomaba
+        # concurso_activo y dibujaba una sola barra llamada "False".
+        col = _col(registros, "fuero", "estado", "situac")
         if not col:
             return {"labels": [], "values": []}
         conteo = Counter(str(r.get(col, "Sin dato")) for r in registros)
@@ -607,7 +609,9 @@ async function recargar(){{
   ]);
 
   document.getElementById('badge-juz').textContent=`Juzgados: ${{fmt(kpis.n_juzgados)}}`;
+  // Si la fuente no trae cámaras no hay que afirmar que son 0 (ver /operativo/camaras)
   document.getElementById('badge-cam').textContent=`Cámaras: ${{fmt(kpis.n_camaras)}}`;
+  document.getElementById('badge-cam').hidden=!kpis.n_camaras;
 
   const sinDatos=!tiempos.tiene_latencia;
   const nd=sinDatos?'<span class="sub">Sin datos de latencia</span>':null;
@@ -623,8 +627,8 @@ async function recargar(){{
     </div>
     <div class="kpi-t">
       <label>🏛️ Tiempo prom. Cámaras</label>
-      <div class="val">${{nd||p1cam+'<span class="uni">días</span>'}}</div>
-      <div class="sub">${{p1cam&&p1cam>90?'🔴 Supera objetivo de 90 días':p1cam?'🟢 Dentro del objetivo':''}}</div>
+      <div class="val">${{p1cam==null?'—':p1cam+'<span class="uni">días</span>'}}</div>
+      <div class="sub">${{p1cam==null?'Esta fuente no incluye cámaras':p1cam>90?'🔴 Supera objetivo de 90 días':'🟢 Dentro del objetivo'}}</div>
     </div>
     <div class="kpi-t">
       <label>✅ Tasa de Resolución</label>
@@ -694,7 +698,7 @@ function renderRanking(data){{
     y:data.map(d=>d.juzgado),
     marker:{{color:data.map(d=>d.es_camara?C.gold:C.blue)}},
     hovertemplate:'<b>%{{y}}</b><br>Días: %{{x}}<extra></extra>',
-  }}],L({{yaxis:{{autorange:'reversed',gridcolor:C.grid,tickfont:{{size:10}}}},
+  }}],L({{yaxis:{{automargin:true,autorange:'reversed',gridcolor:C.grid,tickfont:{{size:10}}}},
          margin:{{l:10,r:10,t:10,b:10}}}}),{{responsive:true,displayModeBar:false}});
 }}
 
