@@ -1,10 +1,10 @@
 {
-  "inicio": "2026-12-01T05:15:23.636812+00:00",
+  "inicio": "2027-01-01T13:28:32.034748+00:00",
   "datasets_ok": 8,
   "datasets_fallidos": 0,
   "recursos_ok": 19,
   "recursos_fallidos": 0,
-  "filas_total": 92041,
-  "fin": "2026-12-01T05:16:27.676443+00:00",
+  "filas_total": 92093,
+  "fin": "2027-01-01T13:29:43.345811+00:00",
   "datasets_en_indice": 8
 }

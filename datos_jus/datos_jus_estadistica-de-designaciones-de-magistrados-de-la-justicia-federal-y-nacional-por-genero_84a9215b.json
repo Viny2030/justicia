@@ -6990,7 +6990,7 @@
     "instancia_tipo": "Cámara",
     "materia": "Federal",
     "cantidad_varones": "2",
-    "cantidad_mujeres": "2"
+    "cantidad_mujeres": "3"
   },
   {
     "designacion_anio": "2026",
@@ -7052,7 +7052,16 @@
     "cargo_tipo": "Fiscal",
     "instancia_tipo": "Juzgado",
     "materia": "Federal",
-    "cantidad_varones": "2",
+    "cantidad_varones": "3",
+    "cantidad_mujeres": "0"
+  },
+  {
+    "designacion_anio": "2026",
+    "justicia_federal_o_nacional": "Federal",
+    "cargo_tipo": "Fiscal",
+    "instancia_tipo": "Juzgado",
+    "materia": "Múltiple",
+    "cantidad_varones": "1",
     "cantidad_mujeres": "0"
   },
   {
@@ -7070,7 +7079,7 @@
     "cargo_tipo": "Fiscal",
     "instancia_tipo": "Tribunal",
     "materia": "Penal",
-    "cantidad_varones": "1",
+    "cantidad_varones": "2",
     "cantidad_mujeres": "0"
   },
   {
@@ -7081,6 +7090,15 @@
     "materia": "Penal económico",
     "cantidad_varones": "1",
     "cantidad_mujeres": "2"
+  },
+  {
+    "designacion_anio": "2026",
+    "justicia_federal_o_nacional": "Federal",
+    "cargo_tipo": "Juez",
+    "instancia_tipo": "Cámara",
+    "materia": "Civil y/o comercial",
+    "cantidad_varones": "2",
+    "cantidad_mujeres": "0"
   },
   {
     "designacion_anio": "2026",
@@ -7105,6 +7123,15 @@
     "justicia_federal_o_nacional": "Federal",
     "cargo_tipo": "Juez",
     "instancia_tipo": "Cámara",
+    "materia": "Penal económico",
+    "cantidad_varones": "2",
+    "cantidad_mujeres": "0"
+  },
+  {
+    "designacion_anio": "2026",
+    "justicia_federal_o_nacional": "Federal",
+    "cargo_tipo": "Juez",
+    "instancia_tipo": "Cámara",
     "materia": "Seguridad social",
     "cantidad_varones": "2",
     "cantidad_mujeres": "1"
@@ -7115,7 +7142,7 @@
     "cargo_tipo": "Juez",
     "instancia_tipo": "Juzgado",
     "materia": "Contencioso administrativo",
-    "cantidad_varones": "0",
+    "cantidad_varones": "1",
     "cantidad_mujeres": "2"
   },
   {
@@ -7124,7 +7151,7 @@
     "cargo_tipo": "Juez",
     "instancia_tipo": "Juzgado",
     "materia": "Federal",
-    "cantidad_varones": "5",
+    "cantidad_varones": "6",
     "cantidad_mujeres": "1"
   },
   {
@@ -7143,7 +7170,7 @@
     "instancia_tipo": "Juzgado",
     "materia": "Seguridad social",
     "cantidad_varones": "1",
-    "cantidad_mujeres": "1"
+    "cantidad_mujeres": "3"
   },
   {
     "designacion_anio": "2026",
@@ -7151,7 +7178,7 @@
     "cargo_tipo": "Juez",
     "instancia_tipo": "Tribunal",
     "materia": "Penal",
-    "cantidad_varones": "16",
+    "cantidad_varones": "18",
     "cantidad_mujeres": "5"
   },
   {
@@ -7160,8 +7187,17 @@
     "cargo_tipo": "Juez",
     "instancia_tipo": "Tribunal",
     "materia": "Penal económico",
-    "cantidad_varones": "1",
+    "cantidad_varones": "2",
     "cantidad_mujeres": "0"
+  },
+  {
+    "designacion_anio": "2026",
+    "justicia_federal_o_nacional": "Nacional",
+    "cargo_tipo": "Defensor",
+    "instancia_tipo": "Cámara",
+    "materia": "Penal",
+    "cantidad_varones": "0",
+    "cantidad_mujeres": "1"
   },
   {
     "designacion_anio": "2026",
@@ -7176,10 +7212,19 @@
     "designacion_anio": "2026",
     "justicia_federal_o_nacional": "Nacional",
     "cargo_tipo": "Defensor",
+    "instancia_tipo": "Juzgado",
+    "materia": "Penal",
+    "cantidad_varones": "0",
+    "cantidad_mujeres": "1"
+  },
+  {
+    "designacion_anio": "2026",
+    "justicia_federal_o_nacional": "Nacional",
+    "cargo_tipo": "Defensor",
     "instancia_tipo": "Tribunal",
     "materia": "Penal",
     "cantidad_varones": "3",
-    "cantidad_mujeres": "2"
+    "cantidad_mujeres": "4"
   },
   {
     "designacion_anio": "2026",
@@ -7187,8 +7232,8 @@
     "cargo_tipo": "Fiscal",
     "instancia_tipo": "Juzgado",
     "materia": "Penal",
-    "cantidad_varones": "3",
-    "cantidad_mujeres": "2"
+    "cantidad_varones": "8",
+    "cantidad_mujeres": "5"
   },
   {
     "designacion_anio": "2026",
@@ -7205,7 +7250,7 @@
     "cargo_tipo": "Juez",
     "instancia_tipo": "Cámara",
     "materia": "Civil y/o comercial",
-    "cantidad_varones": "4",
+    "cantidad_varones": "6",
     "cantidad_mujeres": "6"
   },
   {
@@ -7214,8 +7259,8 @@
     "cargo_tipo": "Juez",
     "instancia_tipo": "Cámara",
     "materia": "Laboral",
-    "cantidad_varones": "4",
-    "cantidad_mujeres": "2"
+    "cantidad_varones": "5",
+    "cantidad_mujeres": "3"
   },
   {
     "designacion_anio": "2026",
@@ -7250,7 +7295,7 @@
     "cargo_tipo": "Juez",
     "instancia_tipo": "Tribunal",
     "materia": "Penal",
-    "cantidad_varones": "11",
+    "cantidad_varones": "17",
     "cantidad_mujeres": "6"
   }
 ]

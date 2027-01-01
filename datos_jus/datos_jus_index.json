@@ -84,10 +84,10 @@
     "recursos": [
       {
         "recurso_id": "d4fd21f4-f5c5-48f5-a12d-511981f997dc",
-        "recurso_name": "Designaciones de magistrados de la Justicia Federal y de la Justicia Nacional - 20260911",
+        "recurso_name": "Designaciones de magistrados de la Justicia Federal y de la Justicia Nacional - 20261215",
         "formato": "CSV",
-        "url": "https://datos.jus.gob.ar/dataset/9f397011-5459-4f1c-b88e-9f48f7824e03/resource/d4fd21f4-f5c5-48f5-a12d-511981f997dc/download/magistrados-justicia-federal-nacional-designaciones-20260911.csv",
-        "filas": 3582,
+        "url": "https://datos.jus.gob.ar/dataset/9f397011-5459-4f1c-b88e-9f48f7824e03/resource/d4fd21f4-f5c5-48f5-a12d-511981f997dc/download/magistrados-justicia-federal-nacional-designaciones-20261215.csv",
+        "filas": 3619,
         "columnas": [
           "justicia_federal_o_nacional",
           "camara",
@@ -133,10 +133,10 @@
     "recursos": [
       {
         "recurso_id": "e0e6483e-bc07-4c3e-a262-6095065f3e6e",
-        "recurso_name": "Renuncias de magistrados de la Justicia Federal y la Justicia Nacional - 20260911",
+        "recurso_name": "Renuncias de magistrados de la Justicia Federal y la Justicia Nacional - 20261215",
         "formato": "CSV",
-        "url": "https://datos.jus.gob.ar/dataset/36c14e01-d3f6-47f3-9f12-9c25a48fe8c6/resource/e0e6483e-bc07-4c3e-a262-6095065f3e6e/download/magistrados-justicia-federal-nacional-renuncias-20260911.csv",
-        "filas": 1664,
+        "url": "https://datos.jus.gob.ar/dataset/36c14e01-d3f6-47f3-9f12-9c25a48fe8c6/resource/e0e6483e-bc07-4c3e-a262-6095065f3e6e/download/magistrados-justicia-federal-nacional-renuncias-20261215.csv",
+        "filas": 1674,
         "columnas": [
           "justicia_federal_o_nacional",
           "camara",
@@ -335,10 +335,10 @@
     "recursos": [
       {
         "recurso_id": "84a9215b-b599-4b75-8c3e-3d4368eae753",
-        "recurso_name": "Estadística de designaciones de magistrados de la Justicia Federal y Nacional por género - 20260911",
+        "recurso_name": "Estadística de designaciones de magistrados de la Justicia Federal y Nacional por género - 20261215",
         "formato": "CSV",
-        "url": "https://datos.jus.gob.ar/dataset/ad511b18-2faf-4c31-9692-1f9d5b0f7e39/resource/84a9215b-b599-4b75-8c3e-3d4368eae753/download/estadistica-designacion-magistrados-federal-nacional-por-genero-20260911.csv",
-        "filas": 806,
+        "url": "https://datos.jus.gob.ar/dataset/ad511b18-2faf-4c31-9692-1f9d5b0f7e39/resource/84a9215b-b599-4b75-8c3e-3d4368eae753/download/estadistica-designacion-magistrados-federal-nacional-por-genero-20261215.csv",
+        "filas": 811,
         "columnas": [
           "designacion_anio",
           "justicia_federal_o_nacional",
